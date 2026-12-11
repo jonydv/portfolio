@@ -4,19 +4,21 @@ const HERO_EXPECTATIONS = [
   {
     locale: 'es',
     greeting: 'Hola, soy',
-    availability: 'Abierto a remoto (US / LATAM) — UTC-3, full ET overlap',
+    availability: 'Abierto a remoto — EE. UU., LATAM y Europa (UTC-3)',
+    focus: 'Python · TypeScript · RAG · Agentes · MCP · Evals',
   },
   {
     locale: 'en',
     greeting: "Hi, I'm",
-    availability: 'Open to Remote (US / LATAM) — UTC-3, full ET overlap',
+    availability: 'Open to Remote — US, LATAM & EU (UTC-3, full ET overlap)',
+    focus: 'Python · TypeScript · RAG · Agents · MCP · Evals',
   },
 ] as const;
 
 const FULL_NAME = 'Jonatan David Villalba';
 const LOCATION = 'Buenos Aires, Argentina';
 
-for (const { locale, greeting, availability } of HERO_EXPECTATIONS) {
+for (const { locale, greeting, availability, focus } of HERO_EXPECTATIONS) {
   test.describe(`hero en ${locale}`, () => {
     test.beforeEach(async ({ page }) => {
       await page.goto(`/${locale}`);
@@ -46,16 +48,14 @@ for (const { locale, greeting, availability } of HERO_EXPECTATIONS) {
 
     test('el h1 comunica el rol profesional', async ({ page }) => {
       const heading = page.getByRole('heading', { level: 1 });
-      await expect(heading).toHaveText('Senior Full-Stack Engineer');
+      await expect(heading).toHaveText('AI Engineer');
     });
 
     test('la especializacion vive fuera del h1, como linea secundaria', async ({ page }) => {
       const heading = page.getByRole('heading', { level: 1 });
       await expect(heading).not.toContainText('SAP Spartacus');
 
-      await expect(
-        page.locator('main').getByText('TypeScript · Node.js · NestJS · AI Features · SAP Spartacus'),
-      ).toBeVisible();
+      await expect(page.locator('main').getByText(focus)).toBeVisible();
     });
   });
 }

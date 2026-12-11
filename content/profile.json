@@ -5,30 +5,30 @@
     "en": "Hi, I'm"
   },
   "headline": {
-    "es": "Senior Full-Stack Engineer",
-    "en": "Senior Full-Stack Engineer"
+    "es": "AI Engineer",
+    "en": "AI Engineer"
   },
   "focus": {
-    "es": "TypeScript · Node.js · NestJS · AI Features · SAP Spartacus",
-    "en": "TypeScript · Node.js · NestJS · AI Features · SAP Spartacus"
+    "es": "Python · TypeScript · RAG · Agentes · MCP · Evals",
+    "en": "Python · TypeScript · RAG · Agents · MCP · Evals"
   },
   "specialties": [
+    "Python",
     "TypeScript",
+    "RAG",
+    "LangGraph",
+    "MCP",
     "NestJS",
-    "Node.js",
-    "PostgreSQL",
     "Next.js",
-    "Angular",
-    "AI Features",
-    "SAP Spartacus"
+    "Angular"
   ],
   "summary": {
-    "es": "Senior Full-Stack Engineer con 10 años construyendo productos web de alto tráfico, hoy enfocado en el backend con NestJS. En Qubik Commerce lideré el frontend de tiendas enterprise en SAP Spartacus, servicios BFF en Node.js, y la capa de IA de SafeCore (Vercel AI SDK, RAG y servidores MCP). Sólido en TDD, CI/CD y Core Web Vitals.",
-    "en": "Senior Full-Stack Engineer with 10 years shipping high-traffic web products, now focused on the backend with NestJS. At Qubik Commerce I led enterprise storefronts on SAP Spartacus, Node.js BFF services, and SafeCore's AI layer (Vercel AI SDK, RAG, and MCP servers). Strong in TDD, CI/CD, and Core Web Vitals."
+    "es": "AI Engineer y desarrollador frontend y full-stack senior que lleva features de LLM a producción, con 10 años construyendo productos web en TypeScript (Angular, React, Next.js, NestJS, PostgreSQL) y sistemas de IA en Python (FastAPI, LangGraph, RAG híbrido sobre Qdrant y pgvector, MCP, evals en CI). En Qubik Commerce (2021–2026) construí la capa de IA de SafeCore, un servidor MCP interno para los agentes de código del equipo, y lideré el frontend de tiendas de alto tráfico sobre SAP Spartacus.",
+    "en": "AI Engineer and senior frontend and full-stack engineer who ships LLM features to production, with 10 years building web products in TypeScript (Angular, React, Next.js, NestJS, PostgreSQL) and AI systems in Python (FastAPI, LangGraph, hybrid RAG on Qdrant and pgvector, MCP, evals in CI). At Qubik Commerce (2021–2026) I built the AI layer of SafeCore, an internal MCP server for the team's coding agents, and led the frontend of high-traffic storefronts on SAP Spartacus."
   },
   "bio": {
-    "es": "Especialista en desarrollo web de extremo a extremo: backend robusto en NestJS 12 y Node.js con Prisma, PostgreSQL, colas con BullMQ y observabilidad con OpenTelemetry; integración de capacidades de IA en TypeScript (Vercel AI SDK, agentes con tool loops, servidores MCP y RAG); y arquitecturas frontend empresariales en React/Next.js (App Router, Server Actions) y Angular (Signals, NgRx, Nx monorepos). Trayectoria probada en storefronts de alto tráfico, diseño de contratos tipados entre frontend y microservicios, testing bajo TDD y despliegues automatizados con CI/CD.",
-    "en": "End-to-end web engineering specialist: robust backend development with NestJS 12 and Node.js using Prisma, PostgreSQL, BullMQ queues, and OpenTelemetry observability; TypeScript AI product features (Vercel AI SDK, tool loop agents, MCP servers, and RAG); and enterprise frontend architectures in React/Next.js (App Router, Server Actions) and Angular (Signals, NgRx, Nx monorepos). Proven track record on high-traffic storefronts, typed contracts between frontend and microservices, TDD pipelines, and automated CI/CD deployments."
+    "es": "Ingeniería de IA de punta a punta: sistemas en Python con FastAPI (streaming por SSE, salida estructurada con Pydantic), recuperación híbrida (BM25 + embeddings) sobre Qdrant y pgvector, agentes con LangGraph y aprobación humana, servidores MCP, guardrails, OpenTelemetry y evals en CI. En TypeScript, features de IA con Vercel AI SDK, tool calling y salida validada con Zod. Sobre esa base, backend con NestJS (Prisma, PostgreSQL, BullMQ, Testcontainers) y arquitecturas frontend empresariales en React/Next.js (App Router, RSC) y Angular (Signals, SSR, Nx). Trayectoria probada en storefronts de alto tráfico, contratos tipados entre frontend y microservicios, TDD y CI/CD.",
+    "en": "End-to-end AI engineering: Python systems with FastAPI (SSE streaming, Pydantic structured output), hybrid retrieval (BM25 + embeddings) on Qdrant and pgvector, LangGraph agents with human approval, MCP servers, guardrails, OpenTelemetry and evals in CI. In TypeScript, AI features with the Vercel AI SDK, tool calling and Zod-validated output. On top of that, NestJS backends (Prisma, PostgreSQL, BullMQ, Testcontainers) and enterprise frontend architectures in React/Next.js (App Router, RSC) and Angular (Signals, SSR, Nx). Proven track record on high-traffic storefronts, typed contracts between frontend and microservices, TDD and CI/CD."
   },
   "expertiseIntro": {
     "es": "Aporto valor a los equipos de producto combinando arquitectura sólida, metodologías ágiles y las mejores prácticas de la industria para construir software escalable. Me enfoco en resolver problemas complejos de negocio mediante tecnología moderna, siempre priorizando el rendimiento, la accesibilidad y la experiencia de usuario.",
@@ -39,8 +39,8 @@
     "en": "Buenos Aires, Argentina"
   },
   "availability": {
-    "es": "Abierto a remoto (US / LATAM) — UTC-3, full ET overlap",
-    "en": "Open to Remote (US / LATAM) — UTC-3, full ET overlap"
+    "es": "Abierto a remoto — EE. UU., LATAM y Europa (UTC-3)",
+    "en": "Open to Remote — US, LATAM & EU (UTC-3, full ET overlap)"
   },
   "email": "jonatandavidvillalba@gmail.com",
   "yearsOfExperience": 10,

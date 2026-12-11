@@ -98,8 +98,8 @@
       "en": "AI Engineering & Agents"
     },
     "description": {
-      "es": "Integración de LLMs en TypeScript con Vercel AI SDK, agentes con bucles de herramientas, servidores MCP, RAG con pgvector y flujos asistidos de ingeniería.",
-      "en": "TypeScript LLM integration with Vercel AI SDK, tool loop agents, MCP servers, pgvector RAG, and AI-assisted engineering workflows."
+      "es": "Sistemas de IA en Python y TypeScript: FastAPI, Vercel AI SDK, RAG híbrido sobre Qdrant y pgvector, agentes con LangGraph y aprobación humana, servidores MCP, guardrails y evals en CI.",
+      "en": "AI systems in Python and TypeScript: FastAPI, Vercel AI SDK, hybrid RAG on Qdrant and pgvector, LangGraph agents with human approval, MCP servers, guardrails, and evals in CI."
     },
     "image": "/images/achievement.webp"
   }

@@ -3,8 +3,8 @@
     "siteName": "Jonatan David Villalba",
     "titleTemplate": "%s — Jonatan David Villalba",
     "home": {
-      "title": "Senior Full-Stack Engineer",
-      "description": "Desarrollo web full-stack, backend con NestJS y Node.js, features de IA y storefronts de alto tráfico con SAP Spartacus y Next.js. 10 años de experiencia en producción."
+      "title": "AI Engineer",
+      "description": "Ingeniería de IA en Python y TypeScript: RAG híbrido, agentes con aprobación humana, MCP y evals en CI. Full-stack senior con NestJS, Next.js, Angular y SAP Spartacus. 10 años de experiencia en producción."
     },
     "work": {
       "title": "Trabajos",
@@ -12,7 +12,7 @@
     },
     "about": {
       "title": "Sobre mí",
-      "description": "Experiencia, formación y stack técnico de Jonatan David Villalba, Senior Full-Stack Engineer."
+      "description": "Experiencia, formación y stack técnico de Jonatan David Villalba, AI Engineer."
     },
     "cv": {
       "title": "Curriculum",
@@ -20,7 +20,7 @@
     },
     "contact": {
       "title": "Contacto",
-      "description": "Ponte en contacto con Jonatan David Villalba para proyectos full-stack, backend en NestJS, features de IA y e-commerce."
+      "description": "Ponte en contacto con Jonatan David Villalba para proyectos de ingeniería de IA, RAG y agentes, full-stack con NestJS y e-commerce."
     }
   },
   "nav": {
@@ -75,7 +75,7 @@
   },
   "skills": {
     "backend": "Backend, APIs y Datos",
-    "ai": "Desarrollo con IA (TypeScript)",
+    "ai": "Ingeniería de IA",
     "frameworks": "Frontend y Arquitectura",
     "state": "Gestión de Estado y Reactividad",
     "languages": "Lenguajes y Núcleo",
@@ -91,7 +91,7 @@
   "contact": {
     "index": "Contacto",
     "title": "Hablemos",
-    "intro": "¿Tienes un proyecto full-stack, backend con NestJS, integración de IA o e-commerce en mente? Escríbeme directamente y lo conversamos.",
+    "intro": "¿Tienes un proyecto de IA (RAG, agentes, MCP), full-stack con NestJS o e-commerce en mente? Escríbeme directamente y lo conversamos.",
     "mailSubject": "Consulta desde el portfolio",
     "mailBody": "Hola Jonatan,\n\n",
     "copyEmail": "Copiar email",

@@ -3,8 +3,8 @@
     "siteName": "Jonatan David Villalba",
     "titleTemplate": "%s — Jonatan David Villalba",
     "home": {
-      "title": "Senior Full-Stack Engineer",
-      "description": "Full-stack web engineering, NestJS & Node.js backend, AI product features, and high-traffic enterprise storefronts with SAP Spartacus and Next.js. 10 years shipping production web products."
+      "title": "AI Engineer",
+      "description": "AI engineering in Python and TypeScript: hybrid RAG, agents with human approval, MCP and evals in CI. Senior full-stack with NestJS, Next.js, Angular and SAP Spartacus. 10 years shipping production web products."
     },
     "work": {
       "title": "Work",
@@ -12,7 +12,7 @@
     },
     "about": {
       "title": "About",
-      "description": "Experience, education, and technical stack of Jonatan David Villalba, Senior Full-Stack Engineer."
+      "description": "Experience, education, and technical stack of Jonatan David Villalba, AI Engineer."
     },
     "cv": {
       "title": "Resume",
@@ -20,7 +20,7 @@
     },
     "contact": {
       "title": "Contact",
-      "description": "Get in touch with Jonatan David Villalba for full-stack engineering, NestJS backends, AI features, and e-commerce projects."
+      "description": "Get in touch with Jonatan David Villalba for AI engineering, RAG and agents, full-stack with NestJS, and e-commerce projects."
     }
   },
   "nav": {
@@ -75,7 +75,7 @@
   },
   "skills": {
     "backend": "Backend, APIs & Data",
-    "ai": "AI Engineering (TypeScript)",
+    "ai": "AI Engineering",
     "frameworks": "Frontend & Architecture",
     "state": "State Management & Reactivity",
     "languages": "Languages & Core",
@@ -91,7 +91,7 @@
   "contact": {
     "index": "Contact",
     "title": "Let's talk",
-    "intro": "Have a full-stack, NestJS backend, AI integration, or e-commerce project in mind? Email me directly and we can talk it through.",
+    "intro": "Have an AI (RAG, agents, MCP), NestJS full-stack, or e-commerce project in mind? Email me directly and we can talk it through.",
     "mailSubject": "Enquiry from your portfolio",
     "mailBody": "Hi Jonatan,\n\n",
     "copyEmail": "Copy email",

@@ -469,7 +469,61 @@
   },
   {
     "id": "rag",
-    "label": "RAG & pgvector",
+    "label": "RAG (Hybrid Search)",
+    "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "python",
+    "label": "Python",
+    "category": "languages",
+    "icon": null
+  },
+  {
+    "id": "fastapi",
+    "label": "FastAPI",
+    "category": "backend",
+    "icon": null
+  },
+  {
+    "id": "pydantic",
+    "label": "Pydantic",
+    "category": "backend",
+    "icon": null
+  },
+  {
+    "id": "langchain",
+    "label": "LangChain",
+    "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "langgraph",
+    "label": "LangGraph",
+    "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "qdrant",
+    "label": "Qdrant",
+    "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "pgvector",
+    "label": "pgvector",
+    "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "llm-evals",
+    "label": "LLM Evals",
+    "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "guardrails",
+    "label": "Guardrails",
     "category": "ai",
     "icon": null
   },

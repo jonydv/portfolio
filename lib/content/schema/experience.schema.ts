@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { httpsUrl, isoMonth, kebabSlug, localized, roleText, text } from './primitives';
 
-export const EMPLOYMENT_TYPES = ['full-time', 'contract', 'freelance'] as const;
+export const EMPLOYMENT_TYPES = ['full-time', 'contract', 'freelance', 'career-break'] as const;
 export const employmentType = z.enum(EMPLOYMENT_TYPES);
 export type EmploymentType = (typeof EMPLOYMENT_TYPES)[number];
 

@@ -4,8 +4,8 @@
     "order": 0,
     "icon": "layers",
     "text": {
-      "es": "Consolidarme como un referente Senior Full-Stack con fuerte especialización en backend con NestJS y soluciones de producto con IA. Liderar la arquitectura de aplicaciones web escalables y resilientes, mentoreando equipos, definiendo estándares de contratos tipados y elevando la calidad técnica en cada proyecto.",
-      "en": "Establish myself as a Senior Full-Stack reference with a strong backend specialization in NestJS and AI-driven product solutions. Lead the architecture of scalable, resilient web systems, mentoring teams, defining typed contract standards, and raising the engineering bar on every project."
+      "es": "Consolidarme como AI Engineer, llevando a producción sistemas de IA en Python y TypeScript: RAG híbrido, agentes con aprobación humana, servidores MCP y evals en CI. Liderar la arquitectura de productos escalables y resilientes, mentoreando equipos y elevando la calidad técnica en cada proyecto.",
+      "en": "Establish myself as an AI Engineer, shipping production AI systems in Python and TypeScript: hybrid RAG, agents with human approval, MCP servers and evals in CI. Lead the architecture of scalable, resilient products, mentoring teams and raising the engineering bar on every project."
     }
   },
   {
