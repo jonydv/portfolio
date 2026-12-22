@@ -184,7 +184,9 @@ function validateServices(services) {
     const label = `services[${service.slug}]`;
     checkLocalizedField(`${label}.title`, service.title);
     checkLocalizedField(`${label}.description`, service.description);
-    if (!assetExists(service.image)) fail(`${label}.image: archivo inexistente "${service.image}"`);
+    if (service.image && !assetExists(service.image)) {
+      fail(`${label}.image: archivo inexistente "${service.image}"`);
+    }
   }
 }
 

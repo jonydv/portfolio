@@ -40,9 +40,27 @@
     "featuredTitle": "Trabajos destacados",
     "expertiseIndex": "02",
     "expertiseTitle": "Áreas de especialización",
-    "skillsIndex": "03",
+    "skillsIndex": "04",
     "skillsTitle": "Stack técnico",
-    "viewAllWork": "Ver todos los trabajos"
+    "viewAllWork": "Ver todos los trabajos",
+    "heroCv": "Descargar CV",
+    "heroContact": "Escríbeme",
+    "glanceSoftware": "Software",
+    "glanceSoftwareValue": "{years} años",
+    "glanceAi": "Ingeniería de IA",
+    "glanceAiValue": "Desde enero de 2025",
+    "glanceEnglish": "Inglés",
+    "glanceEnglishValue": "C1 (EF SET 65/100, lectura y comprensión auditiva)",
+    "glanceTimezone": "Horario",
+    "glanceTimezoneValue": "UTC-3, 7–8 h con ET y 4–5 h con CET",
+    "glanceEngagement": "Modalidad",
+    "glanceEngagementValue": "Contractor o empleo a tiempo completo",
+    "experienceIndex": "03",
+    "experienceTitle": "Experiencia",
+    "experienceMore": "Ver experiencia completa",
+    "contactIndex": "05",
+    "contactTitle": "Hablemos",
+    "cvDownload": "Descargar CV"
   },
   "work": {
     "index": "Índice de trabajos",
@@ -80,7 +98,9 @@
     "state": "Gestión de Estado y Reactividad",
     "languages": "Lenguajes y Núcleo",
     "quality": "Testing, Calidad y DevOps",
-    "ecommerce": "E-commerce y Plataformas Empresariales"
+    "ecommerce": "E-commerce y Plataformas Empresariales",
+    "work": "Usado en el trabajo",
+    "personal": "Usado en proyectos propios"
   },
   "cv": {
     "download": "Descargar PDF",

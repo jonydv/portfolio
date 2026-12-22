@@ -15,8 +15,20 @@ import { LOCALES } from '@/lib/i18n/routing';
 import { ICON_NAMES } from '@/lib/content/schema/primitives';
 
 const PUBLIC_ROOT = join(process.cwd(), 'public');
-const EXPECTED_PROJECT_COUNT = 12;
+const EXPECTED_PROJECT_COUNT = 5;
+const EXPECTED_SERVICE_COUNT = 3;
+const EXPECTED_FEATURED_SKILL_COUNT = 17;
 const EXPECTED_GENERATED_MEDIA_COUNT = 1;
+const RETIRED_PROJECT_SLUGS = [
+  'crocs',
+  'belsport',
+  'bold',
+  'bamers',
+  'antihuman',
+  'aufbau',
+  'promesa',
+  'jdvm-movie',
+];
 const OFFLINE_PROJECT_SLUGS = ['spartacus-demo', 'k-one', 'tupemesa'];
 
 const source = getSource();
@@ -37,7 +49,7 @@ function collectAssetPaths(): string[] {
     }
   }
 
-  for (const service of source.services) paths.push(service.image);
+  for (const service of source.services) if (service.image) paths.push(service.image);
   for (const skill of source.skills) if (skill.icon) paths.push(skill.icon);
 
   return paths;
@@ -84,6 +96,24 @@ describe('integridad de proyectos', () => {
     for (const project of source.projects) {
       expect(project.body.es.length, project.slug).toBe(project.body.en.length);
     }
+  });
+});
+
+describe('integridad de la portada del reclutador', () => {
+  it('se publican tres areas de especializacion', () => {
+    expect(source.services).toHaveLength(EXPECTED_SERVICE_COUNT);
+  });
+
+  it('el stack destacado tiene la cantidad esperada y cada skill declara su uso', () => {
+    const featured = source.skills.filter((skill) => skill.featured);
+    expect(featured).toHaveLength(EXPECTED_FEATURED_SKILL_COUNT);
+    for (const skill of featured) expect(skill.usage, skill.id).not.toBeNull();
+  });
+
+  it('los casos de tiendas se unieron en uno y JDVM Movie se retiro', () => {
+    const slugs = source.projects.map((project) => project.slug);
+    expect(slugs).toContain('sap-commerce-stores');
+    for (const retired of RETIRED_PROJECT_SLUGS) expect(slugs).not.toContain(retired);
   });
 });
 

@@ -1,106 +1,38 @@
 [
   {
-    "slug": "frontend-architecture",
+    "slug": "applied-ai",
     "order": 0,
     "title": {
-      "es": "Frontend Architecture",
-      "en": "Frontend Architecture"
+      "es": "IA aplicada",
+      "en": "Applied AI"
     },
     "description": {
-      "es": "Diseño y desarrollo de interfaces escalables y de alto rendimiento, optimizando el estado global y asegurando código mantenible a largo plazo.",
-      "en": "Design and development of highly scalable and performant interfaces, optimizing global state and ensuring long-term maintainable code."
-    },
-    "image": "/images/web.webp"
+      "es": "Asistentes que responden con texto y componentes, RAG sobre datos propios, tool calling y servidores MCP.",
+      "en": "Assistants that answer with text and components, RAG on your own data, tool calling and MCP servers."
+    }
   },
   {
-    "slug": "enterprise-ecommerce",
+    "slug": "fullstack-product",
     "order": 1,
     "title": {
-      "es": "E-commerce Enterprise & BFF",
-      "en": "Enterprise E-commerce & BFF"
+      "es": "Producto full-stack",
+      "en": "Full-stack product"
     },
     "description": {
-      "es": "Arquitecturas de storefront de alto tráfico en SAP Spartacus, capas Backend-for-Frontend (BFF), Medusa.js v2 y checkout transaccional con Mercado Pago.",
-      "en": "High-traffic storefront architectures in SAP Spartacus, Backend-for-Frontend (BFF) layers, Medusa.js v2, and transactional checkout with Mercado Pago."
-    },
-    "image": "/images/commerce.webp"
+      "es": "Next.js, React, Angular y NestJS con contratos tipados, tests y despliegue continuo.",
+      "en": "Next.js, React, Angular and NestJS with typed contracts, tests and continuous delivery."
+    }
   },
   {
-    "slug": "technical-leadership",
+    "slug": "ecommerce-at-scale",
     "order": 2,
     "title": {
-      "es": "Liderazgo Técnico",
-      "en": "Technical Leadership"
+      "es": "E-commerce a escala",
+      "en": "E-commerce at scale"
     },
     "description": {
-      "es": "Gestión técnica de equipos en entornos ágiles, code reviews y mentoría para garantizar los más altos estándares de calidad de software.",
-      "en": "Technical team management in agile environments, conducting code reviews, and providing mentorship to ensure the highest software quality standards."
-    },
-    "image": "/images/team.webp"
-  },
-  {
-    "slug": "performance-seo",
-    "order": 3,
-    "title": {
-      "es": "Optimización y SEO",
-      "en": "Optimization & SEO"
-    },
-    "description": {
-      "es": "Implementación de Server-Side Rendering (SSR) y mejores prácticas Core Web Vitals para maximizar el posicionamiento y rendimiento.",
-      "en": "Implementation of Server-Side Rendering (SSR) and Core Web Vitals best practices to maximize positioning and performance."
-    },
-    "image": "/images/rocket.webp"
-  },
-  {
-    "slug": "fullstack-integration",
-    "order": 4,
-    "title": {
-      "es": "Backend & Arquitectura Fullstack",
-      "en": "Backend & Full-Stack Architecture"
-    },
-    "description": {
-      "es": "Servicios en NestJS 12 y Node.js, modelado relacional con Prisma y PostgreSQL, colas con BullMQ, caché con Redis y APIs REST/GraphQL tipadas.",
-      "en": "Backend services with NestJS 12 and Node.js, relational modeling with Prisma and PostgreSQL, BullMQ queues, Redis caching, and typed REST/GraphQL APIs."
-    },
-    "image": "/images/database.webp"
-  },
-  {
-    "slug": "concept-to-production",
-    "order": 5,
-    "title": {
-      "es": "De Concepto a Producción",
-      "en": "Concept to Production"
-    },
-    "description": {
-      "es": "Análisis de viabilidad, diseño de arquitectura y liderazgo técnico continuo desde la concepción del producto hasta su despliegue exitoso.",
-      "en": "Feasibility analysis, architecture design, and continuous technical leadership from product conception to successful deployment."
-    },
-    "image": "/images/idea.webp"
-  },
-  {
-    "slug": "security-quality",
-    "order": 6,
-    "title": {
-      "es": "Seguridad y Calidad",
-      "en": "Security & Quality"
-    },
-    "description": {
-      "es": "Foco transversal en la seguridad, autenticación (ej. Next-Auth) y cobertura de pruebas para mitigar riesgos en entornos de producción.",
-      "en": "Transversal focus on security, authentication (e.g. Next-Auth), and test coverage to mitigate risks in production environments."
-    },
-    "image": "/images/security.webp"
-  },
-  {
-    "slug": "ai-workflows",
-    "order": 7,
-    "title": {
-      "es": "Ingeniería de IA y Agentes",
-      "en": "AI Engineering & Agents"
-    },
-    "description": {
-      "es": "Sistemas de IA en Python y TypeScript: FastAPI, Vercel AI SDK, generative UI, RAG sobre pgvector, búsqueda híbrida, agentes con LangGraph y servidores MCP.",
-      "en": "AI systems in Python and TypeScript: FastAPI, Vercel AI SDK, generative UI, RAG on pgvector, hybrid search, LangGraph agents, and MCP servers."
-    },
-    "image": "/images/achievement.webp"
+      "es": "Tiendas de alto tráfico y migraciones sobre SAP Composable Storefront (Spartacus) y SAP Commerce para marcas de Chile, México y Ecuador.",
+      "en": "High-traffic stores and migrations on SAP Composable Storefront (Spartacus) and SAP Commerce for brands in Chile, Mexico and Ecuador."
+    }
   }
 ]

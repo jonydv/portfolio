@@ -12,9 +12,10 @@ import type {
   ServiceSource,
   SkillCategory,
   SkillSource,
+  SkillUsage,
   SocialLinkSource,
 } from './schema';
-import { SKILL_CATEGORIES } from './schema';
+import { SKILL_CATEGORIES, SKILL_USAGES } from './schema';
 import { getSource } from './source';
 import { hydrateImage, pick, pickNullable } from './resolve';
 
@@ -76,6 +77,8 @@ export type Skill = {
   label: string;
   category: SkillCategory;
   icon: string | null;
+  featured: boolean;
+  usage: SkillUsage | null;
 };
 
 export type SkillGroup = {
@@ -83,11 +86,16 @@ export type SkillGroup = {
   skills: Skill[];
 };
 
+export type UsageSkillGroup = {
+  usage: SkillUsage;
+  skills: Skill[];
+};
+
 export type Service = {
   slug: string;
   title: string;
   description: string;
-  image: ImageAsset;
+  image: ImageAsset | null;
 };
 
 export type Goal = {
@@ -207,7 +215,14 @@ function toCredential(source: CredentialSource, locale: Locale): Credential {
 }
 
 function toSkill(source: SkillSource): Skill {
-  return { id: source.id, label: source.label, category: source.category, icon: source.icon };
+  return {
+    id: source.id,
+    label: source.label,
+    category: source.category,
+    icon: source.icon,
+    featured: source.featured,
+    usage: source.usage,
+  };
 }
 
 function toService(source: ServiceSource, locale: Locale): Service {
@@ -217,7 +232,7 @@ function toService(source: ServiceSource, locale: Locale): Service {
     slug: source.slug,
     title,
     description: pick(source.description, locale),
-    image: hydrateImage(source.image, title),
+    image: source.image === null ? null : hydrateImage(source.image, title),
   };
 }
 
@@ -309,6 +324,13 @@ export const getSkillGroups = cache((): SkillGroup[] => {
     .filter(([, skills]) => skills.length > 0)
     .map(([category, skills]) => ({ category, skills }));
 });
+
+export const getFeaturedSkillGroups = cache((): UsageSkillGroup[] =>
+  SKILL_USAGES.map((usage) => ({
+    usage,
+    skills: getSkills().filter((skill) => skill.featured && skill.usage === usage),
+  })).filter((group) => group.skills.length > 0),
+);
 
 export const getServices = cache((locale: Locale): Service[] =>
   getSource().services.map((entry) => toService(entry, locale)),

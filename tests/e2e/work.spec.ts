@@ -1,6 +1,11 @@
 import { expect, test } from '@playwright/test';
 
-const EXPECTED_PROJECT_COUNT = 12;
+const EXPECTED_PROJECT_COUNT = 5;
+const RETIRED_REDIRECTS = [
+  { from: 'crocs', to: 'sap-commerce-stores' },
+  { from: 'belsport', to: 'sap-commerce-stores' },
+  { from: 'jdvm-movie', to: 'cinescope' },
+] as const;
 const OFFLINE_SLUGS = ['spartacus-demo', 'k-one', 'tupemesa'];
 
 test('el indice lista todos los proyectos publicados en el HTML servido', async ({ page }) => {
@@ -53,6 +58,38 @@ test('CineScope muestra sus capturas reales', async ({ page }) => {
 
   const screenshot = page.locator('img[src*="cinescope-desktop"]').first();
   await expect(screenshot).toBeVisible();
+});
+
+test('los casos retirados redirigen de forma permanente en ambos idiomas', async ({ request }) => {
+  for (const locale of ['es', 'en']) {
+    for (const { from, to } of RETIRED_REDIRECTS) {
+      const response = await request.get(`/${locale}/work/${from}`, { maxRedirects: 0 });
+      expect(response.status(), `${locale}/${from}`).toBe(308);
+      expect(response.headers()['location'], `${locale}/${from}`).toBe(`/${locale}/work/${to}`);
+    }
+  }
+});
+
+test('el caso unificado de tiendas lista las siete marcas', async ({ page }) => {
+  await page.goto('/en/work/sap-commerce-stores');
+
+  for (const brand of ['Crocs', 'Belsport', 'Bold', 'Bamers', 'Antihuman', 'Aufbau', 'Promesa']) {
+    await expect(page.getByText(brand, { exact: false }).first()).toBeVisible();
+  }
+});
+
+test('el home muestra el bloque De un vistazo y las tres areas', async ({ page }) => {
+  await page.goto('/en');
+
+  await expect(page.getByText('C1 (EF SET 65/100, reading and listening)')).toBeVisible();
+  for (const area of ['Applied AI', 'Full-stack product', 'E-commerce at scale']) {
+    await expect(page.getByRole('heading', { name: area })).toBeVisible();
+  }
+  await expect(page.getByText('Used at work')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Download resume' }).first()).toHaveAttribute(
+    'href',
+    '/cv-en-jonatan-villalba.pdf',
+  );
 });
 
 test('los proyectos con el sitio fuera de linea devuelven 404', async ({ page }) => {

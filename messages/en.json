@@ -40,9 +40,27 @@
     "featuredTitle": "Selected work",
     "expertiseIndex": "02",
     "expertiseTitle": "Areas of expertise",
-    "skillsIndex": "03",
+    "skillsIndex": "04",
     "skillsTitle": "Technical stack",
-    "viewAllWork": "View all work"
+    "viewAllWork": "View all work",
+    "heroCv": "Download resume",
+    "heroContact": "Get in touch",
+    "glanceSoftware": "Software",
+    "glanceSoftwareValue": "{years} years",
+    "glanceAi": "AI engineering",
+    "glanceAiValue": "Since January 2025",
+    "glanceEnglish": "English",
+    "glanceEnglishValue": "C1 (EF SET 65/100, reading and listening)",
+    "glanceTimezone": "Time zone",
+    "glanceTimezoneValue": "UTC-3, 7–8h with ET, 4–5h with CET",
+    "glanceEngagement": "Engagement",
+    "glanceEngagementValue": "Contractor or full-time employment",
+    "experienceIndex": "03",
+    "experienceTitle": "Experience",
+    "experienceMore": "See full experience",
+    "contactIndex": "05",
+    "contactTitle": "Let's talk",
+    "cvDownload": "Download resume"
   },
   "work": {
     "index": "Work index",
@@ -80,7 +98,9 @@
     "state": "State Management & Reactivity",
     "languages": "Languages & Core",
     "quality": "Testing, Quality & DevOps",
-    "ecommerce": "E-commerce & Enterprise Platforms"
+    "ecommerce": "E-commerce & Enterprise Platforms",
+    "work": "Used at work",
+    "personal": "Used in personal projects"
   },
   "cv": {
     "download": "Download PDF",

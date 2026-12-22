@@ -13,7 +13,7 @@ import { Section, SectionHeader } from '@/components/ui/section';
 import { ExperienceTimeline } from '@/components/about/experience-timeline';
 import { CredentialList } from '@/components/about/credential-list';
 import { GoalsList } from '@/components/about/goals-list';
-import { SkillsMatrix } from '@/components/home/skills-matrix';
+import { SkillsByCategory } from '@/components/about/skills-by-category';
 import { buildPageMetadata } from '@/lib/seo/page-metadata';
 
 export async function generateMetadata({ params }: PageProps<'/[locale]/about'>) {
@@ -70,7 +70,7 @@ export default async function AboutPage({ params }: PageProps<'/[locale]/about'>
 
       <Section>
         <SectionHeader index={tAbout('skillsIndex')} title={tAbout('skillsTitle')} />
-        <SkillsMatrix groups={getSkillGroups()} categoryLabels={categoryLabels} />
+        <SkillsByCategory groups={getSkillGroups()} categoryLabels={categoryLabels} />
       </Section>
 
       <Section>

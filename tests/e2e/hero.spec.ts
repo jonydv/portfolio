@@ -40,7 +40,10 @@ for (const { locale, greeting, availability, focus } of HERO_EXPECTATIONS) {
       const rowText = await page
         .locator('main a[href$="/work"]')
         .first()
-        .evaluate((cta) => cta.parentElement?.textContent?.replace(/\s+/g, ' ').trim() ?? '');
+        .evaluate(
+          (cta) =>
+            cta.parentElement?.nextElementSibling?.textContent?.replace(/\s+/g, ' ').trim() ?? '',
+        );
 
       expect(rowText).toContain(availability);
       expect(rowText).toContain(LOCATION);

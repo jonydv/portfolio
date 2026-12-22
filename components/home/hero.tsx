@@ -6,7 +6,14 @@ const PORTRAIT_MAX_WIDTH_PX = 384;
 const PORTRAIT_SIZES = `(min-width: 640px) ${PORTRAIT_MAX_WIDTH_PX}px, 60vw`;
 const PORTRAIT_QUALITY = 80;
 
-export function Hero({ profile, ctaLabel }: { profile: Profile; ctaLabel: string }) {
+type HeroProps = {
+  profile: Profile;
+  ctaLabel: string;
+  cvLabel: string;
+  contactLabel: string;
+};
+
+export function Hero({ profile, ctaLabel, cvLabel, contactLabel }: HeroProps) {
   return (
     <div className="grid items-end gap-12 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
       <div>
@@ -36,6 +43,19 @@ export function Hero({ profile, ctaLabel }: { profile: Profile; ctaLabel: string
           >
             {ctaLabel} →
           </Link>
+          <a
+            href={profile.resume.href}
+            download
+            className="metaline rounded-full border border-hairline px-6 py-3 text-ink transition-colors hover:border-accent hover:text-accent"
+          >
+            {cvLabel}
+          </a>
+          <Link href="/contact" className="metaline text-ink underline-offset-4 hover:text-accent hover:underline">
+            {contactLabel}
+          </Link>
+        </div>
+
+        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
           <span className="metaline flex items-center gap-2">
             <span className="size-2 shrink-0 rounded-full bg-accent" aria-hidden />
             {profile.availability}
