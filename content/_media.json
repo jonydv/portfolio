@@ -338,14 +338,14 @@
   "/projects-images/portfolio-desktop.webp": {
     "width": 1600,
     "height": 900,
-    "bytes": 39412,
-    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoMAAcAA4BaJaQAAq4OtxloAAD+9dsiCMOAZ3il38oCIQAAAAA="
+    "bytes": 72068,
+    "blurDataURL": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoMAAcAA4BaJZwAAp0h1YoAAP70PBwrbWICX2zlIy7oVTqBQq8YAA=="
   },
   "/projects-images/portfolio-mobile.webp": {
     "width": 414,
     "height": 896,
-    "bytes": 28092,
-    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAwCdASoMABoAPu1iqk2ppaQiMAgBMB2JZwAAeriZ6cwAAP7wXIDxUespp1klkrXeTeoONJBNFMLA2w9trA90e5/JgEIWg3X2+b6F4uTWuO/ebXJAF0gAAAA="
+    "bytes": 44912,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAwCdASoMABoAPu1iqU2ppaOiMAgBMB2JZwAAeObuYAAA/vBB+1XPH9bgFDIv/SLZYR/oqCqiTsVIWz4OlsJU0ZuYM0/nBc/IfUO/uQ76/t+2DnA1w7dv1XKhwAAA"
   },
   "/projects-images/promesa-desktop.webp": {
     "width": 962,
