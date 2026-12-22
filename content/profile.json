@@ -15,16 +15,17 @@
   "specialties": [
     "TypeScript",
     "Python",
+    "AI agents",
     "RAG",
     "Generative UI",
     "MCP",
-    "Next.js",
+    "React/Next.js",
     "Angular",
-    "SAP Spartacus"
+    "SAP Composable Storefront"
   ],
   "summary": {
-    "es": "Ingeniero full-stack con 10 años en desarrollo de software, enfocado en ingeniería de IA desde enero de 2025. En Qubik Commerce pasé de senior frontend a tech lead de frontend. En Safecore, una plataforma multi-tenant de inspecciones de riesgo para aseguradoras, formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: orienta a los empleados en sus flujos de trabajo y responde con texto y componentes de interfaz, según los permisos de cada uno. También lideré el frontend de tiendas de alto tráfico como Crocs, Belsport y Bold sobre SAP Composable Storefront (Spartacus). Desde julio de 2026 profundizo en Python con proyectos propios. Inglés C1 (lectura y comprensión auditiva) · español nativo.",
-    "en": "Full-stack engineer with 10 years in software development, focused on AI engineering since January 2025. At Qubik Commerce I grew from senior frontend engineer to frontend tech lead. On Safecore, a multi-tenant risk-inspection platform for insurers, I was part of the cross-functional team that built its AI assistant, now in production: it guides employees through their workflows and answers with text and interface components, within each user's permissions. I also led the frontend of high-traffic stores such as Crocs, Belsport and Bold on SAP Composable Storefront (Spartacus). Since July 2026 I've been going deeper in Python through my own projects. English C1 (reading and listening) · native Spanish."
+    "es": "Desarrollador full-stack con 10 años en desarrollo de software, enfocado en ingeniería de IA desde enero de 2025. En Qubik Commerce pasé de senior frontend a tech lead de frontend. En Safecore, una plataforma multi-tenant de inspecciones de riesgo para aseguradoras, con aplicación web (Next.js, React 19) y app móvil en React Native (Expo), formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: orienta a los empleados en sus flujos de trabajo y responde con texto y componentes de interfaz, según los permisos de cada uno. También lideré el frontend de tiendas de alto tráfico como Crocs, Belsport y Bold sobre SAP Composable Storefront (Spartacus). Desde julio de 2026 profundizo en Python (FastAPI, LangChain, LangGraph, evals) con proyectos propios. Inglés C1 (EF SET, lectura y comprensión auditiva), con soltura en entrevistas técnicas · español nativo.",
+    "en": "Full-stack engineer with 10 years in software development, focused on AI engineering since January 2025. At Qubik Commerce I grew from senior frontend engineer to frontend tech lead. On Safecore, a multi-tenant risk-inspection platform for insurers with a web app (Next.js, React 19) and a React Native (Expo) mobile app, I was part of the cross-functional team that built its AI assistant, now in production: it guides employees through their workflows and answers with text and interface components, within each user's permissions. I also led the frontend of high-traffic stores such as Crocs, Belsport and Bold on SAP Composable Storefront (Spartacus). Since July 2026 I've been going deeper in Python (FastAPI, LangChain, LangGraph, evals) through my own projects. English C1 (EF SET, reading and listening), comfortable in technical interviews · native Spanish."
   },
   "bio": {
     "es": "Me interesa que la IA ayude a hacer algo, no solo a leer una respuesta. En Qubik usé Vercel AI SDK, salida estructurada validada con Zod y RAG sobre pgvector, y construí un servidor MCP interno para los agentes de código del equipo. Hoy profundizo en Python con proyectos propios, empezando por un asistente de derecho del consumidor. Mi base son 10 años de desarrollo web: React, Next.js, Angular, Node.js y NestJS, con experiencia en migraciones, arquitectura y liderazgo técnico.",

@@ -18,7 +18,7 @@
     },
     "body": {
       "es": [
-        "Safecore es una plataforma SaaS para gestionar inspecciones técnicas de riesgo, dirigida a aseguradoras e ingenierías de riesgo. Es multi-tenant y está en producción desde mediados de 2025. Cada empresa define sus propios flujos con tareas, encuestas y reportes, y cada paso puede ser obligatorio, opcional o depender de una condición.",
+        "Safecore es una plataforma SaaS para gestionar inspecciones técnicas de riesgo, dirigida a aseguradoras e ingenierías de riesgo. Es multi-tenant y está en producción desde mediados de 2025. La aplicación web está hecha con Next.js y React 19, y hay una app móvil en React Native (Expo). Cada empresa define sus propios flujos con tareas, encuestas y reportes, y cada paso puede ser obligatorio, opcional o depender de una condición.",
         "Esa flexibilidad tenía un costo para los empleados que completaban las tareas. Había flujos y reportes que entender, y una solicitud era un formulario grande, con muchos campos, dependencias entre ellos y restricciones de negocio. Yo era tech lead del frontend cuando surgió la necesidad de ayudarlos con IA, y formé parte del equipo interdisciplinario que la construyó: trabajé en todas sus partes y revisé el código, sobre todo del equipo de frontend.",
         "El asistente está en producción y su función es orientar. Responde preguntas sobre los flujos y explica cómo armar una solicitud o una orden de trabajo. No contesta solo con texto: también muestra componentes de la propia aplicación dentro de la conversación.",
         "Conoce las dependencias y restricciones por dos vías: un servidor MCP con las reglas de negocio y la documentación que preparamos sobre permisos, casos de uso y restricciones.",
@@ -27,7 +27,7 @@
         "Cuando dejé el proyecto trabajábamos en que el asistente creara las solicitudes junto con el usuario, paso a paso y con los permisos correspondientes. Ese agente fue el punto de partida de QUBI, el asistente de IA que Qubik ofrece hoy y que también funciona en una aplicación de recursos humanos."
       ],
       "en": [
-        "Safecore is a SaaS platform for managing technical risk inspections, built for insurers and risk-engineering firms. It is multi-tenant and has been in production since mid-2025. Each company defines its own workflows with tasks, surveys and reports, and every step can be required, optional or conditional.",
+        "Safecore is a SaaS platform for managing technical risk inspections, built for insurers and risk-engineering firms. It is multi-tenant and has been in production since mid-2025. The web application is built with Next.js and React 19, and there is a mobile app in React Native (Expo). Each company defines its own workflows with tasks, surveys and reports, and every step can be required, optional or conditional.",
         "That flexibility came at a cost for the employees completing the tasks. They had workflows and reports to understand, and a request was a large form with many fields, dependencies between them, and business rules. I was the frontend tech lead when the need to help them with AI came up, and I was part of the cross-functional team that built it: I worked on every part of it and reviewed the team's code, especially on the frontend.",
         "The assistant is in production, and its job is to guide. It answers questions about the workflows and explains how to put together a request or a work order. It doesn't reply with text alone: it also shows the application's own components inside the conversation.",
         "It gets the dependencies and restrictions from two places: an MCP server with the business rules, and documentation we prepared on permissions, use cases and constraints.",
@@ -43,7 +43,9 @@
       "mcp",
       "rag",
       "pgvector",
-      "zod"
+      "zod",
+      "react",
+      "react-native"
     ],
     "tags": [
       "ai",

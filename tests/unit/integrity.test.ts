@@ -16,8 +16,8 @@ import { ICON_NAMES } from '@/lib/content/schema/primitives';
 
 const PUBLIC_ROOT = join(process.cwd(), 'public');
 const EXPECTED_PROJECT_COUNT = 13;
-const EXPECTED_SERVICE_COUNT = 3;
-const EXPECTED_FEATURED_SKILL_COUNT = 17;
+const EXPECTED_SERVICE_COUNT = 4;
+const EXPECTED_FEATURED_SKILL_COUNT = 26;
 const EXPECTED_GENERATED_MEDIA_COUNT = 1;
 const RETIRED_PROJECT_SLUGS = ['jdvm-movie'];
 const STORE_PROJECT_SLUGS = ['crocs', 'belsport', 'bold', 'bamers', 'antihuman', 'aufbau', 'promesa'];
@@ -92,7 +92,7 @@ describe('integridad de proyectos', () => {
 });
 
 describe('integridad de la portada del reclutador', () => {
-  it('se publican tres areas de especializacion', () => {
+  it('se publican cuatro areas de especializacion', () => {
     expect(source.services).toHaveLength(EXPECTED_SERVICE_COUNT);
   });
 
@@ -114,6 +114,52 @@ describe('integridad de la portada del reclutador', () => {
       const project = source.projects.find((candidate) => candidate.slug === store);
       expect(project?.role.en, store).toBe('Frontend lead');
     }
+  });
+});
+
+describe('integridad de palabras clave y evidencia', () => {
+  const FEATURED_PERSONAL_IDS = [
+    'python',
+    'fastapi',
+    'langchain',
+    'langgraph',
+    'qdrant',
+    'llm-evals',
+    'opentelemetry',
+    'nestjs',
+    'playwright',
+    'docker',
+  ];
+  const UNSUPPORTED_SKILL_LABELS = /aws\b|azure|gcp|kubernetes|terraform|fine-tuning|java\b|\.net/i;
+  const FORBIDDEN_TEXT = ['evals in CI', 'evals en CI', 'SafeCore', 'risk-analysis', 'Ingeniero full-stack'];
+
+  it('toda skill destacada enlaza a su evidencia', () => {
+    for (const skill of source.skills.filter((candidate) => candidate.featured)) {
+      expect(skill.evidence, skill.id).not.toBeNull();
+    }
+  });
+
+  it('las skills de Python y evals figuran solo como trabajo propio', () => {
+    for (const id of FEATURED_PERSONAL_IDS) {
+      expect(source.skills.find((skill) => skill.id === id)?.usage, id).toBe('personal');
+    }
+  });
+
+  it('el stack destacado no declara tecnologias sin respaldo', () => {
+    for (const skill of source.skills.filter((candidate) => candidate.featured)) {
+      expect(skill.label, skill.id).not.toMatch(UNSUPPORTED_SKILL_LABELS);
+    }
+  });
+
+  it('ningun texto publico contiene afirmaciones descartadas', () => {
+    const serialized = JSON.stringify([source.profile, source.experience, source.projects, source.goals]);
+    for (const forbidden of FORBIDDEN_TEXT) expect(serialized).not.toContain(forbidden);
+  });
+
+  it('el rol de Qubik se divide en las fechas confirmadas', () => {
+    const qubik = source.experience.find((entry) => entry.id === 'qubik-commerce');
+    expect(qubik?.highlights.en[0]).toContain('Mar 2021 – Jan 2023');
+    expect(qubik?.highlights.en[0]).toContain('Jan 2023 – Jun 2026');
   });
 });
 
@@ -197,7 +243,7 @@ describe('consistencia editorial y de perfil', () => {
     }
   });
 
-  it('ningun contenido usa SafeCore con C mayuscula ni atribuye evals ni Buenos Aires', () => {
+  it('ningun contenido usa SafeCore con C mayuscula ni Buenos Aires', () => {
     const payload = JSON.stringify({
       profile: source.profile,
       experience: source.experience,
@@ -208,8 +254,20 @@ describe('consistencia editorial y de perfil', () => {
     });
 
     expect(payload).not.toContain('SafeCore');
-    expect(payload.toLowerCase()).not.toContain('evals');
     expect(payload).not.toContain('Buenos Aires');
+  });
+
+  it('los evals solo se atribuyen a proyectos propios, nunca a Qubik, Safecore ni a las areas', () => {
+    const qubik = source.experience.find((entry) => entry.id === 'qubik-commerce');
+    const attributedToWork = JSON.stringify({
+      qubik,
+      projects: source.projects,
+      services: source.services,
+      goals: source.goals,
+    });
+
+    expect(attributedToWork.toLowerCase()).not.toContain('evals');
+    expect(source.skills.find((skill) => skill.id === 'llm-evals')?.usage).toBe('personal');
   });
 
   it('ningun resumen mezcla 10 anos con IA en la misma oracion', () => {

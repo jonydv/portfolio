@@ -7,8 +7,8 @@
       "en": "Applied AI"
     },
     "description": {
-      "es": "Asistentes que responden con texto y componentes, RAG sobre datos propios, tool calling y servidores MCP.",
-      "en": "Assistants that answer with text and components, RAG on your own data, tool calling and MCP servers."
+      "es": "Asistentes y agentes de IA que responden con texto y componentes, RAG sobre datos propios, tool calling y servidores MCP.",
+      "en": "AI assistants and agents that answer with text and components, RAG on your own data, tool calling and MCP servers."
     }
   },
   {
@@ -19,13 +19,25 @@
       "en": "Full-stack product"
     },
     "description": {
-      "es": "Next.js, React, Angular y NestJS con contratos tipados, tests y despliegue continuo.",
-      "en": "Next.js, React, Angular and NestJS with typed contracts, tests and continuous delivery."
+      "es": "Next.js, React, Angular y NestJS con contratos tipados, tests (Vitest, Jest, Cypress), CI/CD, rendimiento medido (Core Web Vitals, GTmetrix), accesibilidad WCAG 2.1 AA y design systems.",
+      "en": "Next.js, React, Angular and NestJS with typed contracts, testing (Vitest, Jest, Cypress), CI/CD, measured performance (Core Web Vitals, GTmetrix), WCAG 2.1 AA accessibility and design systems."
+    }
+  },
+  {
+    "slug": "technical-leadership",
+    "order": 2,
+    "title": {
+      "es": "Liderazgo técnico",
+      "en": "Technical leadership"
+    },
+    "description": {
+      "es": "Arquitectura inicial de los proyectos, librerías internas, code review y mentoring en equipos de frontend.",
+      "en": "Initial project architecture, internal libraries, code review and mentoring on frontend teams."
     }
   },
   {
     "slug": "ecommerce-at-scale",
-    "order": 2,
+    "order": 3,
     "title": {
       "es": "E-commerce a escala",
       "en": "E-commerce at scale"

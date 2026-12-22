@@ -5,7 +5,8 @@
     "category": "languages",
     "icon": "/icons/typescript.svg",
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "angular",
@@ -13,7 +14,8 @@
     "category": "frameworks",
     "icon": "/icons/angular.svg",
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/crocs"
   },
   {
     "id": "rxjs",
@@ -29,9 +31,12 @@
   },
   {
     "id": "sap-spartacus",
-    "label": "SAP Spartacus",
+    "label": "SAP Composable Storefront",
     "category": "ecommerce",
-    "icon": "/icons/spartacus.png"
+    "icon": "/icons/spartacus.png",
+    "featured": true,
+    "usage": "work",
+    "evidence": "/work/marchand"
   },
   {
     "id": "nextjs",
@@ -39,15 +44,17 @@
     "category": "frameworks",
     "icon": "/icons/nextjs.svg",
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "react",
-    "label": "React",
+    "label": "React 19",
     "category": "frameworks",
     "icon": "/icons/reactjs.svg",
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "nodejs",
@@ -55,7 +62,8 @@
     "category": "backend",
     "icon": "/icons/nodejs.svg",
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/about#qubik-commerce"
   },
   {
     "id": "express",
@@ -167,9 +175,12 @@
   },
   {
     "id": "react-native",
-    "label": "React Native",
+    "label": "React Native (Expo)",
     "category": "frameworks",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "microfrontends",
@@ -243,7 +254,8 @@
     "category": "backend",
     "icon": null,
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "angular-material",
@@ -299,19 +311,26 @@
     "category": "quality",
     "icon": null,
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/about#qubik-commerce"
   },
   {
     "id": "jest",
     "label": "Jest",
     "category": "quality",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "work",
+    "evidence": "/about#qubik-commerce"
   },
   {
     "id": "cypress",
     "label": "Cypress",
     "category": "quality",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "work",
+    "evidence": "/about#qubik-commerce"
   },
   {
     "id": "core-web-vitals",
@@ -329,13 +348,19 @@
     "id": "github-actions",
     "label": "GitHub Actions",
     "category": "quality",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "work",
+    "evidence": "/about#qubik-commerce"
   },
   {
     "id": "jenkins",
     "label": "Jenkins",
     "category": "quality",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "work",
+    "evidence": "/about#qubik-commerce"
   },
   {
     "id": "docker",
@@ -343,7 +368,8 @@
     "category": "quality",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "gitflow",
@@ -429,7 +455,8 @@
     "category": "backend",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "https://github.com/jonydv/ecommerce"
   },
   {
     "id": "prisma",
@@ -459,7 +486,10 @@
     "id": "opentelemetry",
     "label": "OpenTelemetry",
     "category": "backend",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "sql",
@@ -479,7 +509,8 @@
     "category": "ai",
     "icon": null,
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "mcp",
@@ -487,15 +518,17 @@
     "category": "ai",
     "icon": null,
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "rag",
-    "label": "RAG (Hybrid Search)",
+    "label": "RAG on pgvector",
     "category": "ai",
     "icon": null,
     "featured": true,
-    "usage": "work"
+    "usage": "work",
+    "evidence": "/work/safecore"
   },
   {
     "id": "python",
@@ -503,7 +536,8 @@
     "category": "languages",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "fastapi",
@@ -511,7 +545,8 @@
     "category": "backend",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "pydantic",
@@ -523,7 +558,10 @@
     "id": "langchain",
     "label": "LangChain",
     "category": "ai",
-    "icon": null
+    "icon": null,
+    "featured": true,
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "langgraph",
@@ -531,7 +569,8 @@
     "category": "ai",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "qdrant",
@@ -539,7 +578,8 @@
     "category": "ai",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   },
   {
     "id": "pgvector",
@@ -559,6 +599,16 @@
     "category": "quality",
     "icon": null,
     "featured": true,
-    "usage": "personal"
+    "usage": "personal",
+    "evidence": "/work/portfolio-enterprise"
+  },
+  {
+    "id": "llm-evals",
+    "label": "LLM evals",
+    "category": "ai",
+    "icon": null,
+    "featured": true,
+    "usage": "personal",
+    "evidence": "/about#independent-ai-projects"
   }
 ]

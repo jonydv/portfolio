@@ -14,7 +14,8 @@ export function ExperienceTimeline({ entries, locale, presentLabel }: Experience
       {entries.map((entry, index) => (
         <li
           key={entry.id}
-          className="grid gap-6 border-t border-hairline pt-6 lg:grid-cols-[14rem_minmax(0,1fr)]"
+          id={entry.id}
+          className="grid scroll-mt-24 gap-6 border-t border-hairline pt-6 lg:grid-cols-[14rem_minmax(0,1fr)]"
         >
           <div>
             <p className="metaline">{String(index + 1).padStart(2, '0')}</p>
