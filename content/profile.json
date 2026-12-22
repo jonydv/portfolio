@@ -5,42 +5,42 @@
     "en": "Hi, I'm"
   },
   "headline": {
-    "es": "AI Engineer",
-    "en": "AI Engineer"
+    "es": "Full-Stack AI Engineer",
+    "en": "Full-Stack AI Engineer"
   },
   "focus": {
-    "es": "Python · TypeScript · RAG · Agentes · MCP · Evals",
-    "en": "Python · TypeScript · RAG · Agents · MCP · Evals"
+    "es": "Asistentes de IA que responden con interfaz, no solo texto",
+    "en": "AI assistants that answer with UI, not just text"
   },
   "specialties": [
-    "Python",
     "TypeScript",
+    "Python",
     "RAG",
-    "LangGraph",
+    "Generative UI",
     "MCP",
-    "NestJS",
     "Next.js",
-    "Angular"
+    "Angular",
+    "SAP Spartacus"
   ],
   "summary": {
-    "es": "AI Engineer y desarrollador frontend y full-stack senior que lleva features de LLM a producción, con 10 años construyendo productos web en TypeScript (Angular, React, Next.js, NestJS, PostgreSQL) y sistemas de IA en Python (FastAPI, LangGraph, RAG híbrido sobre Qdrant y pgvector, MCP, evals en CI). En Qubik Commerce (2021–2026) construí la capa de IA de SafeCore, un servidor MCP interno para los agentes de código del equipo, y lideré el frontend de tiendas de alto tráfico sobre SAP Spartacus.",
-    "en": "AI Engineer and senior frontend and full-stack engineer who ships LLM features to production, with 10 years building web products in TypeScript (Angular, React, Next.js, NestJS, PostgreSQL) and AI systems in Python (FastAPI, LangGraph, hybrid RAG on Qdrant and pgvector, MCP, evals in CI). At Qubik Commerce (2021–2026) I built the AI layer of SafeCore, an internal MCP server for the team's coding agents, and led the frontend of high-traffic storefronts on SAP Spartacus."
+    "es": "Ingeniero full-stack con 10 años en desarrollo de software, enfocado en ingeniería de IA desde enero de 2025. En Qubik Commerce pasé de senior frontend a tech lead de frontend. En Safecore, una plataforma multi-tenant de inspecciones de riesgo para aseguradoras, formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: orienta a los empleados en sus flujos de trabajo y responde con texto y componentes de interfaz, según los permisos de cada uno. También lideré el frontend de tiendas de alto tráfico como Crocs, Belsport y Bold sobre SAP Composable Storefront (Spartacus). Desde julio de 2026 profundizo en Python con proyectos propios. Inglés C1 (lectura y comprensión auditiva) · español nativo.",
+    "en": "Full-stack engineer with 10 years in software development, focused on AI engineering since January 2025. At Qubik Commerce I grew from senior frontend engineer to frontend tech lead. On Safecore, a multi-tenant risk-inspection platform for insurers, I was part of the cross-functional team that built its AI assistant, now in production: it guides employees through their workflows and answers with text and interface components, within each user's permissions. I also led the frontend of high-traffic stores such as Crocs, Belsport and Bold on SAP Composable Storefront (Spartacus). Since July 2026 I've been going deeper in Python through my own projects. English C1 (reading and listening) · native Spanish."
   },
   "bio": {
-    "es": "Ingeniería de IA de punta a punta: sistemas en Python con FastAPI (streaming por SSE, salida estructurada con Pydantic), recuperación híbrida (BM25 + embeddings) sobre Qdrant y pgvector, agentes con LangGraph y aprobación humana, servidores MCP, guardrails, OpenTelemetry y evals en CI. En TypeScript, features de IA con Vercel AI SDK, tool calling y salida validada con Zod. Sobre esa base, backend con NestJS (Prisma, PostgreSQL, BullMQ, Testcontainers) y arquitecturas frontend empresariales en React/Next.js (App Router, RSC) y Angular (Signals, SSR, Nx). Trayectoria probada en storefronts de alto tráfico, contratos tipados entre frontend y microservicios, TDD y CI/CD.",
-    "en": "End-to-end AI engineering: Python systems with FastAPI (SSE streaming, Pydantic structured output), hybrid retrieval (BM25 + embeddings) on Qdrant and pgvector, LangGraph agents with human approval, MCP servers, guardrails, OpenTelemetry and evals in CI. In TypeScript, AI features with the Vercel AI SDK, tool calling and Zod-validated output. On top of that, NestJS backends (Prisma, PostgreSQL, BullMQ, Testcontainers) and enterprise frontend architectures in React/Next.js (App Router, RSC) and Angular (Signals, SSR, Nx). Proven track record on high-traffic storefronts, typed contracts between frontend and microservices, TDD and CI/CD."
+    "es": "Me interesa que la IA ayude a hacer algo, no solo a leer una respuesta. En Qubik usé Vercel AI SDK, salida estructurada validada con Zod y RAG sobre pgvector, y construí un servidor MCP interno para los agentes de código del equipo. Hoy profundizo en Python con proyectos propios, empezando por un asistente de derecho del consumidor. Mi base son 10 años de desarrollo web: React, Next.js, Angular, Node.js y NestJS, con experiencia en migraciones, arquitectura y liderazgo técnico.",
+    "en": "I care about AI that helps people get something done, not just read an answer. At Qubik I worked with the Vercel AI SDK, Zod-validated structured output and RAG on pgvector, and built an internal MCP server for the team's coding agents. I'm now going deeper in Python through my own projects, starting with a consumer-law assistant. My foundation is 10 years of web development with React, Next.js, Angular, Node.js and NestJS, including migrations, architecture and technical leadership."
   },
   "expertiseIntro": {
-    "es": "Aporto valor a los equipos de producto combinando arquitectura sólida, metodologías ágiles y las mejores prácticas de la industria para construir software escalable. Me enfoco en resolver problemas complejos de negocio mediante tecnología moderna, siempre priorizando el rendimiento, la accesibilidad y la experiencia de usuario.",
-    "en": "I bring value to product teams by combining solid architecture, agile methodologies, and industry best practices to build scalable software. I focus on solving complex business problems through modern technology, always prioritizing performance, accessibility, and user experience."
+    "es": "Trabajo donde se cruzan la IA y el producto: que el modelo responda bien, que el resultado se pueda verificar y que la experiencia sea clara para quien la usa.",
+    "en": "I work where AI meets product: getting the model to answer well, making the result verifiable, and keeping the experience clear for the people using it."
   },
   "location": {
-    "es": "Buenos Aires, Argentina",
-    "en": "Buenos Aires, Argentina"
+    "es": "Argentina",
+    "en": "Argentina"
   },
   "availability": {
-    "es": "Abierto a remoto — EE. UU., LATAM y Europa (UTC-3)",
-    "en": "Open to Remote — US, LATAM & EU (UTC-3, full ET overlap)"
+    "es": "Remoto desde Argentina · EE. UU., Europa y LATAM (UTC-3)",
+    "en": "Remote from Argentina · 7–8h overlap with ET, 4–5h with CET"
   },
   "email": "jonatandavidvillalba@gmail.com",
   "yearsOfExperience": 10,

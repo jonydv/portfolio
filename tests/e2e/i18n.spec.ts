@@ -20,6 +20,16 @@ test('respeta Accept-Language', async ({ browser }) => {
   await context.close();
 });
 
+test('la raiz cae en ingles cuando el navegador prefiere otro idioma', async ({ browser }) => {
+  const context = await browser.newContext({ locale: 'fr-FR' });
+  const page = await context.newPage();
+
+  await page.goto('/');
+  await expect(page).toHaveURL(/\/en$/);
+
+  await context.close();
+});
+
 test('el conmutador preserva la subruta', async ({ page }) => {
   await page.goto('/es/work/marchand');
   await page.getByRole('button', { name: 'en', exact: true }).click();
@@ -39,6 +49,11 @@ test('cada pagina declara canonical y hreflang consistentes', async ({ page }) =
   expect(hreflangs).toContain('es');
   expect(hreflangs).toContain('en');
   expect(hreflangs).toContain('x-default');
+
+  const xDefaultHref = await page
+    .locator('link[rel="alternate"][hreflang="x-default"]')
+    .getAttribute('href');
+  expect(xDefaultHref).toContain('/en/work');
 });
 
 test('los redirects legacy preservan el SEO', async ({ page }) => {

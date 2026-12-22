@@ -1,30 +1,33 @@
 [
   {
-    "id": "professional-development",
-    "company": "Pausa profesional",
+    "id": "independent-ai-projects",
+    "company": {
+      "es": "Proyectos propios de IA",
+      "en": "Independent AI projects"
+    },
     "companyUrl": null,
     "role": {
-      "es": "Ingeniería de IA en Python y proyectos full-stack",
-      "en": "AI Engineering in Python & Full-Stack Projects"
+      "es": "Ingeniería de IA y full-stack",
+      "en": "AI and full-stack engineering"
     },
     "start": "2026-07",
     "end": null,
     "location": {
-      "es": "Buenos Aires, Argentina · Remoto",
-      "en": "Buenos Aires, Argentina · Remote"
+      "es": "Argentina · Remoto",
+      "en": "Argentina · Remote"
     },
     "employmentType": "career-break",
     "order": 0,
     "highlights": {
       "es": [
-        "Construyo un asistente de derecho del consumidor sobre los textos legales oficiales de Argentina: respuestas con cita por artículo y fecha de vigencia, búsqueda híbrida, un servidor MCP y evals (en curso).",
-        "Sistemas de IA en Python: FastAPI con streaming por SSE, salida estructurada con Pydantic, recuperación híbrida (BM25 + embeddings) sobre Qdrant y pgvector, agentes con LangGraph y aprobación humana, servidores MCP, guardrails, OpenTelemetry y evals en CI.",
-        "Profundidad en backend con NestJS: una API con Prisma y PostgreSQL, guards con JWT, tests de integración con Testcontainers, BullMQ y OpenTelemetry."
+        "Construyo un asistente de derecho del consumidor sobre los textos legales oficiales de Argentina, pensado para responder con citas por artículo y fecha de vigencia (en curso).",
+        "Práctica propia de ingeniería de IA en Python en repositorios de laboratorio personales: servicios FastAPI con streaming por SSE, salida estructurada con Pydantic, recuperación híbrida (BM25 + embeddings) y agentes con LangGraph.",
+        "Proyecto de e-commerce con una API en NestJS (Prisma, PostgreSQL) y una tienda en Next.js, con las decisiones de diseño por escrito (github.com/jonydv/ecommerce)."
       ],
       "en": [
-        "Building a consumer-law assistant over Argentina's official legal texts: answers with article-level citations and as-of dates, hybrid search, an MCP server and evals (in progress).",
-        "AI systems in Python: FastAPI with SSE streaming, Pydantic structured output, hybrid retrieval (BM25 + embeddings) on Qdrant and pgvector, LangGraph agents with human approval, MCP servers, guardrails, OpenTelemetry and evals in CI.",
-        "Backend depth in NestJS: an API with Prisma and PostgreSQL, JWT guards, integration tests with Testcontainers, BullMQ and OpenTelemetry."
+        "Building a consumer-law assistant over Argentina's official legal texts, designed to answer with article-level citations and an as-of date (in progress).",
+        "Self-directed practice in Python AI engineering in personal lab repositories: FastAPI services with SSE streaming, Pydantic structured output, hybrid retrieval (BM25 + embeddings) and LangGraph agents.",
+        "E-commerce project with a NestJS API (Prisma, PostgreSQL) and a Next.js storefront, with written design decisions (github.com/jonydv/ecommerce)."
       ]
     },
     "stack": [
@@ -33,14 +36,9 @@
       "pydantic",
       "langgraph",
       "rag",
-      "qdrant",
-      "pgvector",
-      "mcp",
       "nestjs",
       "prisma",
-      "postgresql",
-      "testcontainers",
-      "opentelemetry"
+      "postgresql"
     ]
   },
   {
@@ -48,35 +46,39 @@
     "company": "Qubik Commerce",
     "companyUrl": null,
     "role": {
-      "es": "Senior Front-End Engineer · Frontend, Full-Stack y features de IA",
-      "en": "Senior Front-End Engineer · Frontend, Full-Stack & AI features"
+      "es": "Software Engineer · Foco en frontend",
+      "en": "Software Engineer · Frontend focus"
     },
     "start": "2021-03",
     "end": "2026-06",
     "location": {
-      "es": "Buenos Aires, Argentina · Remoto",
-      "en": "Buenos Aires, Argentina · Remote"
+      "es": "Argentina · Remoto",
+      "en": "Argentina · Remote"
     },
     "employmentType": "full-time",
     "order": 1,
     "highlights": {
       "es": [
-        "Entré para liderar el frontend y el trabajo creció hacia full-stack e IA.",
-        "Construí la capa de IA de SafeCore, el producto multi-tenant de análisis de riesgos de Qubik: Vercel AI SDK con GPT-4o mini, streaming, tool calling, salida estructurada validada con Zod, RAG con pgvector y evals antes de cada cambio.",
+        "Senior Frontend Engineer (2021–2023) → Frontend Tech Lead (2023–2026). El trabajo creció hacia full-stack e IA.",
+        "Tech lead de frontend de Safecore, el SaaS multi-tenant de Qubik para inspecciones técnicas de riesgo, dirigido a aseguradoras e ingenierías de riesgo, con una aplicación web y una app móvil en React Native (Expo) (en producción desde mediados de 2025). Desde enero de 2025 formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: responde preguntas sobre los flujos de cada empresa con texto y componentes de interfaz, según los permisos de cada usuario. Trabajé en todas sus partes (la interfaz del chat y el streaming, los componentes de generative UI, el tool calling, un servidor MCP con las reglas de negocio, RAG sobre pgvector y la salida validada con Zod; Vercel AI SDK, GPT-4o mini) y revisé el código del equipo, sobre todo del frontend.",
+        "Participé en el desarrollo inicial de QUBI, el asistente de IA de Qubik, que nació del agente de Safecore y hoy está en producción en Safecore y en TeamPulse, una aplicación de recursos humanos. Los dos productos comparten la librería de interfaz y los contratos con el backend.",
         "Construí un servidor MCP (Model Context Protocol) interno con las reglas de negocio, la arquitectura y las convenciones del repositorio para los agentes de código, y lideré la adopción de Claude Code y Cursor en el equipo.",
-        "Lideré el frontend de tiendas de e-commerce de alto tráfico para Crocs, Belsport, Bold y Marchand, en Angular (hasta v21, Signals, SSR) sobre SAP Composable Storefront (Spartacus) y SAP Commerce Cloud.",
+        "Lideré el frontend de tiendas de e-commerce de alto tráfico para Crocs, Belsport y Bold, en Angular (hasta v21, Signals, SSR) sobre SAP Composable Storefront (Spartacus) y SAP Commerce Cloud.",
+        "Como tech lead de frontend, arranqué proyectos nuevos desde cero y definí la arquitectura inicial y las convenciones que siguió el equipo; revisé y mergeé los pull requests del equipo y mentoreé a otros miembros.",
+        "Armé monorepos Nx, librerías internas de componentes y Design Systems para Angular y React/Next.js, publicadas en un registro npm privado en AWS CodeArtifact y usadas por varios equipos; diseñé arquitecturas de estado con TanStack Query, Zustand, Redux Toolkit y Angular Signals.",
         "Construí servicios Backend-for-Frontend en Node.js y Route Handlers de Next.js: agregación GraphQL/REST en contratos tipados, autenticación del lado del servidor (OAuth2, JWT, cookies HttpOnly), caché con Redis, PostgreSQL y resiliencia ante servicios caídos.",
-        "Diseñé arquitecturas de estado con TanStack Query, Zustand, Redux Toolkit y Angular Signals; armé monorepos Nx, librerías de componentes compartidas y Design Systems para Angular y React/Next.js usados por varios equipos.",
-        "Core Web Vitals (LCP, CLS, INP), WCAG 2.1 AA, TDD (Vitest, Jest, Jasmine, Cypress) y CI/CD (GitHub Actions, Jenkins) con controles de calidad en cada deploy."
+        "Mejoré la performance y la accesibilidad a partir de mediciones: analicé las páginas con GTmetrix y Core Web Vitals (LCP, CLS, INP), apliqué carga diferida, lazy loading e imports dinámicos, y volví a medir; WCAG 2.1 AA, TDD (Vitest, Jest, Jasmine, Cypress) y CI/CD (GitHub Actions, Jenkins) con controles de calidad en cada deploy."
       ],
       "en": [
-        "Hired to lead the frontend; the work grew into full-stack and AI.",
-        "Built the AI layer of SafeCore, Qubik's multi-tenant risk-analysis product: Vercel AI SDK with GPT-4o mini, streaming, tool calling, Zod-validated structured output, RAG with pgvector, and evals before changes shipped.",
-        "Built an internal MCP (Model Context Protocol) server exposing the repository's business rules, architecture and library conventions to AI coding agents, and led the team's adoption of Claude Code and Cursor.",
-        "Led the frontend of high-traffic e-commerce storefronts for Crocs, Belsport, Bold and Marchand, in Angular (up to v21, Signals, SSR) on SAP Composable Storefront (Spartacus) and SAP Commerce Cloud.",
+        "Senior Frontend Engineer (2021–2023) → Frontend Tech Lead (2023–2026). The work grew into full-stack and AI.",
+        "Frontend tech lead of Safecore, Qubik's multi-tenant SaaS for technical risk inspections, for insurers and risk-engineering firms, with a web app and a React Native (Expo) mobile app (in production since mid-2025). From January 2025, part of the cross-functional team that built its AI assistant, now in production: it answers questions about each company's workflows with text and interface components, within each user's permissions. I worked across every part of it (chat interface and streaming, generative UI components, tool calling, an MCP server with the business rules, RAG on pgvector, Zod-validated output; Vercel AI SDK, GPT-4o mini) and reviewed the team's code, especially on the frontend.",
+        "Worked on the early development of QUBI, Qubik's AI assistant, which grew out of the Safecore agent and now runs in production in Safecore and TeamPulse, an HR application. Both products share the same UI library and backend contracts.",
+        "Built an internal MCP (Model Context Protocol) server that gave the team's coding agents the repository's business rules, architecture and library conventions, and led the team's adoption of Claude Code and Cursor.",
+        "Led the frontend of high-traffic e-commerce storefronts for Crocs, Belsport and Bold, in Angular (up to v21, Signals, SSR) on SAP Composable Storefront (Spartacus) and SAP Commerce Cloud.",
+        "As frontend tech lead, started new projects from scratch and set the initial frontend architecture and conventions the team followed; reviewed and merged the team's pull requests and mentored teammates.",
+        "Built Nx monorepos, internal component libraries and Design Systems for Angular and React/Next.js, published to a private npm registry on AWS CodeArtifact and used by several squads; designed state architectures with TanStack Query, Zustand, Redux Toolkit and Angular Signals.",
         "Built Node.js Backend-for-Frontend services and Next.js Route Handlers: GraphQL/REST aggregation into typed contracts, server-side auth (OAuth2, JWT, HttpOnly cookies), Redis caching, PostgreSQL and resilience for failing services.",
-        "Designed state architectures with TanStack Query, Zustand, Redux Toolkit and Angular Signals; built Nx monorepos, shared component libraries and Design Systems for Angular and React/Next.js used by several squads.",
-        "Core Web Vitals (LCP, CLS, INP), WCAG 2.1 AA, TDD (Vitest, Jest, Jasmine, Cypress) and CI/CD (GitHub Actions, Jenkins) with quality gates on every deploy."
+        "Improved performance and accessibility from measurements: analysed pages with GTmetrix and Core Web Vitals (LCP, CLS, INP), applied deferred loading, lazy loading and dynamic imports, and measured again; WCAG 2.1 AA, TDD (Vitest, Jest, Jasmine, Cypress) and CI/CD (GitHub Actions, Jenkins) with quality gates on every deploy."
       ]
     },
     "stack": [
@@ -86,6 +88,7 @@
       "angular",
       "sap-spartacus",
       "nextjs",
+      "react-native",
       "nodejs",
       "typescript",
       "postgresql",
@@ -99,7 +102,7 @@
     "company": "Onikom LATAM",
     "companyUrl": null,
     "role": {
-      "es": "Tech Lead Front-End & Arquitecto de Solución",
+      "es": "Frontend Tech Lead & Solution Architect",
       "en": "Frontend Tech Lead & Solution Architect"
     },
     "start": "2024-11",
@@ -114,12 +117,12 @@
       "es": [
         "Diseñé y lideré una funcionalidad de precios dinámicos por código postal en SAP Composable Storefront (Spartacus): actualización del catálogo en tiempo real, asignación de almacenes y listas de precios por zona, desplegada en SAP Commerce Cloud (CCv2).",
         "Diseñé la estrategia de APIs ante cambios de código postal (localStorage para anónimos, extensión de la API de perfil para registrados) y validaciones sobre almacenes y stock de SAP que automatizan listas de precios por zona y promociones.",
-        "Fui la contraparte técnica de producto, backend (Java/Node.js) y UX: contratos de API, plannings técnicas y code reviews."
+        "Fui la contraparte técnica de producto, backend (Java/Node.js) y UX: contratos de API, planificaciones técnicas y code reviews."
       ],
       "en": [
         "Designed and led a zip-code-based dynamic pricing feature in SAP Composable Storefront (Spartacus): real-time catalog updates, warehouse assignment and zone-specific price lists, deployed on SAP Commerce Cloud (CCv2).",
         "Designed the API strategy for zip-code changes (localStorage for anonymous users, an extended user-profile API for registered users) and SAP warehouse and stock validations that automate zone price lists and promotions.",
-        "Technical counterpart to product, backend (Java/Node.js) and UX: API contracts, technical plannings and code reviews."
+        "Technical counterpart to product, backend (Java/Node.js) and UX: API contracts, technical planning sessions and code reviews."
       ]
     },
     "stack": [
@@ -134,7 +137,7 @@
     "company": "Onikom LATAM",
     "companyUrl": null,
     "role": {
-      "es": "Tech Lead Front-End & Arquitecto de Solución",
+      "es": "Frontend Tech Lead & Solution Architect",
       "en": "Frontend Tech Lead & Solution Architect"
     },
     "start": "2023-02",
@@ -147,12 +150,12 @@
     "order": 3,
     "highlights": {
       "es": [
-        "Lideré la migración de la plataforma de e-commerce de un cliente de SAP Spartacus 1.5 (Angular 8) a 4.3 (Angular 12), coordinando un equipo multidisciplinario con mínima interrupción para los usuarios.",
+        "Lideré la migración de la plataforma de e-commerce de Marchand de SAP Spartacus 1.5 (Angular 8) a 4.3 (Angular 12), coordinando un equipo multidisciplinario con mínima interrupción para los usuarios.",
         "Diseñé la estrategia de despliegue con los equipos de desarrollo y operaciones e incorporé las capacidades nativas de Spartacus 4.3, mejorando UX, accesibilidad y seguridad.",
         "Definí lineamientos y estándares de SAP Commerce, escribí documentos de diseño técnico y capacité al equipo en RxJS, estructura modular y tests unitarios."
       ],
       "en": [
-        "Led the migration of a client's core e-commerce platform from SAP Spartacus 1.5 (Angular 8) to 4.3 (Angular 12), coordinating a cross-functional team with minimal downtime for end users.",
+        "Led the migration of Marchand's e-commerce platform from SAP Spartacus 1.5 (Angular 8) to 4.3 (Angular 12), coordinating a cross-functional team with minimal downtime for end users.",
         "Designed the deployment strategy with development and operations teams and adopted Spartacus 4.3 native capabilities, improving UX, accessibility and security.",
         "Set guidelines and SAP Commerce standards, wrote technical design documents and trained the team on RxJS, modular structure and unit testing."
       ]
@@ -175,21 +178,21 @@
     "start": "2016-03",
     "end": "2021-03",
     "location": {
-      "es": "Buenos Aires, Argentina · Remoto",
-      "en": "Buenos Aires, Argentina · Remote"
+      "es": "Argentina · Remoto",
+      "en": "Argentina · Remote"
     },
     "employmentType": "freelance",
     "order": 4,
     "highlights": {
       "es": [
         "Entregué aplicaciones web y mobile full-stack de punta a punta —diseño del esquema, API REST, autenticación, deploy e interfaz— con React, Next.js, Angular, Node.js, Express, PostgreSQL, MySQL y MongoDB.",
-        "Construí APIs REST en Python con FastAPI como parte de un equipo: integraciones con terceros, autenticación y autorización por roles y permisos.",
+        "Construí APIs REST en Python con FastAPI como parte de un equipo (2019–2021): integraciones con terceros, autenticación y autorización por roles y permisos.",
         "Me ocupé del lado del servidor de cada proyecto —modelado de datos, migraciones, autenticación y deploy— trabajando directo con los clientes.",
         "Integré flujos de checkout y pago con la API de Mercado Pago Checkout Pro."
       ],
       "en": [
         "Delivered full-stack web and mobile applications end to end — schema design, REST API, auth, deploy and UI — with React, Next.js, Angular, Node.js, Express, PostgreSQL, MySQL and MongoDB.",
-        "Built REST APIs in Python with FastAPI as part of a team: third-party integrations, authentication, and role- and permission-based authorization.",
+        "Built REST APIs in Python with FastAPI as part of a team (2019–2021): third-party integrations, authentication, and role- and permission-based authorization.",
         "Owned the server side of each project — data modelling, migrations, auth and deployment — working directly with clients.",
         "Integrated checkout and payment flows with the Mercado Pago Checkout Pro API."
       ]

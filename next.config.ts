@@ -15,11 +15,18 @@ const LEGACY_REDIRECTS = [
   { source: '/assets/:path*', destination: '/:path*' },
 ];
 
+const REDIRECT_LOCALES = ['es', 'en'];
+
+const RETIRED_PROJECT_REDIRECTS = REDIRECT_LOCALES.map((locale) => ({
+  source: `/${locale}/work/jdvm-movie`,
+  destination: `/${locale}/work/cinescope`,
+}));
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   async redirects() {
-    return LEGACY_REDIRECTS.map((redirect) => ({ ...redirect, permanent: true }));
+    return [...LEGACY_REDIRECTS, ...RETIRED_PROJECT_REDIRECTS].map((redirect) => ({ ...redirect, permanent: true }));
   },
   images: {
     formats: ['image/avif', 'image/webp'],

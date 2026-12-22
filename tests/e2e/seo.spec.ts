@@ -1,8 +1,8 @@
-import { expect, test } from '@playwright/test';
+﻿import { expect, test } from '@playwright/test';
 
 const LOCALE_COUNT = 2;
 const STATIC_PATH_COUNT = 5;
-const PUBLISHED_PROJECT_COUNT = 12;
+const PUBLISHED_PROJECT_COUNT = 13;
 const EXPECTED_SITEMAP_URL_COUNT = LOCALE_COUNT * (STATIC_PATH_COUNT + PUBLISHED_PROJECT_COUNT);
 
 test('el sitemap lista todas las URLs con alternates', async ({ request }) => {
@@ -31,7 +31,7 @@ test('cada pagina expone description y OG propios', async ({ page }) => {
     const ogTitle = await page.locator('meta[property="og:title"]').getAttribute('content');
 
     expect(description, path).toBeTruthy();
-    expect(ogTitle, path).toBeTruthy();
+    expect(ogTitle, path).toContain('Jonatan');
   }
 });
 

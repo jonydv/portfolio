@@ -136,6 +136,9 @@ function validateExperience(experience, skillIds) {
 
   for (const entry of experience) {
     const label = `experience[${entry.id}]`;
+    if (typeof entry.company === 'object' && entry.company !== null) {
+      checkLocalizedField(`${label}.company`, entry.company);
+    }
     checkLocalizedField(`${label}.role`, entry.role);
     checkLocalizedField(`${label}.location`, entry.location);
     checkLocalizedField(`${label}.highlights`, entry.highlights);
@@ -181,7 +184,9 @@ function validateServices(services) {
     const label = `services[${service.slug}]`;
     checkLocalizedField(`${label}.title`, service.title);
     checkLocalizedField(`${label}.description`, service.description);
-    if (!assetExists(service.image)) fail(`${label}.image: archivo inexistente "${service.image}"`);
+    if (service.image && !assetExists(service.image)) {
+      fail(`${label}.image: archivo inexistente "${service.image}"`);
+    }
   }
 }
 

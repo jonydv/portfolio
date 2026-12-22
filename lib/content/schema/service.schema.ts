@@ -6,7 +6,7 @@ export const serviceSchema = z.object({
   order: z.number().int().nonnegative(),
   title: localized(text(3, 80)),
   description: localized(text(40, 400)),
-  image: publicAssetPath,
+  image: publicAssetPath.nullable().default(null),
 });
 
 export const servicesSchema = z.array(serviceSchema);

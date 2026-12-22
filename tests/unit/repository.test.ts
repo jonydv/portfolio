@@ -32,7 +32,7 @@ describe('resolucion de idioma', () => {
   });
 
   it('conserva los acentos', () => {
-    expect(getProjectBySlug('es', 'marchand')?.summary).toContain('Migración');
+    expect(getProjectBySlug('es', 'marchand')?.summary).toContain('migración');
   });
 });
 

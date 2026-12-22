@@ -25,13 +25,13 @@ describe('parseAcceptLanguage', () => {
   });
 
   it('cae al idioma por defecto', () => {
-    expect(parseAcceptLanguage(null)).toBe('es');
-    expect(parseAcceptLanguage('')).toBe('es');
-    expect(parseAcceptLanguage('fr')).toBe('es');
-    expect(parseAcceptLanguage('*')).toBe('es');
+    expect(parseAcceptLanguage(null)).toBe('en');
+    expect(parseAcceptLanguage('')).toBe('en');
+    expect(parseAcceptLanguage('fr')).toBe('en');
+    expect(parseAcceptLanguage('*')).toBe('en');
   });
 
   it('tolera valores de q malformados', () => {
-    expect(parseAcceptLanguage('en;q=abc,es;q=0.1')).toBe('es');
+    expect(parseAcceptLanguage('de;q=abc,es;q=0.1')).toBe('es');
   });
 });

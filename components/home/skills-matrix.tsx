@@ -1,20 +1,20 @@
 import Image from 'next/image';
-import type { SkillGroup } from '@/lib/content/repository';
+import type { UsageSkillGroup } from '@/lib/content/repository';
 
 const SKILL_ICON_SIZE = 20;
 
 export function SkillsMatrix({
   groups,
-  categoryLabels,
+  usageLabels,
 }: {
-  groups: SkillGroup[];
-  categoryLabels: Record<string, string>;
+  groups: UsageSkillGroup[];
+  usageLabels: Record<string, string>;
 }) {
   return (
-    <ul className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid gap-x-8 gap-y-12 md:grid-cols-2">
       {groups.map((group) => (
-        <li key={group.category} className="border-t border-hairline pt-5">
-          <p className="metaline mb-5">{categoryLabels[group.category]}</p>
+        <li key={group.usage} className="border-t border-hairline pt-5">
+          <p className="metaline mb-5">{usageLabels[group.usage]}</p>
           <ul className="flex flex-wrap gap-2">
             {group.skills.map((skill) => (
               <li

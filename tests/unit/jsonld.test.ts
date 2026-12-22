@@ -58,4 +58,8 @@ describe('constructores de JSON-LD', () => {
     const creativeWork = creativeWorkJsonLd(projects[0]!, locale);
     expect((creativeWork.creator as Record<string, string>)['@id']).toBe(person['@id']);
   });
+
+  it('omite worksFor cuando la experiencia actual es career-break', () => {
+    expect(person.worksFor).toBeUndefined();
+  });
 });

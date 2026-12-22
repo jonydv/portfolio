@@ -212,8 +212,8 @@
   "/og-cover.png": {
     "width": 1200,
     "height": 630,
-    "bytes": 66184,
-    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoMAAYAA4BaJaQAAxblUawAAP71007o08KS+pOThoRTJWb8QAA="
+    "bytes": 91090,
+    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAAAwAQCdASoMAAYAA4BaJaQAA3AA/vOuZxMkjlHQj+690QWb55XDWWqKAAA="
   },
   "/projects-images/antihuman-desktop.webp": {
     "width": 962,
@@ -338,14 +338,14 @@
   "/projects-images/portfolio-desktop.webp": {
     "width": 1600,
     "height": 900,
-    "bytes": 39412,
-    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoMAAcAA4BaJaQAAq4OtxloAAD+9dsiCMOAZ3il38oCIQAAAAA="
+    "bytes": 72068,
+    "blurDataURL": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoMAAcAA4BaJZwAAp0h1YoAAP70PBwrbWICX2zlIy7oVTqBQq8YAA=="
   },
   "/projects-images/portfolio-mobile.webp": {
     "width": 414,
     "height": 896,
-    "bytes": 28092,
-    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAwCdASoMABoAPu1iqk2ppaQiMAgBMB2JZwAAeriZ6cwAAP7wXIDxUespp1klkrXeTeoONJBNFMLA2w9trA90e5/JgEIWg3X2+b6F4uTWuO/ebXJAF0gAAAA="
+    "bytes": 44912,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAwCdASoMABoAPu1iqU2ppaOiMAgBMB2JZwAAeObuYAAA/vBB+1XPH9bgFDIv/SLZYR/oqCqiTsVIWz4OlsJU0ZuYM0/nBc/IfUO/uQ76/t+2DnA1w7dv1XKhwAAA"
   },
   "/projects-images/promesa-desktop.webp": {
     "width": 962,
@@ -358,6 +358,30 @@
     "height": 798,
     "bytes": 19852,
     "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASoMABoAPu1iqU2ppaOiMAgBMB2JYgCdMvUsdEmmlhDKA7E4kQkVifXQAPjkji6BBolAszWiGT65nEx/sBvzdaXT0Ze/5rePPDD6UtVtqUUMQtOp54jDr0lBonbqGas3q+NdLJ+jIMGL/B9mo+nv7XfNU8RBwOMC8QC7W7BAVwxp58LvdaWNHTRxX215kA6jrn/6skI6YAAAAA=="
+  },
+  "/projects-images/qubi-desktop.webp": {
+    "width": 1120,
+    "height": 700,
+    "bytes": 38790,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAgAA4BaJZwAAp1aOgwAAP72JIAhH5wL0T0xsNSX/Io7k2BZLY+zjEWTH0Xixk50GzXfpW1kPhyZrbLUAAAA"
+  },
+  "/projects-images/qubi-mobile.webp": {
+    "width": 414,
+    "height": 896,
+    "bytes": 22362,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoMABoAPu1kqU2ppaQiMAgBMB2JZQAAW+FogZieNH/IVswMAAD+83AFy4qte1ePNn23MyGSj4laMbiUUTvZObbdem7+vdZS/ovsl+5ziLT/a/27tc5qv+Fhj/iimTfOcCAAAA=="
+  },
+  "/projects-images/safecore-desktop.webp": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 53896,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAgAA4BaJZQAAuZf5KqAAP3D/vJ7/QtLv11vDLOC7e/Jg8eQ/sGDzWLuWmMfXZbwZki369mMBrTMcEupUAAA"
+  },
+  "/projects-images/safecore-mobile.webp": {
+    "width": 414,
+    "height": 924,
+    "bytes": 20820,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABQAwCdASoMABsAPu1iqU2ppaQiMAgBMB2JYwC3uCPwsJInYAD+6PJh8/yqa5KWeJW+u9kHjnTJfnhZ/pTv1bQQR5lFkbIZHmRAAA=="
   },
   "/projects-images/spartacus-demo-mobile.webp": {
     "width": 385,
@@ -441,6 +465,12 @@
     "height": 167,
     "bytes": 24368,
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4WAoAAAAQAAAACwAAAgAAQUxQSCUAAAAAbXIbFxIeGxAOHREPnoium7nDwq6Wvn2VTwFOVGJkZFhOdmlXAFZQOCAYAAAAMAEAnQEqDAADAAOAWiWkAANwAP71CAAA"
+  },
+  "/projects-logos/safecore.webp": {
+    "width": 1102,
+    "height": 184,
+    "bytes": 96080,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4WAoAAAAQAAAACwAAAQAAQUxQSBkAAAAAOkApGxMVKBooLygxTk1JDy0eLD09SDBpAFZQOCAqAAAAkAEAnQEqDAACAAOAWiWoAnS6AAOYAP7rGtQjxYa/at+qGD6GhAE92AAA"
   },
   "/projects-logos/spartacus-logo.webp": {
     "width": 761,

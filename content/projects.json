@@ -1,12 +1,293 @@
 [
   {
+    "slug": "safecore",
+    "name": "Safecore",
+    "order": 0,
+    "featured": false,
+    "startYear": 2025,
+    "endYear": 2026,
+    "country": "AR",
+    "client": "Qubik Commerce",
+    "role": {
+      "es": "Tech lead de frontend y desarrollo del asistente de IA",
+      "en": "Frontend tech lead and AI assistant development"
+    },
+    "summary": {
+      "es": "Asistente de IA en producción dentro de un SaaS de inspecciones de riesgo. Orienta a los empleados y responde con texto y componentes, según los permisos de cada uno.",
+      "en": "AI assistant in production inside a risk-inspection SaaS. It guides employees and answers with text and components, within each user's permissions."
+    },
+    "body": {
+      "es": [
+        "Safecore es una plataforma SaaS para gestionar inspecciones técnicas de riesgo, dirigida a aseguradoras e ingenierías de riesgo. Es multi-tenant y está en producción desde mediados de 2025. Cada empresa define sus propios flujos con tareas, encuestas y reportes, y cada paso puede ser obligatorio, opcional o depender de una condición.",
+        "Esa flexibilidad tenía un costo para los empleados que completaban las tareas. Había flujos y reportes que entender, y una solicitud era un formulario grande, con muchos campos, dependencias entre ellos y restricciones de negocio. Yo era tech lead del frontend cuando surgió la necesidad de ayudarlos con IA, y formé parte del equipo interdisciplinario que la construyó: trabajé en todas sus partes y revisé el código, sobre todo del equipo de frontend.",
+        "El asistente está en producción y su función es orientar. Responde preguntas sobre los flujos y explica cómo armar una solicitud o una orden de trabajo. No contesta solo con texto: también muestra componentes de la propia aplicación dentro de la conversación.",
+        "Conoce las dependencias y restricciones por dos vías: un servidor MCP con las reglas de negocio y la documentación que preparamos sobre permisos, casos de uso y restricciones.",
+        "Los permisos no quedan en manos del modelo. El backend identifica al usuario que hace la consulta y filtra las respuestas según lo que esa persona puede ver.",
+        "Usamos Vercel AI SDK y GPT-4o mini, con respuestas por streaming, llamadas a herramientas y salida estructurada validada con Zod. Para la búsqueda elegimos pgvector en lugar de un servicio aparte como Pinecone, porque nos permitía trabajar más cerca de la aplicación en Next.js. También descartamos un MCP grande que cubriera muchos casos de uso: con tantos permisos por rol y tipo de usuario, preferimos acotar el asistente a cada empresa cliente.",
+        "Cuando dejé el proyecto trabajábamos en que el asistente creara las solicitudes junto con el usuario, paso a paso y con los permisos correspondientes. Ese agente fue el punto de partida de QUBI, el asistente de IA que Qubik ofrece hoy y que también funciona en una aplicación de recursos humanos."
+      ],
+      "en": [
+        "Safecore is a SaaS platform for managing technical risk inspections, built for insurers and risk-engineering firms. It is multi-tenant and has been in production since mid-2025. Each company defines its own workflows with tasks, surveys and reports, and every step can be required, optional or conditional.",
+        "That flexibility came at a cost for the employees completing the tasks. They had workflows and reports to understand, and a request was a large form with many fields, dependencies between them, and business rules. I was the frontend tech lead when the need to help them with AI came up, and I was part of the cross-functional team that built it: I worked on every part of it and reviewed the team's code, especially on the frontend.",
+        "The assistant is in production, and its job is to guide. It answers questions about the workflows and explains how to put together a request or a work order. It doesn't reply with text alone: it also shows the application's own components inside the conversation.",
+        "It gets the dependencies and restrictions from two places: an MCP server with the business rules, and documentation we prepared on permissions, use cases and constraints.",
+        "Permissions are never left to the model. The backend identifies the user behind each request and filters the responses by what that person is allowed to see.",
+        "We used the Vercel AI SDK and GPT-4o mini, with streamed responses, tool calls, and structured output validated with Zod. For search we chose pgvector over a separate service such as Pinecone, because it let us work closer to the Next.js application. We also ruled out one large MCP server covering many use cases: with so many permissions by role and user type, we preferred to scope the assistant to each client company.",
+        "When I left the project, we were working on having the assistant create requests together with the user, step by step and with the right permissions. That agent was the starting point for QUBI, the AI assistant Qubik offers today, which also runs in an HR application."
+      ]
+    },
+    "stack": [
+      "typescript",
+      "nextjs",
+      "vercel-ai-sdk",
+      "mcp",
+      "rag",
+      "pgvector",
+      "zod"
+    ],
+    "tags": [
+      "ai",
+      "nextjs",
+      "fullstack"
+    ],
+    "url": "https://info.safecore.qubikdigital.com/",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/safecore.webp",
+      "desktopImage": "/projects-images/safecore-desktop.webp",
+      "mobileImage": "/projects-images/safecore-mobile.webp",
+      "alt": {
+        "es": "Orden de trabajo en Safecore, con el progreso de tareas y evaluaciones",
+        "en": "Work order in Safecore, showing task and assessment progress"
+      }
+    }
+  },
+  {
+    "slug": "qubi",
+    "name": "QUBI",
+    "order": 1,
+    "featured": false,
+    "startYear": 2026,
+    "endYear": null,
+    "country": "AR",
+    "client": "Qubik Commerce",
+    "role": {
+      "es": "Desarrollo inicial del asistente",
+      "en": "Early development of the assistant"
+    },
+    "summary": {
+      "es": "Asistente de IA que nació del agente de Safecore y hoy está en producción en una aplicación de recursos humanos. Participé en su desarrollo inicial.",
+      "en": "AI assistant that grew out of the Safecore agent and now runs in production in an HR application. I worked on its early development."
+    },
+    "body": {
+      "es": [
+        "QUBI es el asistente de IA de Qubik. Hoy está en producción dentro de dos aplicaciones: TeamPulse, de recursos humanos, y Safecore, de inspecciones de riesgo.",
+        "Nació del agente que habíamos construido en Safecore. Participé en la primera etapa de su desarrollo, cuando el objetivo era llevar esa experiencia a recursos humanos.",
+        "En TeamPulse, cada persona consulta sus licencias y sus documentos. El equipo de recursos humanos puede preguntar quién está de vacaciones o quién ingresa pronto y todavía no firmó su contrato.",
+        "No empezamos de cero. Teníamos una librería que manejaba toda la interfaz del asistente y la reutilizamos en los dos productos. Los contratos con el backend también eran los mismos, así que cada mejora potenciaba a ambos.",
+        "Comparte la idea central de Safecore: el asistente vive dentro de la aplicación y responde según el rol y los permisos de cada persona.",
+        "Trabajé en Qubik hasta junio de 2026, y el producto siguió creciendo después. Este caso cuenta solo la etapa en la que participé."
+      ],
+      "en": [
+        "QUBI is Qubik's AI assistant. Today it runs in production inside two applications: TeamPulse, for human resources, and Safecore, for risk inspections.",
+        "It grew out of the agent we had built in Safecore. I worked on the first stage of its development, when the goal was to bring that experience to human resources.",
+        "In TeamPulse, each person can ask about their own leave and documents. The HR team can ask who is on vacation, or who starts soon and hasn't signed their contract yet.",
+        "We didn't start from scratch. We had a library that handled the assistant's entire interface, and we reused it in both products. The backend contracts were the same too, so each improvement strengthened both.",
+        "It shares the core idea of Safecore: the assistant lives inside the application and answers according to each person's role and permissions.",
+        "I worked at Qubik until June 2026, and the product kept growing afterwards. This case covers only the stage I took part in."
+      ]
+    },
+    "stack": [
+      "typescript",
+      "nextjs",
+      "vercel-ai-sdk",
+      "mcp",
+      "rag",
+      "pgvector",
+      "zod"
+    ],
+    "tags": [
+      "ai",
+      "nextjs",
+      "fullstack"
+    ],
+    "url": "https://www.qubikdigital.com/qubi/es/",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": null,
+      "desktopImage": "/projects-images/qubi-desktop.webp",
+      "mobileImage": "/projects-images/qubi-mobile.webp",
+      "alt": {
+        "es": "QUBI responde quién está de vacaciones con una tarjeta, con datos ficticios",
+        "en": "QUBI answers who is on vacation with a card, using fictional data"
+      }
+    }
+  },
+  {
+    "slug": "crocs",
+    "name": "Crocs",
+    "displayNameOverride": null,
+    "order": 2,
+    "featured": true,
+    "startYear": 2024,
+    "endYear": null,
+    "country": "CL",
+    "client": "Crocs",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Customización general del storefront y del header, estimación de nuevos requerimientos de front-end e implementación de analítica con Google Analytics.",
+      "en": "Storefront and header customization, estimation of new front-end requirements, and Google Analytics implementation."
+    },
+    "body": {
+      "es": [
+        "Estimación de nuevos requerimientos a nivel de front-end, customización general del sitio y visualización del header, implementación de Google analytics."
+      ],
+      "en": [
+        "I estimate new front-end requirements, customize the overall look and feel of the site and display the header, and implement Google Analytics"
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "ga4"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.crocs.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/crocs.webp",
+      "desktopImage": "/projects-images/crocs-desktop.webp",
+      "mobileImage": "/projects-images/crocs.webp",
+      "alt": {
+        "es": "Captura del sitio de Crocs",
+        "en": "Screenshot of the Crocs website"
+      }
+    }
+  },
+  {
+    "slug": "belsport",
+    "name": "Belsport",
+    "displayNameOverride": null,
+    "order": 3,
+    "featured": true,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Belsport",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Customización del look and feel, integración de APIs externas, carga perezosa de módulos, scroll infinito administrable y optimización de performance y SEO.",
+      "en": "Look-and-feel customization, external API integration, lazy-loaded modules, configurable infinite scroll, and performance and SEO optimization."
+    },
+    "body": {
+      "es": [
+        "Participe en el proyecto en la customización del look and feel de la página, implementación de Apis externas, SEO con google analitycs, diseño responsivo para la correcta visualización en diferentes dispositivos, utilización de carga perezosa de componentes y modulos, implementación de scroll infinito administrable, optimización de performance."
+      ],
+      "en": [
+        "I participated in the project in customizing the look and feel of the page, implementing external APIs, SEO with google analytics, responsive design for correct visualization on different devices, using lazy loading of components and modules, implementing manageable infinite scroll, performance optimization."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs",
+      "ga4",
+      "sass"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.belsport.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/belsport.webp",
+      "desktopImage": "/projects-images/belsport-desktop.webp",
+      "mobileImage": "/projects-images/belsport.webp",
+      "alt": {
+        "es": "Captura del sitio de Belsport",
+        "en": "Screenshot of the Belsport website"
+      }
+    }
+  },
+  {
+    "slug": "bold",
+    "name": "Bold",
+    "displayNameOverride": null,
+    "order": 4,
+    "featured": true,
+    "startYear": 2024,
+    "endYear": null,
+    "country": "CL",
+    "client": "Bold",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Formularios reactivos para login y registro, integración y customización de plataformas de pago en el checkout, y habilitación de compra como invitado.",
+      "en": "Reactive forms for login and signup, payment platform integration and customization in checkout, and guest purchase enablement."
+    },
+    "body": {
+      "es": [
+        "Implementación de formularios reactivos con distintas funcionalidades, login de usuario, registro, implementación y customización de plataformas de pago en el checkout de la aplicación, activación de compras para usuarios invitados."
+      ],
+      "en": [
+        "Implementation of reactive forms with various functionalities, user login, registration, implementation and customization of payment platforms in the application checkout, activation of purchases for guest users."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.bold.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/bold.webp",
+      "desktopImage": "/projects-images/bold-desktop.webp",
+      "mobileImage": "/projects-images/bold.webp",
+      "alt": {
+        "es": "Captura del sitio de Bold",
+        "en": "Screenshot of the Bold website"
+      }
+    }
+  },
+  {
     "slug": "marchand",
     "name": "Marchand",
     "displayNameOverride": null,
-    "order": 0,
+    "order": 5,
     "featured": true,
-    "startYear": 2022,
-    "endYear": null,
+    "startYear": 2023,
+    "endYear": 2023,
     "country": "MX",
     "client": "Marchand",
     "role": {
@@ -14,17 +295,19 @@
       "en": "Solution architect and migration lead"
     },
     "summary": {
-      "es": "Migración completa de un e-commerce a SAP Spartacus 4.3 con equipo interdisciplinario, formación del equipo y mejoras medibles en accesibilidad y seguridad.",
-      "en": "Full e-commerce migration to SAP Spartacus 4.3 with a cross-functional team, team training, and measurable gains in accessibility and security."
+      "es": "Con Onikom LATAM lideré la migración del e-commerce de Marchand de SAP Spartacus 1.5 (Angular 8) a 4.3 (Angular 12), con un equipo interdisciplinario.",
+      "en": "With Onikom LATAM I led the migration of Marchand's e-commerce platform from SAP Spartacus 1.5 (Angular 8) to 4.3 (Angular 12), with a cross-functional team."
     },
     "body": {
       "es": [
+        "En 2023, con Onikom LATAM, lideré la migración del e-commerce de Marchand de SAP Spartacus 1.5 (Angular 8) a 4.3 (Angular 12), coordinando un equipo multidisciplinario.",
         "Diseñé y desarrollé la estrategia de migración del e-commerce con un equipo interdisciplinario, garantizando una transición fluida con interrupciones mínimas para los usuarios y operaciones del negocio.",
         "Trabajé estrechamente con los desarrolladores y el equipo de operaciones para implementar y optimizar las nuevas funcionalidades proporcionadas por Spartacus 4.3, mejorando la experiencia del usuario final y la eficiencia operativa.",
         "Proporcioné formación continua al equipo de desarrollo sobre las mejores prácticas y estándares de SAP Spartacus para garantizar un uso y mantenimiento eficaces del sistema.",
         "Gracias a la estrategia de migración y planificación implementadas, se logró una mejora significativa en la experiencia de usuario, accesibilidad y seguridad del sistema de comercio electrónico."
       ],
       "en": [
+        "In 2023, with Onikom LATAM, I led the migration of Marchand's e-commerce platform from SAP Spartacus 1.5 (Angular 8) to 4.3 (Angular 12), coordinating a cross-functional team.",
         "I designed and developed the e-commerce migration strategy with an interdisciplinary team, ensuring a smooth transition with minimal disruptions for users and business operations.",
         "I worked closely with the developers and the operations team to implement and optimize the new features provided by Spartacus 4.3, enhancing the end user experience and operational efficiency.",
         "I provided ongoing training to the development team on best practices and standards for SAP Spartacus to ensure effective use and maintenance of the system.",
@@ -62,7 +345,7 @@
     "slug": "portfolio-enterprise",
     "name": "Portfolio Enterprise",
     "displayNameOverride": null,
-    "order": 1,
+    "order": 6,
     "featured": true,
     "startYear": 2026,
     "endYear": null,
@@ -81,17 +364,17 @@
         "Este sitio es la reescritura completa de mi portfolio anterior, construido en Angular 15 con SSR de Angular Universal. La migración a Next.js 16 se ejecutó con ingeniería asistida por IA agéntica, lo que permitió completar en días un trabajo que de forma manual habría tomado semanas: extracción de contenido, rediseño, capa de datos, API, suite de tests y despliegue.",
         "El punto de partida fue el problema estructural del proyecto viejo: los textos vivían hardcodeados como propiedades de clase dentro de nueve componentes Angular, con los proyectos duplicados en dos arrays con formas y órdenes distintos. Todo ese contenido se extrajo mediante la API del compilador de TypeScript hacia JSON versionado, validado con Zod y con integridad referencial verificada en cada build.",
         "La arquitectura de datos usa un repositorio tipado único como fuente de verdad. Los Server Components lo consumen directamente, sin latencia de red, y los Route Handlers de /api/{locale}/* exponen exactamente los mismos datos como API pública cacheada. Un test compara ambas salidas para garantizar que nunca diverjan.",
-        "El bilingüe pasó de un toggle client-side sin persistencia a rutas reales /es y /en con next-intl, con hreflang, canonical por idioma y sitemap con alternates. El resultado son 105 rutas prerenderizadas y cero funciones serverless en el camino de lectura, verificado por un gate que falla el build si alguna ruta pierde el renderizado estático en silencio.",
+        "El bilingüe pasó de un toggle client-side sin persistencia a rutas reales /es y /en con next-intl, con hreflang, canonical por idioma y sitemap con alternates. El resultado son 115 rutas prerenderizadas y cero funciones serverless en el camino de lectura, verificado por un gate que falla el build si alguna ruta pierde el renderizado estático en silencio.",
         "La interfaz se rediseñó por completo en dirección editorial técnica con Tailwind CSS v4: tokens duales de tema claro y oscuro, tipografía display, y animaciones basadas en scroll-driven CSS que caen a un único IntersectionObserver compartido. Se eliminaron Swiper, animate.css y todas las dependencias muertas del proyecto anterior.",
-        "La calidad se sostiene con 79 tests unitarios y de componente más 75 end-to-end en Playwright, y un contrato explícito de cero comentarios en el código: cada explicación se convierte en un nombre, una constante o un test, verificado por CI en cada commit."
+        "La calidad se sostiene con 87 tests unitarios y de componente más 98 end-to-end en Playwright, y un contrato explícito de cero comentarios en el código: cada explicación se convierte en un nombre, una constante o un test, verificado por CI en cada commit."
       ],
       "en": [
         "This site is the complete rewrite of my previous portfolio, originally built with Angular 15 and Angular Universal SSR. The migration to Next.js 16 was executed through agentic AI engineering, compressing into days what would have taken weeks by hand: content extraction, redesign, data layer, API, test suite, and deployment.",
         "The starting point was the old project structural flaw: all copy lived hardcoded as class properties across nine Angular components, with projects duplicated in two arrays that had different shapes and orderings. That content was extracted through the TypeScript compiler API into versioned JSON, validated with Zod and checked for referential integrity on every build.",
         "The data architecture uses a single typed repository as the source of truth. Server Components consume it directly with zero network latency, while the /api/{locale}/* route handlers expose exactly the same data as a cached public API. A test compares both outputs to guarantee they never drift apart.",
-        "Bilingual support moved from a client-side toggle with no persistence to real /es and /en routes powered by next-intl, with hreflang, per-locale canonicals, and a sitemap with alternates. The result is 105 prerendered routes and zero serverless functions on the read path, enforced by a gate that fails the build if any route silently loses static rendering.",
+        "Bilingual support moved from a client-side toggle with no persistence to real /es and /en routes powered by next-intl, with hreflang, per-locale canonicals, and a sitemap with alternates. The result is 115 prerendered routes and zero serverless functions on the read path, enforced by a gate that fails the build if any route silently loses static rendering.",
         "The interface was fully redesigned in an editorial-technical direction with Tailwind CSS v4: dual light and dark theme tokens, display typography, and scroll-driven CSS animations that fall back to a single shared IntersectionObserver. Swiper, animate.css, and every dead dependency from the previous project were removed.",
-        "Quality is held by 79 unit and component tests plus 75 Playwright end-to-end specs, alongside an explicit zero-comment contract: every explanation becomes a name, a constant, or a test, verified by CI on every commit."
+        "Quality is held by 87 unit and component tests plus 98 Playwright end-to-end specs, alongside an explicit zero-comment contract: every explanation becomes a name, a constant, or a test, verified by CI on every commit."
       ]
     },
     "highlight": null,
@@ -113,7 +396,6 @@
       "nextjs",
       "migration",
       "architecture",
-      "ai",
       "personal"
     ],
     "url": "https://www.jonatandvillalbaweb.com.ar",
@@ -130,18 +412,172 @@
     }
   },
   {
+    "slug": "bamers",
+    "name": "Bamers",
+    "displayNameOverride": null,
+    "order": 7,
+    "featured": false,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Bamers",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Grids personalizados y administrables por contenido, páginas estáticas gestionables, SEO y estimación de nuevos requerimientos de front-end.",
+      "en": "Custom content-managed grids, editable static pages, SEO work, and estimation of new front-end requirements."
+    },
+    "body": {
+      "es": [
+        "Desarrollo de grids personalizados y administrable, SEO, adaptable a distintos dispositivos, mantenimiento, estimación de nuevos requisitos del front-end, páginas estáticas y administrables."
+      ],
+      "en": [
+        "Development of custom and manageable grids, SEO, adaptable to different devices, maintenance, estimation of new front-end requirements, static and manageable pages."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "sass"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.bamers.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/bamers.webp",
+      "desktopImage": "/projects-images/bamers-desktop.webp",
+      "mobileImage": "/projects-images/bamers.webp",
+      "alt": {
+        "es": "Captura del sitio de Bamers",
+        "en": "Screenshot of the Bamers website"
+      }
+    }
+  },
+  {
+    "slug": "antihuman",
+    "name": "Antihuman",
+    "displayNameOverride": null,
+    "order": 8,
+    "featured": false,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Antihuman",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Carruseles de productos recomendados, diseño orientado a la identidad de marca, adaptación multidispositivo y optimización de performance y SEO.",
+      "en": "Recommended-product carousels, brand-driven visual design, multi-device adaptation, and performance and SEO optimization."
+    },
+    "body": {
+      "es": [
+        "Implementación de carruseles de productos recomendados, customización del look and feel, diseño orientado a la marca, adaptable a distintos dispositivos, optimización de performance y SEO."
+      ],
+      "en": [
+        "Development of custom and manageable product carousels, customization of look and feel, brand-oriented design, adaptable to different devices, performance optimization and SEO."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "sass"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "design-system"
+    ],
+    "url": "https://www.antihuman.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/antihuman.webp",
+      "desktopImage": "/projects-images/antihuman-desktop.webp",
+      "mobileImage": "/projects-images/antihuman.webp",
+      "alt": {
+        "es": "Captura del sitio de Antihuman",
+        "en": "Screenshot of the Antihuman website"
+      }
+    }
+  },
+  {
+    "slug": "aufbau",
+    "name": "Aufbau",
+    "displayNameOverride": null,
+    "order": 9,
+    "featured": false,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Aufbau",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Personalización de rutas, modales dinámicos, administración de promociones, activación de campañas y seguimiento de navegación por ruta.",
+      "en": "Custom routing, dynamic modals, promotion management, campaign activation, and per-route navigation tracking."
+    },
+    "body": {
+      "es": [
+        "Personalización de rutas, implementación de modales dinámicos, administración de promociones en los productos, visualización y personalización segun resolución de dispositivos, activación de campañas, seguimiento de actividades de navegación de usuarios en las distintas rutas del sitio."
+      ],
+      "en": [
+        "Customization of routes, implementation of dynamic modals, management of product promotions, visualization and customization according to device resolution, activation of campaigns, tracking of user navigation activities on different site routes."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs",
+      "ga4"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.aufbau.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/aufbau.webp",
+      "desktopImage": "/projects-images/aufbau-desktop.webp",
+      "mobileImage": "/projects-images/aufbau.webp",
+      "alt": {
+        "es": "Captura del sitio de Aufbau",
+        "en": "Screenshot of the Aufbau website"
+      }
+    }
+  },
+  {
     "slug": "promesa",
     "name": "Promesa",
     "displayNameOverride": null,
-    "order": 2,
+    "order": 10,
     "featured": false,
     "startYear": 2022,
     "endYear": null,
     "country": "EC",
     "client": "Promesa",
     "role": {
-      "es": "Desarrollo front-end e integraciones",
-      "en": "Front-end development and integrations"
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
     },
     "summary": {
       "es": "E-commerce B2B con registro protegido por Google reCAPTCHA e integración con la API de Twilio para envío de PIN de activación por SMS.",
@@ -184,7 +620,7 @@
     "slug": "cinescope",
     "name": "CineScope",
     "displayNameOverride": null,
-    "order": 3,
+    "order": 11,
     "featured": false,
     "startYear": 2026,
     "endYear": null,
@@ -237,367 +673,6 @@
       "alt": {
         "es": "Catálogo de películas populares de CineScope con filtros por género y año",
         "en": "CineScope popular movie catalogue with genre and year filters"
-      }
-    }
-  },
-  {
-    "slug": "jdvm-movie",
-    "name": "JDVM Movie",
-    "displayNameOverride": null,
-    "order": 5,
-    "featured": false,
-    "startYear": 2022,
-    "endYear": null,
-    "country": "XX",
-    "client": null,
-    "role": {
-      "es": "Autor",
-      "en": "Author"
-    },
-    "summary": {
-      "es": "Aplicación Angular sobre la API de TheMovieDB con SSR, carga perezosa, resolvers de precarga, filtros avanzados y scroll infinito.",
-      "en": "Angular application on the TheMovieDB API with SSR, lazy loading, prefetch resolvers, advanced filtering, and infinite scroll."
-    },
-    "body": {
-      "es": [
-        "Este proyecto lo he creado desde cero utilizando la última versión del framework Angular y la API de TheMovieDB. Implementé carga perezosa y renderizado del lado del servidor para lograr un mejor rendimiento y una optimización del SEO. En esta aplicación, se pueden encontrar filtros avanzados, meta-resolvers para cargar datos de manera anticipada, búsquedas mediante queries, scroll infinito para una mejor experiencia del usuario, rutas dinámicas y la implementación de la API de YouTube para la visualización de trailers de películas. Además, cuenta con un diseño responsivo y muchas otras características."
-      ],
-      "en": [
-        "I created this project from scratch using the latest version of the Angular framework and TheMovieDB API. I implemented lazy loading and server-side rendering to achieve better performance and SEO optimization. This application features advanced filters, meta-resolvers for preloading data, query-based searching, infinite scrolling for a better user experience, dynamic routes, and implementation of the YouTube API for viewing movie trailers. It also has a responsive design and many other features."
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "typescript",
-      "rxjs",
-      "ssr-ssg",
-      "sass"
-    ],
-    "tags": [
-      "angular",
-      "personal",
-      "architecture"
-    ],
-    "url": "https://jdv-movies.vercel.app",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/movie-logo.webp",
-      "desktopImage": "/projects-images/movie-desktop.webp",
-      "mobileImage": "/projects-images/movie-mobile.webp",
-      "alt": {
-        "es": "Captura del sitio de JDVM Movie",
-        "en": "Screenshot of the JDVM Movie website"
-      }
-    }
-  },
-  {
-    "slug": "belsport",
-    "name": "Belsport",
-    "displayNameOverride": null,
-    "order": 6,
-    "featured": true,
-    "startYear": 2023,
-    "endYear": null,
-    "country": "CL",
-    "client": "Belsport",
-    "role": {
-      "es": "Desarrollo front-end y performance",
-      "en": "Front-end development and performance"
-    },
-    "summary": {
-      "es": "Customización del look and feel, integración de APIs externas, carga perezosa de módulos, scroll infinito administrable y optimización de performance y SEO.",
-      "en": "Look-and-feel customization, external API integration, lazy-loaded modules, configurable infinite scroll, and performance and SEO optimization."
-    },
-    "body": {
-      "es": [
-        "Participe en el proyecto en la customización del look and feel de la página, implementación de Apis externas, SEO con google analitycs, diseño responsivo para la correcta visualización en diferentes dispositivos, utilización de carga perezosa de componentes y modulos, implementación de scroll infinito administrable, optimización de performance."
-      ],
-      "en": [
-        "I participated in the project in customizing the look and feel of the page, implementing external APIs, SEO with google analytics, responsive design for correct visualization on different devices, using lazy loading of components and modules, implementing manageable infinite scroll, performance optimization."
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "sap-spartacus",
-      "typescript",
-      "rxjs",
-      "ga4",
-      "sass"
-    ],
-    "tags": [
-      "ecommerce",
-      "sap-spartacus",
-      "angular"
-    ],
-    "url": "https://www.belsport.cl",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/belsport.webp",
-      "desktopImage": "/projects-images/belsport-desktop.webp",
-      "mobileImage": "/projects-images/belsport.webp",
-      "alt": {
-        "es": "Captura del sitio de Belsport",
-        "en": "Screenshot of the Belsport website"
-      }
-    }
-  },
-  {
-    "slug": "bamers",
-    "name": "Bamers",
-    "displayNameOverride": null,
-    "order": 7,
-    "featured": false,
-    "startYear": 2023,
-    "endYear": null,
-    "country": "CL",
-    "client": "Bamers",
-    "role": {
-      "es": "Desarrollo front-end",
-      "en": "Front-end development"
-    },
-    "summary": {
-      "es": "Grids personalizados y administrables por contenido, páginas estáticas gestionables, SEO y estimación de nuevos requerimientos de front-end.",
-      "en": "Custom content-managed grids, editable static pages, SEO work, and estimation of new front-end requirements."
-    },
-    "body": {
-      "es": [
-        "Desarrollo de grids personalizados y administrable, SEO, adaptable a distintos dispositivos, mantenimiento, estimación de nuevos requisitos del front-end, páginas estáticas y administrables."
-      ],
-      "en": [
-        "Development of custom and manageable grids, SEO, adaptable to different devices, maintenance, estimation of new front-end requirements, static and manageable pages."
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "sap-spartacus",
-      "typescript",
-      "sass"
-    ],
-    "tags": [
-      "ecommerce",
-      "sap-spartacus",
-      "angular"
-    ],
-    "url": "https://www.bamers.cl",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/bamers.webp",
-      "desktopImage": "/projects-images/bamers-desktop.webp",
-      "mobileImage": "/projects-images/bamers.webp",
-      "alt": {
-        "es": "Captura del sitio de Bamers",
-        "en": "Screenshot of the Bamers website"
-      }
-    }
-  },
-  {
-    "slug": "antihuman",
-    "name": "Antihuman",
-    "displayNameOverride": null,
-    "order": 8,
-    "featured": false,
-    "startYear": 2023,
-    "endYear": null,
-    "country": "CL",
-    "client": "Antihuman",
-    "role": {
-      "es": "Desarrollo front-end y UI",
-      "en": "Front-end and UI development"
-    },
-    "summary": {
-      "es": "Carruseles de productos recomendados, diseño orientado a la identidad de marca, adaptación multidispositivo y optimización de performance y SEO.",
-      "en": "Recommended-product carousels, brand-driven visual design, multi-device adaptation, and performance and SEO optimization."
-    },
-    "body": {
-      "es": [
-        "Implementación de carruseles de productos recomendados, customización del look and feel, diseño orientado a la marca, adaptable a distintos dispositivos, optimización de performance y SEO."
-      ],
-      "en": [
-        "Development of custom and manageable product carousels, customization of look and feel, brand-oriented design, adaptable to different devices, performance optimization and SEO."
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "sap-spartacus",
-      "typescript",
-      "sass"
-    ],
-    "tags": [
-      "ecommerce",
-      "sap-spartacus",
-      "design-system"
-    ],
-    "url": "https://www.antihuman.cl",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/antihuman.webp",
-      "desktopImage": "/projects-images/antihuman-desktop.webp",
-      "mobileImage": "/projects-images/antihuman.webp",
-      "alt": {
-        "es": "Captura del sitio de Antihuman",
-        "en": "Screenshot of the Antihuman website"
-      }
-    }
-  },
-  {
-    "slug": "aufbau",
-    "name": "Aufbau",
-    "displayNameOverride": null,
-    "order": 9,
-    "featured": false,
-    "startYear": 2023,
-    "endYear": null,
-    "country": "CL",
-    "client": "Aufbau",
-    "role": {
-      "es": "Desarrollo front-end",
-      "en": "Front-end development"
-    },
-    "summary": {
-      "es": "Personalización de rutas, modales dinámicos, administración de promociones, activación de campañas y seguimiento de navegación por ruta.",
-      "en": "Custom routing, dynamic modals, promotion management, campaign activation, and per-route navigation tracking."
-    },
-    "body": {
-      "es": [
-        "Personalización de rutas, implementación de modales dinámicos, administración de promociones en los productos, visualización y personalización segun resolución de dispositivos, activación de campañas, seguimiento de actividades de navegación de usuarios en las distintas rutas del sitio."
-      ],
-      "en": [
-        "Customization of routes, implementation of dynamic modals, management of product promotions, visualization and customization according to device resolution, activation of campaigns, tracking of user navigation activities on different site routes."
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "sap-spartacus",
-      "typescript",
-      "rxjs",
-      "ga4"
-    ],
-    "tags": [
-      "ecommerce",
-      "sap-spartacus",
-      "angular"
-    ],
-    "url": "https://www.aufbau.cl",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/aufbau.webp",
-      "desktopImage": "/projects-images/aufbau-desktop.webp",
-      "mobileImage": "/projects-images/aufbau.webp",
-      "alt": {
-        "es": "Captura del sitio de Aufbau",
-        "en": "Screenshot of the Aufbau website"
-      }
-    }
-  },
-  {
-    "slug": "bold",
-    "name": "Bold",
-    "displayNameOverride": null,
-    "order": 10,
-    "featured": true,
-    "startYear": 2024,
-    "endYear": null,
-    "country": "CL",
-    "client": "Bold",
-    "role": {
-      "es": "Desarrollo front-end y checkout",
-      "en": "Front-end and checkout development"
-    },
-    "summary": {
-      "es": "Formularios reactivos para login y registro, integración y customización de plataformas de pago en el checkout, y habilitación de compra como invitado.",
-      "en": "Reactive forms for login and signup, payment platform integration and customization in checkout, and guest purchase enablement."
-    },
-    "body": {
-      "es": [
-        "Implementación de formularios reactivos con distintas funcionalidades, login de usuario, registro, implementación y customización de plataformas de pago en el checkout de la aplicación, activación de compras para usuarios invitados."
-      ],
-      "en": [
-        "Implementation of reactive forms with various functionalities, user login, registration, implementation and customization of payment platforms in the application checkout, activation of purchases for guest users."
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "sap-spartacus",
-      "typescript",
-      "rxjs"
-    ],
-    "tags": [
-      "ecommerce",
-      "sap-spartacus",
-      "angular"
-    ],
-    "url": "https://www.bold.cl",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/bold.webp",
-      "desktopImage": "/projects-images/bold-desktop.webp",
-      "mobileImage": "/projects-images/bold.webp",
-      "alt": {
-        "es": "Captura del sitio de Bold",
-        "en": "Screenshot of the Bold website"
-      }
-    }
-  },
-  {
-    "slug": "crocs",
-    "name": "Crocs",
-    "displayNameOverride": null,
-    "order": 12,
-    "featured": true,
-    "startYear": 2024,
-    "endYear": null,
-    "country": "CL",
-    "client": "Crocs",
-    "role": {
-      "es": "Desarrollo front-end",
-      "en": "Front-end development"
-    },
-    "summary": {
-      "es": "Customización general del storefront y del header, estimación de nuevos requerimientos de front-end e implementación de analítica con Google Analytics.",
-      "en": "Storefront and header customization, estimation of new front-end requirements, and Google Analytics implementation."
-    },
-    "body": {
-      "es": [
-        "Estimación de nuevos requerimientos a nivel de front-end, customización general del sitio y visualización del header, implementación de Google analytics."
-      ],
-      "en": [
-        "I estimate new front-end requirements, customize the overall look and feel of the site and display the header, and implement Google Analytics"
-      ]
-    },
-    "highlight": null,
-    "stack": [
-      "angular",
-      "sap-spartacus",
-      "typescript",
-      "ga4"
-    ],
-    "tags": [
-      "ecommerce",
-      "sap-spartacus",
-      "angular"
-    ],
-    "url": "https://www.crocs.cl",
-    "repoUrl": null,
-    "media": {
-      "kind": "screenshots",
-      "logo": "/projects-logos/crocs.webp",
-      "desktopImage": "/projects-images/crocs-desktop.webp",
-      "mobileImage": "/projects-images/crocs.webp",
-      "alt": {
-        "es": "Captura del sitio de Crocs",
-        "en": "Screenshot of the Crocs website"
       }
     }
   },
