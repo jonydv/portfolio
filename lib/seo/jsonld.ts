@@ -31,7 +31,7 @@ export function personJsonLd(
     knowsLanguage: credentials
       .filter((credential) => credential.kind === 'language')
       .map((credential) => credential.title),
-    ...(currentRole
+    ...(currentRole && currentRole.employmentType !== 'career-break'
       ? { worksFor: { '@type': 'Organization', name: currentRole.company } }
       : {}),
     alumniOf: credentials

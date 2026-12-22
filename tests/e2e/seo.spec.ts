@@ -31,7 +31,7 @@ test('cada pagina expone description y OG propios', async ({ page }) => {
     const ogTitle = await page.locator('meta[property="og:title"]').getAttribute('content');
 
     expect(description, path).toBeTruthy();
-    expect(ogTitle, path).toBeTruthy();
+    expect(ogTitle, path).toContain('Jonatan');
   }
 });
 

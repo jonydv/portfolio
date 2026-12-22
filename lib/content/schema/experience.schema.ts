@@ -5,12 +5,13 @@ export const EMPLOYMENT_TYPES = ['full-time', 'contract', 'freelance', 'career-b
 export const employmentType = z.enum(EMPLOYMENT_TYPES);
 export type EmploymentType = (typeof EMPLOYMENT_TYPES)[number];
 
-const highlightBullets = () => localized(z.array(text(20, 500)).min(1).max(10));
+const companyName = z.string().trim().min(1).max(60);
+const highlightBullets = () => localized(z.array(text(20, 1000)).min(1).max(10));
 
 export const experienceSchema = z
   .object({
     id: kebabSlug,
-    company: z.string().trim().min(1).max(60),
+    company: z.union([companyName, localized(companyName)]),
     companyUrl: httpsUrl.nullable().default(null),
     role: roleText(),
     start: isoMonth,

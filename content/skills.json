@@ -181,7 +181,7 @@
   },
   {
     "id": "bff-pattern",
-    "label": "Patrón BFF",
+    "label": "Backend-for-Frontend (BFF)",
     "category": "backend",
     "icon": null
   },
@@ -271,7 +271,7 @@
   },
   {
     "id": "npm-packages",
-    "label": "Librerías NPM",
+    "label": "NPM Packages",
     "category": "languages",
     "icon": null
   },
@@ -307,7 +307,7 @@
   },
   {
     "id": "wcag",
-    "label": "Accesibilidad WCAG",
+    "label": "WCAG 2.1 AA",
     "category": "quality",
     "icon": null
   },
@@ -516,21 +516,15 @@
     "icon": null
   },
   {
-    "id": "llm-evals",
-    "label": "LLM Evals",
-    "category": "ai",
-    "icon": null
-  },
-  {
-    "id": "guardrails",
-    "label": "Guardrails",
-    "category": "ai",
-    "icon": null
-  },
-  {
     "id": "agents",
-    "label": "Agentes de IA",
+    "label": "AI Agents",
     "category": "ai",
+    "icon": null
+  },
+  {
+    "id": "playwright",
+    "label": "Playwright",
+    "category": "quality",
     "icon": null
   }
 ]

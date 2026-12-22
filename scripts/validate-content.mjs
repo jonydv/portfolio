@@ -136,6 +136,9 @@ function validateExperience(experience, skillIds) {
 
   for (const entry of experience) {
     const label = `experience[${entry.id}]`;
+    if (typeof entry.company === 'object' && entry.company !== null) {
+      checkLocalizedField(`${label}.company`, entry.company);
+    }
     checkLocalizedField(`${label}.role`, entry.role);
     checkLocalizedField(`${label}.location`, entry.location);
     checkLocalizedField(`${label}.highlights`, entry.highlights);

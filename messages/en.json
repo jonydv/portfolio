@@ -3,16 +3,16 @@
     "siteName": "Jonatan David Villalba",
     "titleTemplate": "%s — Jonatan David Villalba",
     "home": {
-      "title": "AI Engineer",
-      "description": "AI engineering in Python and TypeScript: hybrid RAG, agents with human approval, MCP and evals in CI. Senior full-stack with NestJS, Next.js, Angular and SAP Spartacus. 10 years shipping production web products."
+      "title": "Jonatan Villalba, Full-Stack AI Engineer",
+      "description": "Full-Stack AI Engineer based in Argentina. 10 years in software development, focused on AI since 2025: RAG, generative UI, agents, MCP and SAP Composable Storefront (Spartacus). Open to remote roles."
     },
     "work": {
       "title": "Work",
-      "description": "Enterprise e-commerce case studies and personal projects built with Angular, SAP Composable Storefront, and Next.js."
+      "description": "AI engineering, full-stack and e-commerce case studies: the problem, the decisions and the results."
     },
     "about": {
       "title": "About",
-      "description": "Experience, education, and technical stack of Jonatan David Villalba, AI Engineer."
+      "description": "Experience, education, and technical stack of Jonatan David Villalba, Full-Stack AI Engineer."
     },
     "cv": {
       "title": "Resume",
@@ -20,7 +20,7 @@
     },
     "contact": {
       "title": "Contact",
-      "description": "Get in touch with Jonatan David Villalba for AI engineering, RAG and agents, full-stack with NestJS, and e-commerce projects."
+      "description": "Get in touch with Jonatan David Villalba for remote AI engineering, full-stack development, and frontend architecture roles."
     }
   },
   "nav": {
@@ -69,7 +69,7 @@
     "skillsIndex": "03",
     "skillsTitle": "Technical stack",
     "goalsIndex": "04",
-    "goalsTitle": "Professional goals",
+    "goalsTitle": "What I'm looking for",
     "present": "Present",
     "viewCredential": "View credential"
   },
@@ -91,12 +91,12 @@
   "contact": {
     "index": "Contact",
     "title": "Let's talk",
-    "intro": "Have an AI (RAG, agents, MCP), NestJS full-stack, or e-commerce project in mind? Email me directly and we can talk it through.",
+    "intro": "Hiring, or adding AI to a product? Send me an email and we'll set up a call.",
     "mailSubject": "Enquiry from your portfolio",
     "mailBody": "Hi Jonatan,\n\n",
     "copyEmail": "Copy email",
     "emailCopied": "Email copied",
-    "responseTime": "I usually reply within two business days.",
+    "responseTime": "I reply within two business days.",
     "channels": "Other channels"
   },
   "error": {

@@ -59,7 +59,7 @@ export default async function HomePage({ params }: PageProps<'/[locale]'>) {
       />
       <JsonLd data={websiteJsonLd(locale)} />
 
-      <Section className="pb-0!">
+      <Section className="pt-8 pb-0! sm:pt-12">
         <Hero profile={profile} ctaLabel={tHome('viewAllWork')} />
       </Section>
 

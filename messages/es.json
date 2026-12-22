@@ -3,16 +3,16 @@
     "siteName": "Jonatan David Villalba",
     "titleTemplate": "%s — Jonatan David Villalba",
     "home": {
-      "title": "AI Engineer",
-      "description": "Ingeniería de IA en Python y TypeScript: RAG híbrido, agentes con aprobación humana, MCP y evals en CI. Full-stack senior con NestJS, Next.js, Angular y SAP Spartacus. 10 años de experiencia en producción."
+      "title": "Jonatan Villalba, Full-Stack AI Engineer",
+      "description": "Full-Stack AI Engineer en Argentina. 10 años en desarrollo de software, enfocado en IA desde 2025: RAG, generative UI, agentes, MCP y SAP Composable Storefront (Spartacus). Disponible para trabajo remoto."
     },
     "work": {
       "title": "Trabajos",
-      "description": "Casos de e-commerce enterprise y proyectos propios con Angular, SAP Composable Storefront y Next.js."
+      "description": "Casos de ingeniería de IA, full-stack y e-commerce: el problema, las decisiones y los resultados."
     },
     "about": {
       "title": "Sobre mí",
-      "description": "Experiencia, formación y stack técnico de Jonatan David Villalba, AI Engineer."
+      "description": "Experiencia, formación y stack técnico de Jonatan David Villalba, Full-Stack AI Engineer."
     },
     "cv": {
       "title": "Curriculum",
@@ -20,7 +20,7 @@
     },
     "contact": {
       "title": "Contacto",
-      "description": "Ponte en contacto con Jonatan David Villalba para proyectos de ingeniería de IA, RAG y agentes, full-stack con NestJS y e-commerce."
+      "description": "Contacto con Jonatan David Villalba para roles remotos de ingeniería de IA, desarrollo full-stack y arquitectura frontend."
     }
   },
   "nav": {
@@ -69,7 +69,7 @@
     "skillsIndex": "03",
     "skillsTitle": "Stack técnico",
     "goalsIndex": "04",
-    "goalsTitle": "Objetivos profesionales",
+    "goalsTitle": "Qué busco",
     "present": "Actualidad",
     "viewCredential": "Ver certificado"
   },
@@ -91,12 +91,12 @@
   "contact": {
     "index": "Contacto",
     "title": "Hablemos",
-    "intro": "¿Tienes un proyecto de IA (RAG, agentes, MCP), full-stack con NestJS o e-commerce en mente? Escríbeme directamente y lo conversamos.",
+    "intro": "¿Estás contratando o tu equipo está sumando IA a un producto? Escríbeme y coordinamos una llamada.",
     "mailSubject": "Consulta desde el portfolio",
     "mailBody": "Hola Jonatan,\n\n",
     "copyEmail": "Copiar email",
     "emailCopied": "Email copiado",
-    "responseTime": "Suelo responder dentro de las 48 horas hábiles.",
+    "responseTime": "Respondo en un plazo de dos días hábiles.",
     "channels": "Otros canales"
   },
   "error": {

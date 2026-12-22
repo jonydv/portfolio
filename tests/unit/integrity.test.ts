@@ -2,6 +2,15 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { getSource } from '@/lib/content/source';
+import {
+  getCredentials,
+  getExperience,
+  getGoals,
+  getProfile,
+  getServices,
+  getSkills,
+  getSocialLinks,
+} from '@/lib/content/repository';
 import { LOCALES } from '@/lib/i18n/routing';
 import { ICON_NAMES } from '@/lib/content/schema/primitives';
 
@@ -126,6 +135,63 @@ describe('integridad de idiomas', () => {
     for (const credential of source.credentials) {
       if (credential.credentialUrl) {
         expect(credential.credentialUrl.startsWith('https://'), credential.id).toBe(true);
+      }
+    }
+  });
+});
+
+describe('consistencia editorial y de perfil', () => {
+  const FORBIDDEN_ENGLISH_LEAKS = [
+    'Pausa profesional',
+    'Patrón BFF',
+    'Agentes de IA',
+    'Librerías NPM',
+    'Accesibilidad WCAG',
+    'Buenos Aires',
+    'Contacto desde tu página web',
+  ];
+
+  it('la version en ingles no filtra cadenas conocidas en espanol', () => {
+    const englishPayload = JSON.stringify({
+      profile: getProfile('en'),
+      experience: getExperience('en'),
+      credentials: getCredentials('en'),
+      goals: getGoals('en'),
+      services: getServices('en'),
+      skills: getSkills(),
+      social: getSocialLinks(),
+    });
+
+    for (const phrase of FORBIDDEN_ENGLISH_LEAKS) {
+      expect(englishPayload).not.toContain(phrase);
+    }
+  });
+
+  it('ningun contenido usa SafeCore con C mayuscula ni atribuye evals ni Buenos Aires', () => {
+    const payload = JSON.stringify({
+      profile: source.profile,
+      experience: source.experience,
+      credentials: source.credentials,
+      goals: source.goals,
+      services: source.services,
+      skills: source.skills,
+    });
+
+    expect(payload).not.toContain('SafeCore');
+    expect(payload.toLowerCase()).not.toContain('evals');
+    expect(payload).not.toContain('Buenos Aires');
+  });
+
+  it('ningun resumen mezcla 10 anos con IA en la misma oracion', () => {
+    for (const locale of LOCALES) {
+      const profile = getProfile(locale);
+      const sentences = `${profile.summary} ${profile.bio}`.split(/[.!?]+/);
+
+      for (const sentence of sentences) {
+        const mentionsTenYears = /10\s+(años|years)/i.test(sentence);
+        const mentionsAi = /\b(IA|AI)\b/.test(sentence);
+        const isCanonicalSeparated = /2025/.test(sentence);
+        expect(mentionsTenYears && mentionsAi && !isCanonicalSeparated, sentence).toBe(false);
       }
     }
   });

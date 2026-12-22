@@ -24,9 +24,10 @@ Lo hace cumplir `npm run lint:comments`, que corre primero en CI y en cada commi
 |---|---|
 | `npm run dev` | Servidor de desarrollo |
 | `npm run build` | Build de producción, con `assert-static` como postbuild |
+| `npm run lint` | Ejecuta ESLint sobre todo el repositorio |
 | `npm run lint:comments` | Verifica que no exista ningún comentario |
 | `npm run typecheck` | `tsc --noEmit` (requiere `npx next typegen` en un checkout limpio) |
-| `npm run content:build` | Normaliza, genera manifiesto de medios y metadatos, y valida |
+| `npm run content:build` | Genera el manifiesto de medios y metadatos, y valida el contenido |
 | `npm run content:validate` | Zod más integridad referencial y verificación de charset |
 | `npm test` | Tests unitarios y de componente (Vitest) |
 | `npm run test:e2e` | Tests end-to-end (Playwright) |
@@ -62,7 +63,7 @@ CMS, es `content/`. Si es una etiqueta que la UI necesita para renderizar algo, 
 
 ### Renderizado
 
-**121 rutas prerenderizadas, cero dinámicas.** El proxy de negociación de idioma es la única
+**109 rutas prerenderizadas, cero dinámicas.** El proxy de negociación de idioma es la única
 superficie que corre por request.
 
 `scripts/assert-static.mjs` es la pieza de infraestructura más importante del repo. Tres
@@ -112,6 +113,4 @@ correspondían.
 
 ## Variables de entorno
 
-Copiar `.env.example` a `.env.local`. Sin `RESEND_API_KEY` el formulario de contacto usa un
-mailer de prueba que no envía nada, de modo que el desarrollo local funciona sin
-configuración.
+Copiar `.env.example` a `.env.local` y definir `NEXT_PUBLIC_SITE_URL` para las URLs canónicas y Open Graph.

@@ -179,7 +179,7 @@ function toProject(source: ProjectSource, locale: Locale): Project {
 function toExperience(source: ExperienceSource, locale: Locale): Experience {
   return {
     id: source.id,
-    company: source.company,
+    company: typeof source.company === 'string' ? source.company : pick(source.company, locale),
     companyUrl: source.companyUrl,
     role: pick(source.role, locale),
     start: source.start,

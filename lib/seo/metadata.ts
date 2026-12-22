@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { LOCALES, type Locale } from '@/lib/i18n/routing';
+import { DEFAULT_LOCALE, LOCALES, type Locale } from '@/lib/i18n/routing';
 import { canonicalUrl, OG_COVER, OG_LOCALES, SITE_NAME } from './site';
 
 type BuildMetadataInput = {
@@ -10,6 +10,12 @@ type BuildMetadataInput = {
   hasOwnOpenGraphImage?: boolean;
 };
 
+function formatDocumentTitle(title: string): string {
+  return title.includes(SITE_NAME) || title.includes('Jonatan')
+    ? title
+    : `${title} — ${SITE_NAME}`;
+}
+
 function alternateLanguages(path: string): Record<string, string> {
   const languages: Record<string, string> = {};
 
@@ -17,7 +23,7 @@ function alternateLanguages(path: string): Record<string, string> {
     languages[locale] = canonicalUrl(locale, path);
   }
 
-  languages['x-default'] = canonicalUrl('es', path);
+  languages['x-default'] = canonicalUrl(DEFAULT_LOCALE, path);
   return languages;
 }
 
@@ -29,10 +35,11 @@ export function buildMetadata({
   hasOwnOpenGraphImage = false,
 }: BuildMetadataInput): Metadata {
   const canonical = canonicalUrl(locale, path);
+  const fullTitle = formatDocumentTitle(title);
   const coverImages = hasOwnOpenGraphImage
     ? {}
     : {
-        openGraph: { images: [{ ...OG_COVER, alt: title }] },
+        openGraph: { images: [{ ...OG_COVER, alt: fullTitle }] },
         twitter: { images: [OG_COVER.url] },
       };
   const alternateLocale = LOCALES.filter((candidate) => candidate !== locale).map(
@@ -40,7 +47,7 @@ export function buildMetadata({
   );
 
   return {
-    title,
+    title: fullTitle,
     description,
     alternates: {
       canonical,
@@ -50,7 +57,7 @@ export function buildMetadata({
       type: 'website',
       url: canonical,
       siteName: SITE_NAME,
-      title,
+      title: fullTitle,
       description,
       locale: OG_LOCALES[locale],
       alternateLocale,
@@ -58,7 +65,7 @@ export function buildMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: fullTitle,
       description,
       ...coverImages.twitter,
     },

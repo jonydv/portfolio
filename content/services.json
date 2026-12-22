@@ -98,8 +98,8 @@
       "en": "AI Engineering & Agents"
     },
     "description": {
-      "es": "Sistemas de IA en Python y TypeScript: FastAPI, Vercel AI SDK, RAG híbrido sobre Qdrant y pgvector, agentes con LangGraph y aprobación humana, servidores MCP, guardrails y evals en CI.",
-      "en": "AI systems in Python and TypeScript: FastAPI, Vercel AI SDK, hybrid RAG on Qdrant and pgvector, LangGraph agents with human approval, MCP servers, guardrails, and evals in CI."
+      "es": "Sistemas de IA en Python y TypeScript: FastAPI, Vercel AI SDK, generative UI, RAG sobre pgvector, búsqueda híbrida, agentes con LangGraph y servidores MCP.",
+      "en": "AI systems in Python and TypeScript: FastAPI, Vercel AI SDK, generative UI, RAG on pgvector, hybrid search, LangGraph agents, and MCP servers."
     },
     "image": "/images/achievement.webp"
   }

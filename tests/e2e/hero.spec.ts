@@ -4,19 +4,19 @@ const HERO_EXPECTATIONS = [
   {
     locale: 'es',
     greeting: 'Hola, soy',
-    availability: 'Abierto a remoto — EE. UU., LATAM y Europa (UTC-3)',
-    focus: 'Python · TypeScript · RAG · Agentes · MCP · Evals',
+    availability: 'Remoto desde Argentina · EE. UU., Europa y LATAM (UTC-3)',
+    focus: 'Asistentes de IA que responden con interfaz, no solo texto',
   },
   {
     locale: 'en',
     greeting: "Hi, I'm",
-    availability: 'Open to Remote — US, LATAM & EU (UTC-3, full ET overlap)',
-    focus: 'Python · TypeScript · RAG · Agents · MCP · Evals',
+    availability: 'Remote from Argentina · 7–8h overlap with ET, 4–5h with CET',
+    focus: 'AI assistants that answer with UI, not just text',
   },
 ] as const;
 
 const FULL_NAME = 'Jonatan David Villalba';
-const LOCATION = 'Buenos Aires, Argentina';
+const LOCATION = 'Argentina';
 
 for (const { locale, greeting, availability, focus } of HERO_EXPECTATIONS) {
   test.describe(`hero en ${locale}`, () => {
@@ -29,7 +29,7 @@ for (const { locale, greeting, availability, focus } of HERO_EXPECTATIONS) {
       const text = (await eyebrow.textContent())?.replace(/\s+/g, ' ').trim();
 
       expect(text).toBe(`${greeting} ${FULL_NAME}`);
-      expect(text).not.toContain(LOCATION);
+      expect(text).not.toContain('Buenos Aires');
     });
 
     test('el nombre completo es visible en el hero', async ({ page }) => {
@@ -48,7 +48,7 @@ for (const { locale, greeting, availability, focus } of HERO_EXPECTATIONS) {
 
     test('el h1 comunica el rol profesional', async ({ page }) => {
       const heading = page.getByRole('heading', { level: 1 });
-      await expect(heading).toHaveText('AI Engineer');
+      await expect(heading).toHaveText('Full-Stack AI Engineer');
     });
 
     test('la especializacion vive fuera del h1, como linea secundaria', async ({ page }) => {

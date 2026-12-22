@@ -12,7 +12,7 @@ export const profileSchema = z.object({
   headline: localized(text(10, 60)),
   focus: localized(text(3, 60)),
   specialties: z.array(z.string().trim().min(1).max(30)).min(1).max(8),
-  summary: localized(text(80, 700)),
+  summary: localized(text(80, 850)),
   bio: localized(text(80, 1600)),
   expertiseIntro: localized(text(80, 700)),
   location: localized(text(3, 80)),
