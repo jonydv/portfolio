@@ -15,16 +15,12 @@ const LEGACY_REDIRECTS = [
   { source: '/assets/:path*', destination: '/:path*' },
 ];
 
-const MERGED_STORE_SLUGS = ['crocs', 'belsport', 'bold', 'bamers', 'antihuman', 'aufbau', 'promesa'];
 const REDIRECT_LOCALES = ['es', 'en'];
 
-const RETIRED_PROJECT_REDIRECTS = REDIRECT_LOCALES.flatMap((locale) => [
-  ...MERGED_STORE_SLUGS.map((slug) => ({
-    source: `/${locale}/work/${slug}`,
-    destination: `/${locale}/work/sap-commerce-stores`,
-  })),
-  { source: `/${locale}/work/jdvm-movie`, destination: `/${locale}/work/cinescope` },
-]);
+const RETIRED_PROJECT_REDIRECTS = REDIRECT_LOCALES.map((locale) => ({
+  source: `/${locale}/work/jdvm-movie`,
+  destination: `/${locale}/work/cinescope`,
+}));
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,

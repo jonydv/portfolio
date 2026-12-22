@@ -1,11 +1,8 @@
 ﻿import { expect, test } from '@playwright/test';
 
-const EXPECTED_PROJECT_COUNT = 7;
-const RETIRED_REDIRECTS = [
-  { from: 'crocs', to: 'sap-commerce-stores' },
-  { from: 'belsport', to: 'sap-commerce-stores' },
-  { from: 'jdvm-movie', to: 'cinescope' },
-] as const;
+const EXPECTED_PROJECT_COUNT = 13;
+const RETIRED_REDIRECTS = [{ from: 'jdvm-movie', to: 'cinescope' }] as const;
+const STORE_SLUGS = ['crocs', 'belsport', 'bold', 'bamers', 'antihuman', 'aufbau', 'promesa'];
 const OFFLINE_SLUGS = ['spartacus-demo', 'k-one', 'tupemesa'];
 
 test('el indice lista todos los proyectos publicados en el HTML servido', async ({ page }) => {
@@ -70,11 +67,21 @@ test('los casos retirados redirigen de forma permanente en ambos idiomas', async
   }
 });
 
-test('el caso unificado de tiendas lista las siete marcas', async ({ page }) => {
-  await page.goto('/en/work/sap-commerce-stores');
+test('cada tienda tiene su propio caso, publicado en ambos idiomas', async ({ page }) => {
+  for (const locale of ['es', 'en']) {
+    for (const slug of STORE_SLUGS) {
+      const response = await page.goto(`/${locale}/work/${slug}`);
+      expect(response?.status(), `${locale}/${slug}`).toBe(200);
+      await expect(page.locator('h1')).toBeVisible();
+    }
+  }
+});
 
-  for (const brand of ['Crocs', 'Belsport', 'Bold', 'Bamers', 'Antihuman', 'Aufbau', 'Promesa']) {
-    await expect(page.getByText(brand, { exact: false }).first()).toBeVisible();
+test('el indice lista las siete tiendas', async ({ page }) => {
+  await page.goto('/en/work');
+
+  for (const slug of STORE_SLUGS) {
+    await expect(page.locator(`[data-project-card] a[href="/en/work/${slug}"]`)).toHaveCount(1);
   }
 });
 

@@ -15,20 +15,12 @@ import { LOCALES } from '@/lib/i18n/routing';
 import { ICON_NAMES } from '@/lib/content/schema/primitives';
 
 const PUBLIC_ROOT = join(process.cwd(), 'public');
-const EXPECTED_PROJECT_COUNT = 7;
+const EXPECTED_PROJECT_COUNT = 13;
 const EXPECTED_SERVICE_COUNT = 3;
 const EXPECTED_FEATURED_SKILL_COUNT = 17;
 const EXPECTED_GENERATED_MEDIA_COUNT = 1;
-const RETIRED_PROJECT_SLUGS = [
-  'crocs',
-  'belsport',
-  'bold',
-  'bamers',
-  'antihuman',
-  'aufbau',
-  'promesa',
-  'jdvm-movie',
-];
+const RETIRED_PROJECT_SLUGS = ['jdvm-movie'];
+const STORE_PROJECT_SLUGS = ['crocs', 'belsport', 'bold', 'bamers', 'antihuman', 'aufbau', 'promesa'];
 const OFFLINE_PROJECT_SLUGS = ['spartacus-demo', 'k-one', 'tupemesa'];
 
 const source = getSource();
@@ -110,10 +102,18 @@ describe('integridad de la portada del reclutador', () => {
     for (const skill of featured) expect(skill.usage, skill.id).not.toBeNull();
   });
 
-  it('los casos de tiendas se unieron en uno y JDVM Movie se retiro', () => {
+  it('cada tienda conserva su propio caso y JDVM Movie se retiro', () => {
     const slugs = source.projects.map((project) => project.slug);
-    expect(slugs).toContain('sap-commerce-stores');
+    for (const store of STORE_PROJECT_SLUGS) expect(slugs).toContain(store);
+    expect(slugs).not.toContain('sap-commerce-stores');
     for (const retired of RETIRED_PROJECT_SLUGS) expect(slugs).not.toContain(retired);
+  });
+
+  it('las tiendas declaran el liderazgo del frontend', () => {
+    for (const store of STORE_PROJECT_SLUGS) {
+      const project = source.projects.find((candidate) => candidate.slug === store);
+      expect(project?.role.en, store).toBe('Frontend lead');
+    }
   });
 });
 

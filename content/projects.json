@@ -126,46 +126,80 @@
     }
   },
   {
-    "slug": "sap-commerce-stores",
-    "name": "SAP Commerce stores",
-    "displayNameOverride": {
-      "es": "Tiendas de alto tráfico en SAP Commerce",
-      "en": "High-traffic stores on SAP Commerce"
-    },
+    "slug": "crocs",
+    "name": "Crocs",
+    "displayNameOverride": null,
     "order": 2,
     "featured": true,
-    "startYear": 2021,
-    "endYear": 2023,
+    "startYear": 2024,
+    "endYear": null,
     "country": "CL",
-    "client": null,
+    "client": "Crocs",
     "role": {
       "es": "Líder de frontend",
       "en": "Frontend lead"
     },
     "summary": {
-      "es": "Lideré el frontend de siete tiendas de alto tráfico en Angular sobre SAP Composable Storefront: Crocs, Belsport, Bold, Bamers, Antihuman, Aufbau y Promesa.",
-      "en": "I led the frontend of seven high-traffic stores in Angular on SAP Composable Storefront: Crocs, Belsport, Bold, Bamers, Antihuman, Aufbau and Promesa."
+      "es": "Customización general del storefront y del header, estimación de nuevos requerimientos de front-end e implementación de analítica con Google Analytics.",
+      "en": "Storefront and header customization, estimation of new front-end requirements, and Google Analytics implementation."
     },
     "body": {
       "es": [
-        "Frontend de tiendas de e-commerce en Angular sobre SAP Composable Storefront (Spartacus) y SAP Commerce Cloud, para marcas de Chile y Ecuador. Lideré el frontend de las siete tiendas.",
-        "Crocs: Customización general del storefront y del header, estimación de nuevos requerimientos de front-end e implementación de analítica con Google Analytics.",
-        "Belsport: Customización del look and feel, integración de APIs externas, carga perezosa de módulos, scroll infinito administrable y optimización de performance y SEO.",
-        "Bold: Formularios reactivos para login y registro, integración y customización de plataformas de pago en el checkout, y habilitación de compra como invitado.",
-        "Bamers: Grids personalizados y administrables por contenido, páginas estáticas gestionables, SEO y estimación de nuevos requerimientos de front-end.",
-        "Antihuman: Carruseles de productos recomendados, diseño orientado a la identidad de marca, adaptación multidispositivo y optimización de performance y SEO.",
-        "Aufbau: Personalización de rutas, modales dinámicos, administración de promociones, activación de campañas y seguimiento de navegación por ruta.",
-        "Promesa: E-commerce B2B con registro protegido por Google reCAPTCHA e integración con la API de Twilio para envío de PIN de activación por SMS."
+        "Estimación de nuevos requerimientos a nivel de front-end, customización general del sitio y visualización del header, implementación de Google analytics."
       ],
       "en": [
-        "Frontend of e-commerce stores in Angular on SAP Composable Storefront (Spartacus) and SAP Commerce Cloud, for brands in Chile and Ecuador. I led the frontend of all seven stores.",
-        "Crocs: Storefront and header customization, estimation of new front-end requirements, and Google Analytics implementation.",
-        "Belsport: Look-and-feel customization, external API integration, lazy-loaded modules, configurable infinite scroll, and performance and SEO optimization.",
-        "Bold: Reactive forms for login and signup, payment platform integration and customization in checkout, and guest purchase enablement.",
-        "Bamers: Custom content-managed grids, editable static pages, SEO work, and estimation of new front-end requirements.",
-        "Antihuman: Recommended-product carousels, brand-driven visual design, multi-device adaptation, and performance and SEO optimization.",
-        "Aufbau: Custom routing, dynamic modals, promotion management, campaign activation, and per-route navigation tracking.",
-        "Promesa: B2B e-commerce with Google reCAPTCHA-protected signup and Twilio API integration for SMS activation PINs."
+        "I estimate new front-end requirements, customize the overall look and feel of the site and display the header, and implement Google Analytics"
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "ga4"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.crocs.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/crocs.webp",
+      "desktopImage": "/projects-images/crocs-desktop.webp",
+      "mobileImage": "/projects-images/crocs.webp",
+      "alt": {
+        "es": "Captura del sitio de Crocs",
+        "en": "Screenshot of the Crocs website"
+      }
+    }
+  },
+  {
+    "slug": "belsport",
+    "name": "Belsport",
+    "displayNameOverride": null,
+    "order": 3,
+    "featured": true,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Belsport",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Customización del look and feel, integración de APIs externas, carga perezosa de módulos, scroll infinito administrable y optimización de performance y SEO.",
+      "en": "Look-and-feel customization, external API integration, lazy-loaded modules, configurable infinite scroll, and performance and SEO optimization."
+    },
+    "body": {
+      "es": [
+        "Participe en el proyecto en la customización del look and feel de la página, implementación de Apis externas, SEO con google analitycs, diseño responsivo para la correcta visualización en diferentes dispositivos, utilización de carga perezosa de componentes y modulos, implementación de scroll infinito administrable, optimización de performance."
+      ],
+      "en": [
+        "I participated in the project in customizing the look and feel of the page, implementing external APIs, SEO with google analytics, responsive design for correct visualization on different devices, using lazy loading of components and modules, implementing manageable infinite scroll, performance optimization."
       ]
     },
     "highlight": null,
@@ -182,16 +216,67 @@
       "sap-spartacus",
       "angular"
     ],
-    "url": null,
+    "url": "https://www.belsport.cl",
     "repoUrl": null,
     "media": {
       "kind": "screenshots",
-      "logo": null,
+      "logo": "/projects-logos/belsport.webp",
       "desktopImage": "/projects-images/belsport-desktop.webp",
       "mobileImage": "/projects-images/belsport.webp",
       "alt": {
-        "es": "Captura de la tienda de Belsport, una de las siete tiendas del caso",
-        "en": "Screenshot of the Belsport store, one of the seven stores in this case"
+        "es": "Captura del sitio de Belsport",
+        "en": "Screenshot of the Belsport website"
+      }
+    }
+  },
+  {
+    "slug": "bold",
+    "name": "Bold",
+    "displayNameOverride": null,
+    "order": 4,
+    "featured": true,
+    "startYear": 2024,
+    "endYear": null,
+    "country": "CL",
+    "client": "Bold",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Formularios reactivos para login y registro, integración y customización de plataformas de pago en el checkout, y habilitación de compra como invitado.",
+      "en": "Reactive forms for login and signup, payment platform integration and customization in checkout, and guest purchase enablement."
+    },
+    "body": {
+      "es": [
+        "Implementación de formularios reactivos con distintas funcionalidades, login de usuario, registro, implementación y customización de plataformas de pago en el checkout de la aplicación, activación de compras para usuarios invitados."
+      ],
+      "en": [
+        "Implementation of reactive forms with various functionalities, user login, registration, implementation and customization of payment platforms in the application checkout, activation of purchases for guest users."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.bold.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/bold.webp",
+      "desktopImage": "/projects-images/bold-desktop.webp",
+      "mobileImage": "/projects-images/bold.webp",
+      "alt": {
+        "es": "Captura del sitio de Bold",
+        "en": "Screenshot of the Bold website"
       }
     }
   },
@@ -199,7 +284,7 @@
     "slug": "marchand",
     "name": "Marchand",
     "displayNameOverride": null,
-    "order": 3,
+    "order": 5,
     "featured": true,
     "startYear": 2023,
     "endYear": 2023,
@@ -260,7 +345,7 @@
     "slug": "portfolio-enterprise",
     "name": "Portfolio Enterprise",
     "displayNameOverride": null,
-    "order": 4,
+    "order": 6,
     "featured": true,
     "startYear": 2026,
     "endYear": null,
@@ -279,17 +364,17 @@
         "Este sitio es la reescritura completa de mi portfolio anterior, construido en Angular 15 con SSR de Angular Universal. La migración a Next.js 16 se ejecutó con ingeniería asistida por IA agéntica, lo que permitió completar en días un trabajo que de forma manual habría tomado semanas: extracción de contenido, rediseño, capa de datos, API, suite de tests y despliegue.",
         "El punto de partida fue el problema estructural del proyecto viejo: los textos vivían hardcodeados como propiedades de clase dentro de nueve componentes Angular, con los proyectos duplicados en dos arrays con formas y órdenes distintos. Todo ese contenido se extrajo mediante la API del compilador de TypeScript hacia JSON versionado, validado con Zod y con integridad referencial verificada en cada build.",
         "La arquitectura de datos usa un repositorio tipado único como fuente de verdad. Los Server Components lo consumen directamente, sin latencia de red, y los Route Handlers de /api/{locale}/* exponen exactamente los mismos datos como API pública cacheada. Un test compara ambas salidas para garantizar que nunca diverjan.",
-        "El bilingüe pasó de un toggle client-side sin persistencia a rutas reales /es y /en con next-intl, con hreflang, canonical por idioma y sitemap con alternates. El resultado son 67 rutas prerenderizadas y cero funciones serverless en el camino de lectura, verificado por un gate que falla el build si alguna ruta pierde el renderizado estático en silencio.",
+        "El bilingüe pasó de un toggle client-side sin persistencia a rutas reales /es y /en con next-intl, con hreflang, canonical por idioma y sitemap con alternates. El resultado son 115 rutas prerenderizadas y cero funciones serverless en el camino de lectura, verificado por un gate que falla el build si alguna ruta pierde el renderizado estático en silencio.",
         "La interfaz se rediseñó por completo en dirección editorial técnica con Tailwind CSS v4: tokens duales de tema claro y oscuro, tipografía display, y animaciones basadas en scroll-driven CSS que caen a un único IntersectionObserver compartido. Se eliminaron Swiper, animate.css y todas las dependencias muertas del proyecto anterior.",
-        "La calidad se sostiene con 86 tests unitarios y de componente más 94 end-to-end en Playwright, y un contrato explícito de cero comentarios en el código: cada explicación se convierte en un nombre, una constante o un test, verificado por CI en cada commit."
+        "La calidad se sostiene con 87 tests unitarios y de componente más 98 end-to-end en Playwright, y un contrato explícito de cero comentarios en el código: cada explicación se convierte en un nombre, una constante o un test, verificado por CI en cada commit."
       ],
       "en": [
         "This site is the complete rewrite of my previous portfolio, originally built with Angular 15 and Angular Universal SSR. The migration to Next.js 16 was executed through agentic AI engineering, compressing into days what would have taken weeks by hand: content extraction, redesign, data layer, API, test suite, and deployment.",
         "The starting point was the old project structural flaw: all copy lived hardcoded as class properties across nine Angular components, with projects duplicated in two arrays that had different shapes and orderings. That content was extracted through the TypeScript compiler API into versioned JSON, validated with Zod and checked for referential integrity on every build.",
         "The data architecture uses a single typed repository as the source of truth. Server Components consume it directly with zero network latency, while the /api/{locale}/* route handlers expose exactly the same data as a cached public API. A test compares both outputs to guarantee they never drift apart.",
-        "Bilingual support moved from a client-side toggle with no persistence to real /es and /en routes powered by next-intl, with hreflang, per-locale canonicals, and a sitemap with alternates. The result is 67 prerendered routes and zero serverless functions on the read path, enforced by a gate that fails the build if any route silently loses static rendering.",
+        "Bilingual support moved from a client-side toggle with no persistence to real /es and /en routes powered by next-intl, with hreflang, per-locale canonicals, and a sitemap with alternates. The result is 115 prerendered routes and zero serverless functions on the read path, enforced by a gate that fails the build if any route silently loses static rendering.",
         "The interface was fully redesigned in an editorial-technical direction with Tailwind CSS v4: dual light and dark theme tokens, display typography, and scroll-driven CSS animations that fall back to a single shared IntersectionObserver. Swiper, animate.css, and every dead dependency from the previous project were removed.",
-        "Quality is held by 86 unit and component tests plus 94 Playwright end-to-end specs, alongside an explicit zero-comment contract: every explanation becomes a name, a constant, or a test, verified by CI on every commit."
+        "Quality is held by 87 unit and component tests plus 98 Playwright end-to-end specs, alongside an explicit zero-comment contract: every explanation becomes a name, a constant, or a test, verified by CI on every commit."
       ]
     },
     "highlight": null,
@@ -327,10 +412,215 @@
     }
   },
   {
+    "slug": "bamers",
+    "name": "Bamers",
+    "displayNameOverride": null,
+    "order": 7,
+    "featured": false,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Bamers",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Grids personalizados y administrables por contenido, páginas estáticas gestionables, SEO y estimación de nuevos requerimientos de front-end.",
+      "en": "Custom content-managed grids, editable static pages, SEO work, and estimation of new front-end requirements."
+    },
+    "body": {
+      "es": [
+        "Desarrollo de grids personalizados y administrable, SEO, adaptable a distintos dispositivos, mantenimiento, estimación de nuevos requisitos del front-end, páginas estáticas y administrables."
+      ],
+      "en": [
+        "Development of custom and manageable grids, SEO, adaptable to different devices, maintenance, estimation of new front-end requirements, static and manageable pages."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "sass"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.bamers.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/bamers.webp",
+      "desktopImage": "/projects-images/bamers-desktop.webp",
+      "mobileImage": "/projects-images/bamers.webp",
+      "alt": {
+        "es": "Captura del sitio de Bamers",
+        "en": "Screenshot of the Bamers website"
+      }
+    }
+  },
+  {
+    "slug": "antihuman",
+    "name": "Antihuman",
+    "displayNameOverride": null,
+    "order": 8,
+    "featured": false,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Antihuman",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Carruseles de productos recomendados, diseño orientado a la identidad de marca, adaptación multidispositivo y optimización de performance y SEO.",
+      "en": "Recommended-product carousels, brand-driven visual design, multi-device adaptation, and performance and SEO optimization."
+    },
+    "body": {
+      "es": [
+        "Implementación de carruseles de productos recomendados, customización del look and feel, diseño orientado a la marca, adaptable a distintos dispositivos, optimización de performance y SEO."
+      ],
+      "en": [
+        "Development of custom and manageable product carousels, customization of look and feel, brand-oriented design, adaptable to different devices, performance optimization and SEO."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "sass"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "design-system"
+    ],
+    "url": "https://www.antihuman.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/antihuman.webp",
+      "desktopImage": "/projects-images/antihuman-desktop.webp",
+      "mobileImage": "/projects-images/antihuman.webp",
+      "alt": {
+        "es": "Captura del sitio de Antihuman",
+        "en": "Screenshot of the Antihuman website"
+      }
+    }
+  },
+  {
+    "slug": "aufbau",
+    "name": "Aufbau",
+    "displayNameOverride": null,
+    "order": 9,
+    "featured": false,
+    "startYear": 2023,
+    "endYear": null,
+    "country": "CL",
+    "client": "Aufbau",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Personalización de rutas, modales dinámicos, administración de promociones, activación de campañas y seguimiento de navegación por ruta.",
+      "en": "Custom routing, dynamic modals, promotion management, campaign activation, and per-route navigation tracking."
+    },
+    "body": {
+      "es": [
+        "Personalización de rutas, implementación de modales dinámicos, administración de promociones en los productos, visualización y personalización segun resolución de dispositivos, activación de campañas, seguimiento de actividades de navegación de usuarios en las distintas rutas del sitio."
+      ],
+      "en": [
+        "Customization of routes, implementation of dynamic modals, management of product promotions, visualization and customization according to device resolution, activation of campaigns, tracking of user navigation activities on different site routes."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs",
+      "ga4"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.aufbau.cl",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/aufbau.webp",
+      "desktopImage": "/projects-images/aufbau-desktop.webp",
+      "mobileImage": "/projects-images/aufbau.webp",
+      "alt": {
+        "es": "Captura del sitio de Aufbau",
+        "en": "Screenshot of the Aufbau website"
+      }
+    }
+  },
+  {
+    "slug": "promesa",
+    "name": "Promesa",
+    "displayNameOverride": null,
+    "order": 10,
+    "featured": false,
+    "startYear": 2022,
+    "endYear": null,
+    "country": "EC",
+    "client": "Promesa",
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "E-commerce B2B con registro protegido por Google reCAPTCHA e integración con la API de Twilio para envío de PIN de activación por SMS.",
+      "en": "B2B e-commerce with Google reCAPTCHA-protected signup and Twilio API integration for SMS activation PINs."
+    },
+    "body": {
+      "es": [
+        "Analisis de requerimientos del front-end, implementación de Google Recaptcha para registro de usuarios, desarrollo general del front-end con principios responsive para la correcta visualización en todo el sitio, conección con la API de twilio para la devolución de PIN de activación en los celulares de los usuarios, comercio eléctronico B2B."
+      ],
+      "en": [
+        "Analysis of front-end requirements, implementation of Google Recaptcha for user registration, general front-end development with responsive principles for correct display throughout the site, connection with the Twilio API for returning activation PINs to users cellphones, B2B e-commerce."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": "https://www.promesa.com.ec",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/promesa-logo.webp",
+      "desktopImage": "/projects-images/promesa-desktop.webp",
+      "mobileImage": "/projects-images/promesa.webp",
+      "alt": {
+        "es": "Captura del sitio de Promesa",
+        "en": "Screenshot of the Promesa website"
+      }
+    }
+  },
+  {
     "slug": "cinescope",
     "name": "CineScope",
     "displayNameOverride": null,
-    "order": 5,
+    "order": 11,
     "featured": false,
     "startYear": 2026,
     "endYear": null,
