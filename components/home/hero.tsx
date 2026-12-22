@@ -32,7 +32,7 @@ export function Hero({ profile, ctaLabel, cvLabel, contactLabel }: HeroProps) {
 
         <p className="metaline mt-3 sm:mt-4">{profile.specialties.join(' · ')}</p>
 
-        <p className="mt-5 max-w-[var(--container-measure)] text-[0.9375rem] leading-[1.48] text-ink-muted sm:mt-7 sm:text-lede">
+        <p className="mt-5 max-w-[var(--container-measure)] text-[0.9375rem] leading-[1.48] text-ink-muted sm:mt-7 sm:text-lede lg:text-[clamp(1.0625rem,1.25vw,1.25rem)]">
           {profile.summary}
         </p>
 

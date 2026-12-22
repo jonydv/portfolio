@@ -21,12 +21,12 @@
     "highlights": {
       "es": [
         "Construyo un asistente de derecho del consumidor sobre los textos legales oficiales de Argentina, pensado para responder con citas por artículo y fecha de vigencia (en curso).",
-        "Práctica propia de ingeniería de IA en Python en repositorios de laboratorio personales: servicios FastAPI con streaming por SSE, salida estructurada con Pydantic, recuperación híbrida (BM25 + embeddings) y agentes con LangGraph.",
+        "Stack de IA en Python en proyectos propios: FastAPI, agentes con LangChain y LangGraph con aprobación humana, búsqueda híbrida sobre Qdrant y pgvector, evals y trazas con OpenTelemetry.",
         "Proyecto de e-commerce con una API en NestJS (Prisma, PostgreSQL) y una tienda en Next.js, con las decisiones de diseño por escrito (github.com/jonydv/ecommerce)."
       ],
       "en": [
         "Building a consumer-law assistant over Argentina's official legal texts, designed to answer with article-level citations and an as-of date (in progress).",
-        "Self-directed practice in Python AI engineering in personal lab repositories: FastAPI services with SSE streaming, Pydantic structured output, hybrid retrieval (BM25 + embeddings) and LangGraph agents.",
+        "Python AI stack in my own projects: FastAPI, LangChain and LangGraph agents with human approval, hybrid retrieval on Qdrant and pgvector, evals and OpenTelemetry tracing.",
         "E-commerce project with a NestJS API (Prisma, PostgreSQL) and a Next.js storefront, with written design decisions (github.com/jonydv/ecommerce)."
       ]
     },
@@ -38,7 +38,12 @@
       "rag",
       "nestjs",
       "prisma",
-      "postgresql"
+      "postgresql",
+      "langchain",
+      "qdrant",
+      "pgvector",
+      "opentelemetry",
+      "llm-evals"
     ]
   },
   {
@@ -59,8 +64,8 @@
     "order": 1,
     "highlights": {
       "es": [
-        "Senior Frontend Engineer (2021–2023) → Frontend Tech Lead (2023–2026). El trabajo creció hacia full-stack e IA.",
-        "Tech lead de frontend de Safecore, el SaaS multi-tenant de Qubik para inspecciones técnicas de riesgo, dirigido a aseguradoras e ingenierías de riesgo, con una aplicación web y una app móvil en React Native (Expo) (en producción desde mediados de 2025). Desde enero de 2025 formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: responde preguntas sobre los flujos de cada empresa con texto y componentes de interfaz, según los permisos de cada usuario. Trabajé en todas sus partes (la interfaz del chat y el streaming, los componentes de generative UI, el tool calling, un servidor MCP con las reglas de negocio, RAG sobre pgvector y la salida validada con Zod; Vercel AI SDK, GPT-4o mini) y revisé el código del equipo, sobre todo del frontend.",
+        "Senior Frontend Engineer (mar 2021 – ene 2023) → Frontend Tech Lead (ene 2023 – jun 2026). El trabajo creció hacia full-stack e IA.",
+        "Tech lead de frontend de Safecore, el SaaS multi-tenant de Qubik para inspecciones técnicas de riesgo, dirigido a aseguradoras e ingenierías de riesgo, con una aplicación web (Next.js, React 19) y una app móvil en React Native (Expo) (en producción desde mediados de 2025). Desde enero de 2025 formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: responde preguntas sobre los flujos de cada empresa con texto y componentes de interfaz, según los permisos de cada usuario. Trabajé en todas sus partes (la interfaz del chat y el streaming, los componentes de generative UI, el tool calling, un servidor MCP con las reglas de negocio, RAG sobre pgvector y la salida validada con Zod; Vercel AI SDK, GPT-4o mini) y revisé el código del equipo, sobre todo del frontend.",
         "Participé en el desarrollo inicial de QUBI, el asistente de IA de Qubik, que nació del agente de Safecore y hoy está en producción en Safecore y en TeamPulse, una aplicación de recursos humanos. Los dos productos comparten la librería de interfaz y los contratos con el backend.",
         "Construí un servidor MCP (Model Context Protocol) interno con las reglas de negocio, la arquitectura y las convenciones del repositorio para los agentes de código, y lideré la adopción de Claude Code y Cursor en el equipo.",
         "Lideré el frontend de tiendas de e-commerce de alto tráfico para Crocs, Belsport y Bold, en Angular (hasta v21, Signals, SSR) sobre SAP Composable Storefront (Spartacus) y SAP Commerce Cloud.",
@@ -70,8 +75,8 @@
         "Mejoré la performance y la accesibilidad a partir de mediciones: analicé las páginas con GTmetrix y Core Web Vitals (LCP, CLS, INP), apliqué carga diferida, lazy loading e imports dinámicos, y volví a medir; WCAG 2.1 AA, TDD (Vitest, Jest, Jasmine, Cypress) y CI/CD (GitHub Actions, Jenkins) con controles de calidad en cada deploy."
       ],
       "en": [
-        "Senior Frontend Engineer (2021–2023) → Frontend Tech Lead (2023–2026). The work grew into full-stack and AI.",
-        "Frontend tech lead of Safecore, Qubik's multi-tenant SaaS for technical risk inspections, for insurers and risk-engineering firms, with a web app and a React Native (Expo) mobile app (in production since mid-2025). From January 2025, part of the cross-functional team that built its AI assistant, now in production: it answers questions about each company's workflows with text and interface components, within each user's permissions. I worked across every part of it (chat interface and streaming, generative UI components, tool calling, an MCP server with the business rules, RAG on pgvector, Zod-validated output; Vercel AI SDK, GPT-4o mini) and reviewed the team's code, especially on the frontend.",
+        "Senior Frontend Engineer (Mar 2021 – Jan 2023) → Frontend Tech Lead (Jan 2023 – Jun 2026). The work grew into full-stack and AI.",
+        "Frontend tech lead of Safecore, Qubik's multi-tenant SaaS for technical risk inspections, for insurers and risk-engineering firms, with a web app (Next.js, React 19) and a React Native (Expo) mobile app (in production since mid-2025). From January 2025, part of the cross-functional team that built its AI assistant, now in production: it answers questions about each company's workflows with text and interface components, within each user's permissions. I worked across every part of it (chat interface and streaming, generative UI components, tool calling, an MCP server with the business rules, RAG on pgvector, Zod-validated output; Vercel AI SDK, GPT-4o mini) and reviewed the team's code, especially on the frontend.",
         "Worked on the early development of QUBI, Qubik's AI assistant, which grew out of the Safecore agent and now runs in production in Safecore and TeamPulse, an HR application. Both products share the same UI library and backend contracts.",
         "Built an internal MCP (Model Context Protocol) server that gave the team's coding agents the repository's business rules, architecture and library conventions, and led the team's adoption of Claude Code and Cursor.",
         "Led the frontend of high-traffic e-commerce storefronts for Crocs, Belsport and Bold, in Angular (up to v21, Signals, SSR) on SAP Composable Storefront (Spartacus) and SAP Commerce Cloud.",
@@ -94,7 +99,12 @@
       "postgresql",
       "redis",
       "vitest",
-      "tailwind-css"
+      "tailwind-css",
+      "react",
+      "github-actions",
+      "jenkins",
+      "cypress",
+      "jest"
     ]
   },
   {

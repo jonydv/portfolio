@@ -89,7 +89,7 @@ test('el home muestra el bloque De un vistazo y las tres areas', async ({ page }
   await page.goto('/en');
 
   await expect(page.getByText('C1 (EF SET 65/100, reading and listening)')).toBeVisible();
-  for (const area of ['Applied AI', 'Full-stack product', 'E-commerce at scale']) {
+  for (const area of ['Applied AI', 'Full-stack product', 'Technical leadership', 'E-commerce at scale']) {
     await expect(page.getByRole('heading', { name: area })).toBeVisible();
   }
   await expect(page.getByText('Used at work')).toBeVisible();

@@ -79,6 +79,7 @@ export type Skill = {
   icon: string | null;
   featured: boolean;
   usage: SkillUsage | null;
+  evidence: string | null;
 };
 
 export type SkillGroup = {
@@ -222,6 +223,7 @@ function toSkill(source: SkillSource): Skill {
     icon: source.icon,
     featured: source.featured,
     usage: source.usage,
+    evidence: source.evidence,
   };
 }
 
