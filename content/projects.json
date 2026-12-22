@@ -1,12 +1,138 @@
 [
   {
+    "slug": "safecore",
+    "name": "Safecore",
+    "order": 0,
+    "featured": false,
+    "startYear": 2025,
+    "endYear": 2026,
+    "country": "AR",
+    "client": "Qubik Commerce",
+    "role": {
+      "es": "Tech lead de frontend y desarrollo del asistente de IA",
+      "en": "Frontend tech lead and AI assistant development"
+    },
+    "summary": {
+      "es": "Asistente de IA en producción dentro de un SaaS de inspecciones de riesgo. Orienta a los empleados y responde con texto y componentes, según los permisos de cada uno.",
+      "en": "AI assistant in production inside a risk-inspection SaaS. It guides employees and answers with text and components, within each user's permissions."
+    },
+    "body": {
+      "es": [
+        "Safecore es una plataforma SaaS para gestionar inspecciones técnicas de riesgo, dirigida a aseguradoras e ingenierías de riesgo. Es multi-tenant y está en producción desde mediados de 2025. Cada empresa define sus propios flujos con tareas, encuestas y reportes, y cada paso puede ser obligatorio, opcional o depender de una condición.",
+        "Esa flexibilidad tenía un costo para los empleados que completaban las tareas. Había flujos y reportes que entender, y una solicitud era un formulario grande, con muchos campos, dependencias entre ellos y restricciones de negocio. Yo era tech lead del frontend cuando surgió la necesidad de ayudarlos con IA, y formé parte del equipo interdisciplinario que la construyó: trabajé en todas sus partes y revisé el código, sobre todo del equipo de frontend.",
+        "El asistente está en producción y su función es orientar. Responde preguntas sobre los flujos y explica cómo armar una solicitud o una orden de trabajo. No contesta solo con texto: también muestra componentes de la propia aplicación dentro de la conversación.",
+        "Conoce las dependencias y restricciones por dos vías: un servidor MCP con las reglas de negocio y la documentación que preparamos sobre permisos, casos de uso y restricciones.",
+        "Los permisos no quedan en manos del modelo. El backend identifica al usuario que hace la consulta y filtra las respuestas según lo que esa persona puede ver.",
+        "Usamos Vercel AI SDK y GPT-4o mini, con respuestas por streaming, llamadas a herramientas y salida estructurada validada con Zod. Para la búsqueda elegimos pgvector en lugar de un servicio aparte como Pinecone, porque nos permitía trabajar más cerca de la aplicación en Next.js. También descartamos un MCP grande que cubriera muchos casos de uso: con tantos permisos por rol y tipo de usuario, preferimos acotar el asistente a cada empresa cliente.",
+        "Cuando dejé el proyecto trabajábamos en que el asistente creara las solicitudes junto con el usuario, paso a paso y con los permisos correspondientes. Ese agente fue el punto de partida de QUBI, el asistente de IA que Qubik ofrece hoy y que también funciona en una aplicación de recursos humanos."
+      ],
+      "en": [
+        "Safecore is a SaaS platform for managing technical risk inspections, built for insurers and risk-engineering firms. It is multi-tenant and has been in production since mid-2025. Each company defines its own workflows with tasks, surveys and reports, and every step can be required, optional or conditional.",
+        "That flexibility came at a cost for the employees completing the tasks. They had workflows and reports to understand, and a request was a large form with many fields, dependencies between them, and business rules. I was the frontend tech lead when the need to help them with AI came up, and I was part of the cross-functional team that built it: I worked on every part of it and reviewed the team's code, especially on the frontend.",
+        "The assistant is in production, and its job is to guide. It answers questions about the workflows and explains how to put together a request or a work order. It doesn't reply with text alone: it also shows the application's own components inside the conversation.",
+        "It gets the dependencies and restrictions from two places: an MCP server with the business rules, and documentation we prepared on permissions, use cases and constraints.",
+        "Permissions are never left to the model. The backend identifies the user behind each request and filters the responses by what that person is allowed to see.",
+        "We used the Vercel AI SDK and GPT-4o mini, with streamed responses, tool calls, and structured output validated with Zod. For search we chose pgvector over a separate service such as Pinecone, because it let us work closer to the Next.js application. We also ruled out one large MCP server covering many use cases: with so many permissions by role and user type, we preferred to scope the assistant to each client company.",
+        "When I left the project, we were working on having the assistant create requests together with the user, step by step and with the right permissions. That agent was the starting point for QUBI, the AI assistant Qubik offers today, which also runs in an HR application."
+      ]
+    },
+    "stack": [
+      "typescript",
+      "nextjs",
+      "vercel-ai-sdk",
+      "mcp",
+      "rag",
+      "pgvector",
+      "zod"
+    ],
+    "tags": [
+      "ai",
+      "nextjs",
+      "fullstack"
+    ],
+    "url": "https://info.safecore.qubikdigital.com/",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/safecore.webp",
+      "desktopImage": "/projects-images/safecore-desktop.webp",
+      "mobileImage": "/projects-images/safecore-mobile.webp",
+      "alt": {
+        "es": "Orden de trabajo en Safecore, con el progreso de tareas y evaluaciones",
+        "en": "Work order in Safecore, showing task and assessment progress"
+      }
+    }
+  },
+  {
+    "slug": "qubi",
+    "name": "QUBI",
+    "order": 1,
+    "featured": false,
+    "startYear": 2026,
+    "endYear": null,
+    "country": "AR",
+    "client": "Qubik Commerce",
+    "role": {
+      "es": "Desarrollo inicial del asistente",
+      "en": "Early development of the assistant"
+    },
+    "summary": {
+      "es": "Asistente de IA que nació del agente de Safecore y hoy está en producción en una aplicación de recursos humanos. Participé en su desarrollo inicial.",
+      "en": "AI assistant that grew out of the Safecore agent and now runs in production in an HR application. I worked on its early development."
+    },
+    "body": {
+      "es": [
+        "QUBI es el asistente de IA de Qubik. Hoy está en producción dentro de dos aplicaciones: TeamPulse, de recursos humanos, y Safecore, de inspecciones de riesgo.",
+        "Nació del agente que habíamos construido en Safecore. Participé en la primera etapa de su desarrollo, cuando el objetivo era llevar esa experiencia a recursos humanos.",
+        "En TeamPulse, cada persona consulta sus licencias y sus documentos. El equipo de recursos humanos puede preguntar quién está de vacaciones o quién ingresa pronto y todavía no firmó su contrato.",
+        "No empezamos de cero. Teníamos una librería que manejaba toda la interfaz del asistente y la reutilizamos en los dos productos. Los contratos con el backend también eran los mismos, así que cada mejora potenciaba a ambos.",
+        "Comparte la idea central de Safecore: el asistente vive dentro de la aplicación y responde según el rol y los permisos de cada persona.",
+        "Trabajé en Qubik hasta junio de 2026, y el producto siguió creciendo después. Este caso cuenta solo la etapa en la que participé."
+      ],
+      "en": [
+        "QUBI is Qubik's AI assistant. Today it runs in production inside two applications: TeamPulse, for human resources, and Safecore, for risk inspections.",
+        "It grew out of the agent we had built in Safecore. I worked on the first stage of its development, when the goal was to bring that experience to human resources.",
+        "In TeamPulse, each person can ask about their own leave and documents. The HR team can ask who is on vacation, or who starts soon and hasn't signed their contract yet.",
+        "We didn't start from scratch. We had a library that handled the assistant's entire interface, and we reused it in both products. The backend contracts were the same too, so each improvement strengthened both.",
+        "It shares the core idea of Safecore: the assistant lives inside the application and answers according to each person's role and permissions.",
+        "I worked at Qubik until June 2026, and the product kept growing afterwards. This case covers only the stage I took part in."
+      ]
+    },
+    "stack": [
+      "typescript",
+      "nextjs",
+      "vercel-ai-sdk",
+      "mcp",
+      "rag",
+      "pgvector",
+      "zod"
+    ],
+    "tags": [
+      "ai",
+      "nextjs",
+      "fullstack"
+    ],
+    "url": "https://www.qubikdigital.com/qubi/es/",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": null,
+      "desktopImage": "/projects-images/qubi-desktop.webp",
+      "mobileImage": "/projects-images/qubi-mobile.webp",
+      "alt": {
+        "es": "QUBI responde quién está de vacaciones con una tarjeta, con datos ficticios",
+        "en": "QUBI answers who is on vacation with a card, using fictional data"
+      }
+    }
+  },
+  {
     "slug": "sap-commerce-stores",
     "name": "SAP Commerce stores",
     "displayNameOverride": {
       "es": "Tiendas de alto tráfico en SAP Commerce",
       "en": "High-traffic stores on SAP Commerce"
     },
-    "order": 0,
+    "order": 2,
     "featured": true,
     "startYear": 2021,
     "endYear": 2023,
@@ -73,7 +199,7 @@
     "slug": "marchand",
     "name": "Marchand",
     "displayNameOverride": null,
-    "order": 1,
+    "order": 3,
     "featured": true,
     "startYear": 2023,
     "endYear": 2023,
@@ -134,7 +260,7 @@
     "slug": "portfolio-enterprise",
     "name": "Portfolio Enterprise",
     "displayNameOverride": null,
-    "order": 2,
+    "order": 4,
     "featured": true,
     "startYear": 2026,
     "endYear": null,
@@ -185,7 +311,6 @@
       "nextjs",
       "migration",
       "architecture",
-      "ai",
       "personal"
     ],
     "url": "https://www.jonatandvillalbaweb.com.ar",
@@ -205,7 +330,7 @@
     "slug": "cinescope",
     "name": "CineScope",
     "displayNameOverride": null,
-    "order": 3,
+    "order": 5,
     "featured": false,
     "startYear": 2026,
     "endYear": null,

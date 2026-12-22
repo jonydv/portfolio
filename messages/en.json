@@ -36,11 +36,11 @@
     "menu": "Menu"
   },
   "home": {
-    "featuredIndex": "01",
+    "featuredIndex": "02",
     "featuredTitle": "Selected work",
-    "expertiseIndex": "02",
+    "expertiseIndex": "03",
     "expertiseTitle": "Areas of expertise",
-    "skillsIndex": "04",
+    "skillsIndex": "05",
     "skillsTitle": "Technical stack",
     "viewAllWork": "View all work",
     "heroCv": "Download resume",
@@ -55,12 +55,15 @@
     "glanceTimezoneValue": "UTC-3, 7–8h with ET, 4–5h with CET",
     "glanceEngagement": "Engagement",
     "glanceEngagementValue": "Contractor or full-time employment",
-    "experienceIndex": "03",
+    "experienceIndex": "04",
     "experienceTitle": "Experience",
     "experienceMore": "See full experience",
-    "contactIndex": "05",
+    "contactIndex": "06",
     "contactTitle": "Let's talk",
-    "cvDownload": "Download resume"
+    "cvDownload": "Download resume",
+    "aiIndex": "01",
+    "aiTitle": "AI in production",
+    "aiNote": "QUBI runs inside Safecore and TeamPulse, an HR application."
   },
   "work": {
     "index": "Work index",

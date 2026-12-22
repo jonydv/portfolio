@@ -359,6 +359,30 @@
     "bytes": 19852,
     "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASoMABoAPu1iqU2ppaOiMAgBMB2JYgCdMvUsdEmmlhDKA7E4kQkVifXQAPjkji6BBolAszWiGT65nEx/sBvzdaXT0Ze/5rePPDD6UtVtqUUMQtOp54jDr0lBonbqGas3q+NdLJ+jIMGL/B9mo+nv7XfNU8RBwOMC8QC7W7BAVwxp58LvdaWNHTRxX215kA6jrn/6skI6YAAAAA=="
   },
+  "/projects-images/qubi-desktop.webp": {
+    "width": 1120,
+    "height": 700,
+    "bytes": 38790,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAgAA4BaJZwAAp1aOgwAAP72JIAhH5wL0T0xsNSX/Io7k2BZLY+zjEWTH0Xixk50GzXfpW1kPhyZrbLUAAAA"
+  },
+  "/projects-images/qubi-mobile.webp": {
+    "width": 414,
+    "height": 896,
+    "bytes": 22362,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoMABoAPu1kqU2ppaQiMAgBMB2JZQAAW+FogZieNH/IVswMAAD+83AFy4qte1ePNn23MyGSj4laMbiUUTvZObbdem7+vdZS/ovsl+5ziLT/a/27tc5qv+Fhj/iimTfOcCAAAA=="
+  },
+  "/projects-images/safecore-desktop.webp": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 53896,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoMAAgAA4BaJZQAAuZf5KqAAP3D/vJ7/QtLv11vDLOC7e/Jg8eQ/sGDzWLuWmMfXZbwZki369mMBrTMcEupUAAA"
+  },
+  "/projects-images/safecore-mobile.webp": {
+    "width": 414,
+    "height": 924,
+    "bytes": 20820,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABQAwCdASoMABsAPu1iqU2ppaQiMAgBMB2JYwC3uCPwsJInYAD+6PJh8/yqa5KWeJW+u9kHjnTJfnhZ/pTv1bQQR5lFkbIZHmRAAA=="
+  },
   "/projects-images/spartacus-demo-mobile.webp": {
     "width": 385,
     "height": 853,
@@ -441,6 +465,12 @@
     "height": 167,
     "bytes": 24368,
     "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4WAoAAAAQAAAACwAAAgAAQUxQSCUAAAAAbXIbFxIeGxAOHREPnoium7nDwq6Wvn2VTwFOVGJkZFhOdmlXAFZQOCAYAAAAMAEAnQEqDAADAAOAWiWkAANwAP71CAAA"
+  },
+  "/projects-logos/safecore.webp": {
+    "width": 1102,
+    "height": 184,
+    "bytes": 96080,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4WAoAAAAQAAAACwAAAQAAQUxQSBkAAAAAOkApGxMVKBooLygxTk1JDy0eLD09SDBpAFZQOCAqAAAAkAEAnQEqDAACAAOAWiWoAnS6AAOYAP7rGtQjxYa/at+qGD6GhAE92AAA"
   },
   "/projects-logos/spartacus-logo.webp": {
     "width": 761,

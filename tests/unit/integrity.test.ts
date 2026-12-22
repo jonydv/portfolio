@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+﻿import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { getSource } from '@/lib/content/source';
@@ -15,7 +15,7 @@ import { LOCALES } from '@/lib/i18n/routing';
 import { ICON_NAMES } from '@/lib/content/schema/primitives';
 
 const PUBLIC_ROOT = join(process.cwd(), 'public');
-const EXPECTED_PROJECT_COUNT = 5;
+const EXPECTED_PROJECT_COUNT = 7;
 const EXPECTED_SERVICE_COUNT = 3;
 const EXPECTED_FEATURED_SKILL_COUNT = 17;
 const EXPECTED_GENERATED_MEDIA_COUNT = 1;

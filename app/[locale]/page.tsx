@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import {
   getCredentials,
+  getAiProjects,
   getExperience,
   getFeaturedProjects,
   getFeaturedSkillGroups,
@@ -14,6 +15,7 @@ import { SKILL_USAGES } from '@/lib/content/schema/skill.schema';
 import { Section, SectionHeader } from '@/components/ui/section';
 import { Hero } from '@/components/home/hero';
 import { Glance } from '@/components/home/glance';
+import { AiShowcase } from '@/components/home/ai-showcase';
 import { FeaturedWork } from '@/components/home/featured-work';
 import { Expertise } from '@/components/home/expertise';
 import { ExperienceSummary } from '@/components/home/experience-summary';
@@ -87,6 +89,11 @@ export default async function HomePage({ params }: PageProps<'/[locale]'>) {
 
       <Section className="pb-0!">
         <Glance items={glanceItems} />
+      </Section>
+
+      <Section>
+        <SectionHeader index={tHome('aiIndex')} title={tHome('aiTitle')} />
+        <AiShowcase projects={getAiProjects(locale)} note={tHome('aiNote')} />
       </Section>
 
       <Section>

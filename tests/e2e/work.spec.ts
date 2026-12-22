@@ -1,6 +1,6 @@
-import { expect, test } from '@playwright/test';
+﻿import { expect, test } from '@playwright/test';
 
-const EXPECTED_PROJECT_COUNT = 5;
+const EXPECTED_PROJECT_COUNT = 7;
 const RETIRED_REDIRECTS = [
   { from: 'crocs', to: 'sap-commerce-stores' },
   { from: 'belsport', to: 'sap-commerce-stores' },
@@ -90,6 +90,30 @@ test('el home muestra el bloque De un vistazo y las tres areas', async ({ page }
     'href',
     '/cv-en-jonatan-villalba.pdf',
   );
+});
+
+test('el home muestra la seccion de IA con Safecore y QUBI, y TeamPulse como contexto', async ({ page }) => {
+  await page.goto('/en');
+
+  await expect(page.getByText('AI in production')).toBeVisible();
+  await expect(page.locator('main a[href="/en/work/safecore"]').first()).toBeVisible();
+  await expect(page.locator('main a[href="/en/work/qubi"]').first()).toBeVisible();
+  await expect(page.getByText('TeamPulse', { exact: false }).first()).toBeVisible();
+});
+
+test('los casos de IA no repiten el nombre de la plataforma en minusculas y nombran el rol real', async ({ page }) => {
+  await page.goto('/en/work/safecore');
+  await expect(page.locator('h1')).toHaveText('Safecore');
+  await expect(page.getByText('part of the cross-functional team that built it')).toBeVisible();
+
+  await page.goto('/es/work/qubi');
+  await expect(page.locator('h1')).toHaveText('QUBI');
+  await expect(page.getByText('TeamPulse', { exact: false }).first()).toBeVisible();
+});
+
+test('el filtro AI lista exactamente los casos de IA publicados', async ({ page }) => {
+  await page.goto('/en/work?tag=ai');
+  await expect(page.locator('[data-project-card]:not([hidden])')).toHaveCount(2);
 });
 
 test('los proyectos con el sitio fuera de linea devuelven 404', async ({ page }) => {

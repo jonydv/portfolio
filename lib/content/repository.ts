@@ -275,6 +275,10 @@ export const getFeaturedProjects = cache((locale: Locale): Project[] =>
   getProjects(locale).filter((project) => project.featured),
 );
 
+export const getAiProjects = cache((locale: Locale): Project[] =>
+  getProjects(locale).filter((project) => project.tags.includes('ai')),
+);
+
 export const getProjectSlugs = cache((): string[] => getSource().projects.map((project) => project.slug));
 
 export const getProjectBySlug = cache((locale: Locale, slug: string): Project | null => {

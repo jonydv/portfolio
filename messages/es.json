@@ -36,11 +36,11 @@
     "menu": "Menú"
   },
   "home": {
-    "featuredIndex": "01",
+    "featuredIndex": "02",
     "featuredTitle": "Trabajos destacados",
-    "expertiseIndex": "02",
+    "expertiseIndex": "03",
     "expertiseTitle": "Áreas de especialización",
-    "skillsIndex": "04",
+    "skillsIndex": "05",
     "skillsTitle": "Stack técnico",
     "viewAllWork": "Ver todos los trabajos",
     "heroCv": "Descargar CV",
@@ -55,12 +55,15 @@
     "glanceTimezoneValue": "UTC-3, 7–8 h con ET y 4–5 h con CET",
     "glanceEngagement": "Modalidad",
     "glanceEngagementValue": "Contractor o empleo a tiempo completo",
-    "experienceIndex": "03",
+    "experienceIndex": "04",
     "experienceTitle": "Experiencia",
     "experienceMore": "Ver experiencia completa",
-    "contactIndex": "05",
+    "contactIndex": "06",
     "contactTitle": "Hablemos",
-    "cvDownload": "Descargar CV"
+    "cvDownload": "Descargar CV",
+    "aiIndex": "01",
+    "aiTitle": "IA en producción",
+    "aiNote": "QUBI funciona dentro de Safecore y de TeamPulse, una aplicación de recursos humanos."
   },
   "work": {
     "index": "Índice de trabajos",
