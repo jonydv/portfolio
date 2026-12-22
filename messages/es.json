@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "siteName": "Jonatan David Villalba",
+    "titleTemplate": "%s — Jonatan David Villalba",
+    "home": {
+      "title": "Jonatan Villalba, Full-Stack AI Engineer",
+      "description": "Full-Stack AI Engineer en Argentina. 10 años en desarrollo de software, enfocado en IA desde 2025: RAG, generative UI, agentes, MCP y SAP Composable Storefront (Spartacus). Disponible para trabajo remoto."
+    },
+    "work": {
+      "title": "Trabajos",
+      "description": "Casos de ingeniería de IA, full-stack y e-commerce: el problema, las decisiones y los resultados."
+    },
+    "about": {
+      "title": "Sobre mí",
+      "description": "Experiencia, formación y stack técnico de Jonatan David Villalba, Full-Stack AI Engineer."
+    },
+    "cv": {
+      "title": "Curriculum",
+      "description": "Curriculum completo de Jonatan David Villalba: experiencia, certificaciones, idiomas y stack técnico."
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Contacto con Jonatan David Villalba para roles remotos de ingeniería de IA, desarrollo full-stack y arquitectura frontend."
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "work": "Trabajos",
+    "about": "Sobre mí",
+    "cv": "Curriculum",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "toggleTheme": "Cambiar tema",
+    "skipToContent": "Saltar al contenido",
+    "menu": "Menú"
+  },
+  "home": {
+    "featuredIndex": "01",
+    "featuredTitle": "Trabajos destacados",
+    "expertiseIndex": "02",
+    "expertiseTitle": "Áreas de especialización",
+    "skillsIndex": "04",
+    "skillsTitle": "Stack técnico",
+    "viewAllWork": "Ver todos los trabajos",
+    "heroCv": "Descargar CV",
+    "heroContact": "Escríbeme",
+    "glanceSoftware": "Software",
+    "glanceSoftwareValue": "{years} años",
+    "glanceAi": "Ingeniería de IA",
+    "glanceAiValue": "Desde enero de 2025",
+    "glanceEnglish": "Inglés",
+    "glanceEnglishValue": "C1 (EF SET 65/100, lectura y comprensión auditiva)",
+    "glanceTimezone": "Horario",
+    "glanceTimezoneValue": "UTC-3, 7–8 h con ET y 4–5 h con CET",
+    "glanceEngagement": "Modalidad",
+    "glanceEngagementValue": "Contractor o empleo a tiempo completo",
+    "experienceIndex": "03",
+    "experienceTitle": "Experiencia",
+    "experienceMore": "Ver experiencia completa",
+    "contactIndex": "05",
+    "contactTitle": "Hablemos",
+    "cvDownload": "Descargar CV"
+  },
+  "work": {
+    "index": "Índice de trabajos",
+    "allProjects": "Todos los proyectos",
+    "filterByTag": "Filtrar por tecnología",
+    "clearFilters": "Limpiar filtros",
+    "empty": "No hay proyectos con ese filtro.",
+    "showing": "{count, plural, =1 {# proyecto} other {# proyectos}}",
+    "visitSite": "Ir al sitio",
+    "viewCode": "Ver código",
+    "backToWork": "Volver a trabajos",
+    "nextProject": "Siguiente proyecto",
+    "previousProject": "Proyecto anterior",
+    "role": "Rol",
+    "year": "Año",
+    "client": "Cliente",
+    "stack": "Stack"
+  },
+  "about": {
+    "experienceIndex": "01",
+    "experienceTitle": "Experiencia",
+    "credentialsIndex": "02",
+    "credentialsTitle": "Formación y certificaciones",
+    "skillsIndex": "03",
+    "skillsTitle": "Stack técnico",
+    "goalsIndex": "04",
+    "goalsTitle": "Qué busco",
+    "present": "Actualidad",
+    "viewCredential": "Ver certificado"
+  },
+  "skills": {
+    "backend": "Backend, APIs y Datos",
+    "ai": "Ingeniería de IA",
+    "frameworks": "Frontend y Arquitectura",
+    "state": "Gestión de Estado y Reactividad",
+    "languages": "Lenguajes y Núcleo",
+    "quality": "Testing, Calidad y DevOps",
+    "ecommerce": "E-commerce y Plataformas Empresariales",
+    "work": "Usado en el trabajo",
+    "personal": "Trabajo propio"
+  },
+  "cv": {
+    "download": "Descargar PDF",
+    "downloadInEnglish": "Descargar PDF (en inglés)",
+    "print": "Imprimir",
+    "languages": "Idiomas"
+  },
+  "contact": {
+    "index": "Contacto",
+    "title": "Hablemos",
+    "intro": "¿Estás contratando o tu equipo está sumando IA a un producto? Escríbeme y coordinamos una llamada.",
+    "mailSubject": "Consulta desde el portfolio",
+    "mailBody": "Hola Jonatan,\n\n",
+    "copyEmail": "Copiar email",
+    "emailCopied": "Email copiado",
+    "responseTime": "Respondo en un plazo de dos días hábiles.",
+    "channels": "Otros canales"
+  },
+  "error": {
+    "title": "Algo salió mal",
+    "description": "Se produjo un error inesperado al cargar esta página.",
+    "retry": "Reintentar",
+    "notFoundTitle": "Página no encontrada",
+    "notFoundDescription": "La página que buscas no existe o cambió de dirección.",
+    "backHome": "Volver al inicio"
+  },
+  "footer": {
+    "copyright": "Todos los derechos reservados.",
+    "builtWith": "Construido con Next.js y Tailwind CSS."
+  }
+}

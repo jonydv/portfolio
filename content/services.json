@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "applied-ai",
+    "order": 0,
+    "title": {
+      "es": "IA aplicada",
+      "en": "Applied AI"
+    },
+    "description": {
+      "es": "Asistentes que responden con texto y componentes, RAG sobre datos propios, tool calling y servidores MCP.",
+      "en": "Assistants that answer with text and components, RAG on your own data, tool calling and MCP servers."
+    }
+  },
+  {
+    "slug": "fullstack-product",
+    "order": 1,
+    "title": {
+      "es": "Producto full-stack",
+      "en": "Full-stack product"
+    },
+    "description": {
+      "es": "Next.js, React, Angular y NestJS con contratos tipados, tests y despliegue continuo.",
+      "en": "Next.js, React, Angular and NestJS with typed contracts, tests and continuous delivery."
+    }
+  },
+  {
+    "slug": "ecommerce-at-scale",
+    "order": 2,
+    "title": {
+      "es": "E-commerce a escala",
+      "en": "E-commerce at scale"
+    },
+    "description": {
+      "es": "Tiendas de alto tráfico y migraciones sobre SAP Composable Storefront (Spartacus) y SAP Commerce para marcas de Chile, México y Ecuador.",
+      "en": "High-traffic stores and migrations on SAP Composable Storefront (Spartacus) and SAP Commerce for brands in Chile, Mexico and Ecuador."
+    }
+  }
+]

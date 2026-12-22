@@ -1,0 +1,321 @@
+[
+  {
+    "slug": "sap-commerce-stores",
+    "name": "SAP Commerce stores",
+    "displayNameOverride": {
+      "es": "Tiendas de alto tráfico en SAP Commerce",
+      "en": "High-traffic stores on SAP Commerce"
+    },
+    "order": 0,
+    "featured": true,
+    "startYear": 2021,
+    "endYear": 2023,
+    "country": "CL",
+    "client": null,
+    "role": {
+      "es": "Líder de frontend",
+      "en": "Frontend lead"
+    },
+    "summary": {
+      "es": "Lideré el frontend de siete tiendas de alto tráfico en Angular sobre SAP Composable Storefront: Crocs, Belsport, Bold, Bamers, Antihuman, Aufbau y Promesa.",
+      "en": "I led the frontend of seven high-traffic stores in Angular on SAP Composable Storefront: Crocs, Belsport, Bold, Bamers, Antihuman, Aufbau and Promesa."
+    },
+    "body": {
+      "es": [
+        "Frontend de tiendas de e-commerce en Angular sobre SAP Composable Storefront (Spartacus) y SAP Commerce Cloud, para marcas de Chile y Ecuador. Lideré el frontend de las siete tiendas.",
+        "Crocs: Customización general del storefront y del header, estimación de nuevos requerimientos de front-end e implementación de analítica con Google Analytics.",
+        "Belsport: Customización del look and feel, integración de APIs externas, carga perezosa de módulos, scroll infinito administrable y optimización de performance y SEO.",
+        "Bold: Formularios reactivos para login y registro, integración y customización de plataformas de pago en el checkout, y habilitación de compra como invitado.",
+        "Bamers: Grids personalizados y administrables por contenido, páginas estáticas gestionables, SEO y estimación de nuevos requerimientos de front-end.",
+        "Antihuman: Carruseles de productos recomendados, diseño orientado a la identidad de marca, adaptación multidispositivo y optimización de performance y SEO.",
+        "Aufbau: Personalización de rutas, modales dinámicos, administración de promociones, activación de campañas y seguimiento de navegación por ruta.",
+        "Promesa: E-commerce B2B con registro protegido por Google reCAPTCHA e integración con la API de Twilio para envío de PIN de activación por SMS."
+      ],
+      "en": [
+        "Frontend of e-commerce stores in Angular on SAP Composable Storefront (Spartacus) and SAP Commerce Cloud, for brands in Chile and Ecuador. I led the frontend of all seven stores.",
+        "Crocs: Storefront and header customization, estimation of new front-end requirements, and Google Analytics implementation.",
+        "Belsport: Look-and-feel customization, external API integration, lazy-loaded modules, configurable infinite scroll, and performance and SEO optimization.",
+        "Bold: Reactive forms for login and signup, payment platform integration and customization in checkout, and guest purchase enablement.",
+        "Bamers: Custom content-managed grids, editable static pages, SEO work, and estimation of new front-end requirements.",
+        "Antihuman: Recommended-product carousels, brand-driven visual design, multi-device adaptation, and performance and SEO optimization.",
+        "Aufbau: Custom routing, dynamic modals, promotion management, campaign activation, and per-route navigation tracking.",
+        "Promesa: B2B e-commerce with Google reCAPTCHA-protected signup and Twilio API integration for SMS activation PINs."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs",
+      "ga4",
+      "sass"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "angular"
+    ],
+    "url": null,
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": null,
+      "desktopImage": "/projects-images/belsport-desktop.webp",
+      "mobileImage": "/projects-images/belsport.webp",
+      "alt": {
+        "es": "Captura de la tienda de Belsport, una de las siete tiendas del caso",
+        "en": "Screenshot of the Belsport store, one of the seven stores in this case"
+      }
+    }
+  },
+  {
+    "slug": "marchand",
+    "name": "Marchand",
+    "displayNameOverride": null,
+    "order": 1,
+    "featured": true,
+    "startYear": 2023,
+    "endYear": 2023,
+    "country": "MX",
+    "client": "Marchand",
+    "role": {
+      "es": "Arquitecto de solución y líder de migración",
+      "en": "Solution architect and migration lead"
+    },
+    "summary": {
+      "es": "Con Onikom LATAM lideré la migración del e-commerce de Marchand de SAP Spartacus 1.5 (Angular 8) a 4.3 (Angular 12), con un equipo interdisciplinario.",
+      "en": "With Onikom LATAM I led the migration of Marchand's e-commerce platform from SAP Spartacus 1.5 (Angular 8) to 4.3 (Angular 12), with a cross-functional team."
+    },
+    "body": {
+      "es": [
+        "En 2023, con Onikom LATAM, lideré la migración del e-commerce de Marchand de SAP Spartacus 1.5 (Angular 8) a 4.3 (Angular 12), coordinando un equipo multidisciplinario.",
+        "Diseñé y desarrollé la estrategia de migración del e-commerce con un equipo interdisciplinario, garantizando una transición fluida con interrupciones mínimas para los usuarios y operaciones del negocio.",
+        "Trabajé estrechamente con los desarrolladores y el equipo de operaciones para implementar y optimizar las nuevas funcionalidades proporcionadas por Spartacus 4.3, mejorando la experiencia del usuario final y la eficiencia operativa.",
+        "Proporcioné formación continua al equipo de desarrollo sobre las mejores prácticas y estándares de SAP Spartacus para garantizar un uso y mantenimiento eficaces del sistema.",
+        "Gracias a la estrategia de migración y planificación implementadas, se logró una mejora significativa en la experiencia de usuario, accesibilidad y seguridad del sistema de comercio electrónico."
+      ],
+      "en": [
+        "In 2023, with Onikom LATAM, I led the migration of Marchand's e-commerce platform from SAP Spartacus 1.5 (Angular 8) to 4.3 (Angular 12), coordinating a cross-functional team.",
+        "I designed and developed the e-commerce migration strategy with an interdisciplinary team, ensuring a smooth transition with minimal disruptions for users and business operations.",
+        "I worked closely with the developers and the operations team to implement and optimize the new features provided by Spartacus 4.3, enhancing the end user experience and operational efficiency.",
+        "I provided ongoing training to the development team on best practices and standards for SAP Spartacus to ensure effective use and maintenance of the system.",
+        "Thanks to the migration strategy and planning implemented, a significant improvement was achieved in user experience, accessibility, and security of the e-commerce system."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "sap-spartacus",
+      "typescript",
+      "rxjs",
+      "ngrx"
+    ],
+    "tags": [
+      "ecommerce",
+      "sap-spartacus",
+      "migration",
+      "architecture"
+    ],
+    "url": "https://www.marchand.com.mx",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": "/projects-logos/marchand-logo.svg",
+      "desktopImage": "/projects-images/marchand.webp",
+      "mobileImage": "/projects-images/marchand-mobile.webp",
+      "alt": {
+        "es": "Captura del sitio de Marchand",
+        "en": "Screenshot of the Marchand website"
+      }
+    }
+  },
+  {
+    "slug": "portfolio-enterprise",
+    "name": "Portfolio Enterprise",
+    "displayNameOverride": null,
+    "order": 2,
+    "featured": true,
+    "startYear": 2026,
+    "endYear": null,
+    "country": "XX",
+    "client": null,
+    "role": {
+      "es": "Autor · Arquitectura y desarrollo",
+      "en": "Author · Architecture and development"
+    },
+    "summary": {
+      "es": "Migración completa de mi portfolio de Angular 15 a Next.js 16 con App Router, ejecutada con ingeniería asistida por IA agéntica para comprimir drásticamente los tiempos.",
+      "en": "Complete migration of my portfolio from Angular 15 to Next.js 16 with the App Router, executed through agentic AI engineering to compress delivery time dramatically."
+    },
+    "body": {
+      "es": [
+        "Este sitio es la reescritura completa de mi portfolio anterior, construido en Angular 15 con SSR de Angular Universal. La migración a Next.js 16 se ejecutó con ingeniería asistida por IA agéntica, lo que permitió completar en días un trabajo que de forma manual habría tomado semanas: extracción de contenido, rediseño, capa de datos, API, suite de tests y despliegue.",
+        "El punto de partida fue el problema estructural del proyecto viejo: los textos vivían hardcodeados como propiedades de clase dentro de nueve componentes Angular, con los proyectos duplicados en dos arrays con formas y órdenes distintos. Todo ese contenido se extrajo mediante la API del compilador de TypeScript hacia JSON versionado, validado con Zod y con integridad referencial verificada en cada build.",
+        "La arquitectura de datos usa un repositorio tipado único como fuente de verdad. Los Server Components lo consumen directamente, sin latencia de red, y los Route Handlers de /api/{locale}/* exponen exactamente los mismos datos como API pública cacheada. Un test compara ambas salidas para garantizar que nunca diverjan.",
+        "El bilingüe pasó de un toggle client-side sin persistencia a rutas reales /es y /en con next-intl, con hreflang, canonical por idioma y sitemap con alternates. El resultado son 67 rutas prerenderizadas y cero funciones serverless en el camino de lectura, verificado por un gate que falla el build si alguna ruta pierde el renderizado estático en silencio.",
+        "La interfaz se rediseñó por completo en dirección editorial técnica con Tailwind CSS v4: tokens duales de tema claro y oscuro, tipografía display, y animaciones basadas en scroll-driven CSS que caen a un único IntersectionObserver compartido. Se eliminaron Swiper, animate.css y todas las dependencias muertas del proyecto anterior.",
+        "La calidad se sostiene con 86 tests unitarios y de componente más 94 end-to-end en Playwright, y un contrato explícito de cero comentarios en el código: cada explicación se convierte en un nombre, una constante o un test, verificado por CI en cada commit."
+      ],
+      "en": [
+        "This site is the complete rewrite of my previous portfolio, originally built with Angular 15 and Angular Universal SSR. The migration to Next.js 16 was executed through agentic AI engineering, compressing into days what would have taken weeks by hand: content extraction, redesign, data layer, API, test suite, and deployment.",
+        "The starting point was the old project structural flaw: all copy lived hardcoded as class properties across nine Angular components, with projects duplicated in two arrays that had different shapes and orderings. That content was extracted through the TypeScript compiler API into versioned JSON, validated with Zod and checked for referential integrity on every build.",
+        "The data architecture uses a single typed repository as the source of truth. Server Components consume it directly with zero network latency, while the /api/{locale}/* route handlers expose exactly the same data as a cached public API. A test compares both outputs to guarantee they never drift apart.",
+        "Bilingual support moved from a client-side toggle with no persistence to real /es and /en routes powered by next-intl, with hreflang, per-locale canonicals, and a sitemap with alternates. The result is 67 prerendered routes and zero serverless functions on the read path, enforced by a gate that fails the build if any route silently loses static rendering.",
+        "The interface was fully redesigned in an editorial-technical direction with Tailwind CSS v4: dual light and dark theme tokens, display typography, and scroll-driven CSS animations that fall back to a single shared IntersectionObserver. Swiper, animate.css, and every dead dependency from the previous project were removed.",
+        "Quality is held by 86 unit and component tests plus 94 Playwright end-to-end specs, alongside an explicit zero-comment contract: every explanation becomes a name, a constant, or a test, verified by CI on every commit."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "nextjs",
+      "react",
+      "typescript",
+      "tailwind-css",
+      "i18n",
+      "ssr-ssg",
+      "vitest",
+      "github-actions",
+      "claude-code",
+      "core-web-vitals",
+      "wcag",
+      "design-systems"
+    ],
+    "tags": [
+      "nextjs",
+      "migration",
+      "architecture",
+      "ai",
+      "personal"
+    ],
+    "url": "https://www.jonatandvillalbaweb.com.ar",
+    "repoUrl": "https://github.com/jonydv/portfolio",
+    "media": {
+      "kind": "screenshots",
+      "logo": null,
+      "desktopImage": "/projects-images/portfolio-desktop.webp",
+      "mobileImage": "/projects-images/portfolio-mobile.webp",
+      "alt": {
+        "es": "Portada del portfolio con titular editorial, retrato y navegación bilingüe",
+        "en": "Portfolio landing page with editorial headline, portrait, and bilingual navigation"
+      }
+    }
+  },
+  {
+    "slug": "cinescope",
+    "name": "CineScope",
+    "displayNameOverride": null,
+    "order": 3,
+    "featured": false,
+    "startYear": 2026,
+    "endYear": null,
+    "country": "XX",
+    "client": null,
+    "role": {
+      "es": "Autor",
+      "en": "Author"
+    },
+    "summary": {
+      "es": "Aplicación Angular 21 con Clean Architecture en cinco capas, Angular Signals y @ngrx/signals para el estado reactivo, SSR y empaquetado PWA con Capacitor.",
+      "en": "Angular 21 application with five-layer Clean Architecture, Angular Signals and @ngrx/signals for reactive state, SSR, and PWA packaging with Capacitor."
+    },
+    "body": {
+      "es": [
+        "CineScope es una aplicación de catálogo cinematográfico construida con Angular 21 aplicando Clean Architecture de forma estricta: capas de dominio, aplicación e infraestructura separadas, con el dominio libre de dependencias del framework.",
+        "El estado reactivo se resuelve con Angular Signals para las actualizaciones de grano fino de la interfaz, reservando RxJS para la composición de flujos asíncronos y los efectos secundarios sobre la API. La frontera entre ambos modelos es explícita y está documentada por los tipos.",
+        "El acceso a datos se encapsula tras puertos definidos en el dominio e implementados en infraestructura mediante el patrón Adapter, de modo que la fuente de datos puede sustituirse sin tocar ni el dominio ni la capa de presentación."
+      ],
+      "en": [
+        "CineScope is a film catalogue application built with Angular 21, applying Clean Architecture strictly: separate domain, application, and infrastructure layers, with the domain free of framework dependencies.",
+        "Reactive state is handled with Angular Signals for fine-grained UI updates, reserving RxJS for asynchronous stream composition and API side effects. The boundary between both models is explicit and enforced by the types.",
+        "Data access is encapsulated behind ports defined in the domain and implemented in infrastructure via the Adapter pattern, so the data source can be swapped without touching either the domain or the presentation layer."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "angular",
+      "angular-signals",
+      "signalstore",
+      "typescript",
+      "rxjs",
+      "clean-architecture",
+      "ssr-ssg",
+      "pwa",
+      "capacitor"
+    ],
+    "tags": [
+      "angular",
+      "personal",
+      "architecture"
+    ],
+    "url": "https://cinemascope-jdv.vercel.app",
+    "repoUrl": null,
+    "media": {
+      "kind": "screenshots",
+      "logo": null,
+      "desktopImage": "/projects-images/cinescope-desktop.webp",
+      "mobileImage": "/projects-images/cinescope-mobile.webp",
+      "alt": {
+        "es": "Catálogo de películas populares de CineScope con filtros por género y año",
+        "en": "CineScope popular movie catalogue with genre and year filters"
+      }
+    }
+  },
+  {
+    "slug": "medusa-storefront",
+    "name": "Medusa.js Enterprise Storefront",
+    "displayNameOverride": null,
+    "order": 14,
+    "featured": false,
+    "startYear": 2026,
+    "endYear": null,
+    "country": "XX",
+    "client": null,
+    "role": {
+      "es": "Autor",
+      "en": "Author"
+    },
+    "summary": {
+      "es": "Storefront headless con Next.js 15 App Router y React 19 sobre Medusa.js v2, con patrón Backend-for-Frontend y TanStack Query para el estado de servidor.",
+      "en": "Headless storefront with Next.js 15 App Router and React 19 on Medusa.js v2, using a Backend-for-Frontend pattern and TanStack Query for server state."
+    },
+    "body": {
+      "es": [
+        "Storefront de comercio headless construido con Next.js 15 y App Router contra un backend Medusa.js v2, aprovechando Server Components para mantener la lógica de catálogo y carrito en el servidor y reducir al mínimo el JavaScript enviado al cliente.",
+        "El catálogo, las páginas de producto y las de categoría se generan de forma estática con revalidación, mientras que las superficies dependientes de sesión, como el carrito y el checkout, se resuelven de forma dinámica. La interfaz está construida con Tailwind CSS y TypeScript en modo estricto.",
+        "El despliegue corre en Vercel, apoyándose en su capa de caché en el edge para servir el catálogo estático y en Server Actions para las mutaciones de carrito."
+      ],
+      "en": [
+        "Headless commerce storefront built with Next.js 15 and the App Router against a Medusa.js v2 backend, leveraging Server Components to keep catalogue and cart logic on the server and minimize JavaScript shipped to the client.",
+        "Catalogue, product, and category pages are statically generated with revalidation, while session-dependent surfaces such as cart and checkout resolve dynamically. The interface is built with Tailwind CSS and TypeScript in strict mode.",
+        "Deployment runs on Vercel, relying on its edge cache layer to serve the static catalogue and on Server Actions for cart mutations."
+      ]
+    },
+    "highlight": null,
+    "stack": [
+      "nextjs",
+      "react",
+      "typescript",
+      "tailwind-css",
+      "tanstack-query",
+      "bff-pattern",
+      "medusajs",
+      "ssr-ssg"
+    ],
+    "tags": [
+      "ecommerce",
+      "nextjs",
+      "react",
+      "personal"
+    ],
+    "url": null,
+    "repoUrl": "https://github.com/jonydv/medusa_portfolio",
+    "media": {
+      "kind": "generated",
+      "gradientFrom": "#64ffda",
+      "gradientTo": "#a78bfa",
+      "gradientAngle": 135,
+      "monogram": "M"
+    }
+  }
+]

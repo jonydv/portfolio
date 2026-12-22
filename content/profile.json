@@ -1,0 +1,58 @@
+{
+  "name": "Jonatan David Villalba",
+  "greeting": {
+    "es": "Hola, soy",
+    "en": "Hi, I'm"
+  },
+  "headline": {
+    "es": "Full-Stack AI Engineer",
+    "en": "Full-Stack AI Engineer"
+  },
+  "focus": {
+    "es": "Asistentes de IA que responden con interfaz, no solo texto",
+    "en": "AI assistants that answer with UI, not just text"
+  },
+  "specialties": [
+    "TypeScript",
+    "Python",
+    "RAG",
+    "Generative UI",
+    "MCP",
+    "Next.js",
+    "Angular",
+    "SAP Spartacus"
+  ],
+  "summary": {
+    "es": "Ingeniero full-stack con 10 años en desarrollo de software, enfocado en ingeniería de IA desde enero de 2025. En Qubik Commerce pasé de senior frontend a tech lead de frontend. En Safecore, una plataforma multi-tenant de inspecciones de riesgo para aseguradoras, formé parte del equipo interdisciplinario que construyó su asistente de IA, hoy en producción: orienta a los empleados en sus flujos de trabajo y responde con texto y componentes de interfaz, según los permisos de cada uno. También lideré el frontend de tiendas de alto tráfico como Crocs, Belsport y Bold sobre SAP Composable Storefront (Spartacus). Desde julio de 2026 profundizo en Python con proyectos propios. Inglés C1 (lectura y comprensión auditiva) · español nativo.",
+    "en": "Full-stack engineer with 10 years in software development, focused on AI engineering since January 2025. At Qubik Commerce I grew from senior frontend engineer to frontend tech lead. On Safecore, a multi-tenant risk-inspection platform for insurers, I was part of the cross-functional team that built its AI assistant, now in production: it guides employees through their workflows and answers with text and interface components, within each user's permissions. I also led the frontend of high-traffic stores such as Crocs, Belsport and Bold on SAP Composable Storefront (Spartacus). Since July 2026 I've been going deeper in Python through my own projects. English C1 (reading and listening) · native Spanish."
+  },
+  "bio": {
+    "es": "Me interesa que la IA ayude a hacer algo, no solo a leer una respuesta. En Qubik usé Vercel AI SDK, salida estructurada validada con Zod y RAG sobre pgvector, y construí un servidor MCP interno para los agentes de código del equipo. Hoy profundizo en Python con proyectos propios, empezando por un asistente de derecho del consumidor. Mi base son 10 años de desarrollo web: React, Next.js, Angular, Node.js y NestJS, con experiencia en migraciones, arquitectura y liderazgo técnico.",
+    "en": "I care about AI that helps people get something done, not just read an answer. At Qubik I worked with the Vercel AI SDK, Zod-validated structured output and RAG on pgvector, and built an internal MCP server for the team's coding agents. I'm now going deeper in Python through my own projects, starting with a consumer-law assistant. My foundation is 10 years of web development with React, Next.js, Angular, Node.js and NestJS, including migrations, architecture and technical leadership."
+  },
+  "expertiseIntro": {
+    "es": "Trabajo donde se cruzan la IA y el producto: que el modelo responda bien, que el resultado se pueda verificar y que la experiencia sea clara para quien la usa.",
+    "en": "I work where AI meets product: getting the model to answer well, making the result verifiable, and keeping the experience clear for the people using it."
+  },
+  "location": {
+    "es": "Argentina",
+    "en": "Argentina"
+  },
+  "availability": {
+    "es": "Remoto desde Argentina · EE. UU., Europa y LATAM (UTC-3)",
+    "en": "Remote from Argentina · 7–8h overlap with ET, 4–5h with CET"
+  },
+  "email": "jonatandavidvillalba@gmail.com",
+  "yearsOfExperience": 10,
+  "image": "/images/profile.webp",
+  "cv": {
+    "es": {
+      "href": "/cv-es-jonatan-villalba.pdf",
+      "language": "es"
+    },
+    "en": {
+      "href": "/cv-en-jonatan-villalba.pdf",
+      "language": "en"
+    }
+  }
+}
