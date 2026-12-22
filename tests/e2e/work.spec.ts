@@ -14,7 +14,7 @@ test('los proyectos son rastreables sin JavaScript', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
 
-  await page.goto('/es/work');
+  await page.goto('/es/work', { waitUntil: 'domcontentloaded' });
   await expect(page.locator('[data-project-card]')).toHaveCount(EXPECTED_PROJECT_COUNT);
 
   await context.close();
